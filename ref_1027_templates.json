@@ -1,0 +1,842 @@
+{
+ "kf_video_seg": {
+  "id": "ED2FFBA9-3AEA-4149-8CE7-00172A9E252E",
+  "source_timerange": {
+   "duration": 4466666
+  },
+  "target_timerange": {
+   "start": 13500000,
+   "duration": 4466666
+  },
+  "render_timerange": {},
+  "volume": 0.0,
+  "last_nonzero_volume": 0.0,
+  "clip": {
+   "scale": {
+    "x": 4.508756476683937,
+    "y": 4.508756476683937
+   },
+   "rotation": 0.5,
+   "transform": {
+    "x": -0.868794326241135,
+    "y": -0.183266932270916
+   },
+   "flip": {}
+  },
+  "uniform_scale": {},
+  "material_id": "06D03CD0-C28D-4b2d-91DD-15BCCB3255A5",
+  "extra_material_refs": [
+   "57BCF44D-BB06-4ec7-8846-96C28BDDEFB5",
+   "C647FB62-3003-4b70-BD2F-8D53126B9A5D",
+   "91B6F9C4-3C75-4f3c-97A6-9EF6F71C26B0",
+   "7951F612-BF47-40ed-9187-5B636ABF1902",
+   "F6644350-2F0C-4f58-931C-ABF44BF0EAEA",
+   "3DB3C504-8978-4871-AE12-DDE28642DE4A",
+   "2E674B29-77E7-42e7-A822-7CFFCE421BEB",
+   "25D235AA-5526-4fe9-82CD-D350B2835B2E"
+  ],
+  "enable_hsl": false,
+  "hdr_settings": {
+   "mode": 1
+  },
+  "track_attribute": 1,
+  "common_keyframes": [
+   {
+    "id": "13288E37-FA34-4000-B876-BFA939BE9B61",
+    "material_id": "",
+    "property_type": "KFTypeScaleX",
+    "keyframe_list": [
+     {
+      "id": "E244196D-1EF8-4d31-AB6B-77463BE84476",
+      "time_offset": 1066666,
+      "left_control": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "right_control": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "values": [
+       2.673056994818652
+      ]
+     },
+     {
+      "id": "969673A6-FEB9-4712-9A1E-8CC83D3A370B",
+      "time_offset": 2100000,
+      "left_control": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "right_control": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "values": [
+       4.508756476683937
+      ]
+     }
+    ]
+   },
+   {
+    "id": "79E6B495-D4CB-4403-B12C-215D0C8546F9",
+    "material_id": "",
+    "property_type": "KFTypePositionX",
+    "keyframe_list": [
+     {
+      "id": "59D24CFE-3E5D-4526-904D-EC21E7054F5B",
+      "time_offset": 1066666,
+      "left_control": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "right_control": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "values": [
+       -0.868794326241135
+      ]
+     },
+     {
+      "id": "F05391B8-C484-44b9-B5F2-AF771111003C",
+      "time_offset": 2100000,
+      "left_control": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "right_control": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "values": [
+       -1.01063829787234
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ED36D71C-DE19-403b-B83A-C5C16E2608A7",
+    "material_id": "",
+    "property_type": "KFTypePositionY",
+    "keyframe_list": [
+     {
+      "id": "30BC5945-C7D5-47e5-8909-CADB7AA57550",
+      "time_offset": 1066666,
+      "left_control": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "right_control": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "values": [
+       -0.183266932270916
+      ]
+     },
+     {
+      "id": "CF959096-87A2-47e1-A207-4B58B882DB67",
+      "time_offset": 2100000,
+      "left_control": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "right_control": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "values": [
+       -0.758964143426295
+      ]
+     }
+    ]
+   }
+  ],
+  "responsive_layout": {},
+  "enable_adjust_mask": false,
+  "source": "segmentsourcenormal"
+ },
+ "shape_seg": {
+  "id": "5351C6D7-6A4E-4f8b-96AD-DD736D632390",
+  "target_timerange": {
+   "start": 15700000,
+   "duration": 2266666
+  },
+  "render_timerange": {},
+  "clip": {
+   "scale": {
+    "x": 1.0,
+    "y": 1.0
+   },
+   "transform": {
+    "x": -0.060901843435396,
+    "y": -0.11326408821367
+   },
+   "flip": {}
+  },
+  "uniform_scale": {},
+  "material_id": "C05E1A07-4FEB-4b90-BF6B-DEBAE60B2C4C",
+  "extra_material_refs": [
+   "B0A92088-E204-4902-ADDB-8854AC883A38"
+  ],
+  "render_index": 14013,
+  "enable_lut": false,
+  "enable_adjust": false,
+  "enable_hsl": false,
+  "track_render_index": 5,
+  "responsive_layout": {},
+  "enable_adjust_mask": false,
+  "source": "segmentsourcenormal"
+ },
+ "shape_track": {
+  "id": "8F999F43-0185-406a-A4AC-F192BEFA5EAE",
+  "type": "sticker",
+  "is_default_name": true
+ },
+ "shape_seg_refs": [
+  [
+   "material_animations",
+   {
+    "id": "B0A92088-E204-4902-ADDB-8854AC883A38",
+    "type": "sticker_animation",
+    "animations": [
+     {
+      "id": "",
+      "type": "in",
+      "duration": 1033333,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7153177238966374942/c085078da406fe5db026d6f6dd238552",
+      "resource_id": "7153177238966374942",
+      "third_resource_id": "7153177238966374942",
+      "source_platform": 1,
+      "name": "渐显",
+      "material_type": "sticker",
+      "request_id": "202610271520402E49F98A67B35326502C"
+     }
+    ]
+   }
+  ]
+ ],
+ "video_effect": {
+  "id": "7BE5B935-84A2-4e07-A309-950B6C65C69A",
+  "effect_id": "7399495140399746304",
+  "resource_id": "7399495140399746304",
+  "name": "模糊",
+  "type": "video_effect",
+  "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7399495140399746304/abb0b0e8472b73a42e796086c708d216",
+  "value": 1.0,
+  "category_id": "39654",
+  "category_name": "热门",
+  "apply_target_type": 2,
+  "source_platform": 1,
+  "adjust_params": [
+   {
+    "name": "effects_adjust_blur",
+    "value": 0.5,
+    "default_value": 0.5
+   }
+  ],
+  "request_id": "20261027161629B56A1A82AF6C7E1F976E"
+ },
+ "effect_seg": {
+  "id": "1A364929-7ECC-4ac7-9BB9-3F2A11EA623D",
+  "target_timerange": {
+   "start": 20300000,
+   "duration": 3533333
+  },
+  "render_timerange": {},
+  "material_id": "7BE5B935-84A2-4e07-A309-950B6C65C69A",
+  "render_index": 11000,
+  "enable_lut": false,
+  "enable_adjust": false,
+  "enable_hsl": false,
+  "track_render_index": 1,
+  "responsive_layout": {},
+  "enable_adjust_mask": false,
+  "source": "segmentsourcenormal"
+ },
+ "effect_track": {
+  "id": "BC5D6096-5973-424c-88FB-459A2F99C901",
+  "type": "effect",
+  "is_default_name": true
+ },
+ "narr_audio_mat": {
+  "id": "EC6E0D54-A785-4b7e-BA14-3E2CC3396D8B",
+  "unique_id": "78ecea45c358eee10bb510233f799c12",
+  "type": "extract_music",
+  "name": "download.wav",
+  "duration": 28733333,
+  "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/download.wav",
+  "category_name": "local",
+  "music_id": "be51afe3-b594-49bb-9532-cc62cfd5fa95",
+  "resource_id": "be51afe3-b594-49bb-9532-cc62cfd5fa95",
+  "local_material_id": "a515dc61-c674-4ef4-bda7-8b14b001f874",
+  "similiar_music_info": {},
+  "tts_benefit_info": {
+   "benefit_type": "none"
+  }
+ },
+ "narr_audio_seg": {
+  "id": "89F77311-D86F-4e76-885A-8937F6F2BA1B",
+  "source_timerange": {
+   "duration": 2733333
+  },
+  "target_timerange": {
+   "duration": 2733333
+  },
+  "render_timerange": {},
+  "material_id": "EC6E0D54-A785-4b7e-BA14-3E2CC3396D8B",
+  "extra_material_refs": [
+   "A3B0E937-AF09-4b41-AFC1-A2869454C710",
+   "E4B383E4-8866-4c84-88C1-A91052636026",
+   "C7DD9148-29DC-4138-B286-F6B7B785BE05",
+   "918D6564-EC1A-4b80-9115-89DECC0ECE3A",
+   "AF61335F-08D8-4bba-9432-3E23A5FA7636"
+  ],
+  "enable_lut": false,
+  "enable_adjust": false,
+  "enable_hsl": false,
+  "track_render_index": 7,
+  "responsive_layout": {},
+  "enable_adjust_mask": false,
+  "source": "segmentsourcenormal"
+ },
+ "narr_audio_refs": [
+  [
+   "speeds",
+   {
+    "id": "A3B0E937-AF09-4b41-AFC1-A2869454C710",
+    "type": "speed"
+   }
+  ],
+  [
+   "placeholder_infos",
+   {
+    "id": "E4B383E4-8866-4c84-88C1-A91052636026",
+    "type": "placeholder_info",
+    "meta_type": "none"
+   }
+  ],
+  [
+   "beats",
+   {
+    "id": "C7DD9148-29DC-4138-B286-F6B7B785BE05",
+    "type": "beats",
+    "ai_beats": {
+     "melody_percents": [
+      0.0
+     ]
+    }
+   }
+  ],
+  [
+   "sound_channel_mappings",
+   {
+    "id": "918D6564-EC1A-4b80-9115-89DECC0ECE3A",
+    "type": "none"
+   }
+  ],
+  [
+   "vocal_separations",
+   {
+    "id": "AF61335F-08D8-4bba-9432-3E23A5FA7636",
+    "type": "vocal_separation"
+   }
+  ]
+ ],
+ "common_mask": [
+  {
+   "id": "EA7ACF52-490B-4e95-9480-AE522062EB2E",
+   "type": "mask",
+   "category": "video",
+   "category_name": "基础",
+   "category_id": "jichu",
+   "resource_id": "7356933362960831003",
+   "constant_material_id": "B17386D4-0A2D-4ed1-BADC-BB979D017A30",
+   "name": "线性",
+   "resource_type": "line",
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/82432976/4c6a0ef5de6a844342d40330e00c59eb",
+   "config": {
+    "width": 0.28,
+    "centerY": -0.454183266932271,
+    "feather": 0.85
+   },
+   "text_config": {
+    "align_type": 15
+   }
+  }
+ ],
+ "text:术前": {
+  "mat": {
+   "id": "4799C28E-6038-4ba2-9AE2-9718675941B1",
+   "type": "text",
+   "content": "{\"text\":\"术前\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.6.0.14552/Resources/Font/SystemFont/zh-hans.ttf\",\"id\":\"\"},\"size\":15,\"range\":[0,2]}]}",
+   "words": {},
+   "current_words": {},
+   "combo_info": {},
+   "caption_template_info": {
+    "resource_id": "",
+    "path": ""
+   },
+   "layer_weight": 1,
+   "line_spacing": 0.02,
+   "shadow_alpha": 0.9,
+   "shadow_smoothing": 0.45,
+   "shadow_distance": 5.0,
+   "shadow_point": {
+    "x": 0.636396103067893,
+    "y": -0.636396103067893
+   },
+   "shadow_angle": -45.0,
+   "border_width": 0.08,
+   "text_color": "#FFFFFF",
+   "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.6.0.14552/Resources/Font/SystemFont/zh-hans.ttf",
+   "initial_scale": 1.0,
+   "force_apply_line_max_width": true,
+   "lyrics_template": {
+    "resource_id": "",
+    "path": ""
+   }
+  },
+  "seg": {
+   "id": "EFC63519-75A0-418d-92F5-933168791983",
+   "target_timerange": {
+    "duration": 3000000
+   },
+   "render_timerange": {},
+   "clip": {
+    "scale": {
+     "x": 1.0,
+     "y": 1.0
+    },
+    "transform": {
+     "x": -0.620567375886525,
+     "y": 0.842629482071713
+    },
+    "flip": {}
+   },
+   "uniform_scale": {},
+   "material_id": "4799C28E-6038-4ba2-9AE2-9718675941B1",
+   "extra_material_refs": [
+    "404AF2CD-AFAF-4157-87E5-BFAB2E24ED34"
+   ],
+   "render_index": 14011,
+   "enable_lut": false,
+   "enable_adjust": false,
+   "enable_hsl": false,
+   "track_render_index": 2,
+   "responsive_layout": {},
+   "enable_adjust_mask": false,
+   "source": "segmentsourcenormal"
+  }
+ },
+ "text:术后30天": {
+  "mat": {
+   "id": "2F0CE3D0-C09E-4923-9055-F1301424E2C4",
+   "type": "text",
+   "content": "{\"text\":\"术后30天\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0.556862771511078,0.501960813999176,0.898039221763611]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349309/71a73f7e297831936018c928d61ce2b8/新青年体-文跃新青年体.ttf\",\"id\":\"6740435892441190919\"},\"size\":15,\"italic\":true,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.899999976158142,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,5]}]}",
+   "words": {},
+   "current_words": {},
+   "combo_info": {},
+   "caption_template_info": {
+    "resource_id": "",
+    "path": ""
+   },
+   "layer_weight": 1,
+   "line_spacing": 0.02,
+   "has_shadow": true,
+   "shadow_color": "#000000",
+   "shadow_alpha": 0.899999976158142,
+   "shadow_smoothing": 0.450000017881393,
+   "shadow_distance": 5.0,
+   "shadow_point": {
+    "x": 0.636396103067893,
+    "y": -0.636396103067893
+   },
+   "shadow_angle": -45.0,
+   "border_width": 0.08,
+   "text_color": "#8e80e5",
+   "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.6.0.14552/Resources/Font/新青年体.ttf",
+   "font_resource_id": "6740435892441190919",
+   "initial_scale": 1.0,
+   "use_effect_default_color": false,
+   "italic_degree": 10,
+   "check_flag": 39,
+   "fonts": [
+    {
+     "id": "B07C531F-1211-4b43-82A9-649A7D43BCDD",
+     "resource_id": "6740435892441190919",
+     "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349309/71a73f7e297831936018c928d61ce2b8/新青年体-文跃新青年体.ttf",
+     "effect_id": "6740435892441190919",
+     "title": "新青年体"
+    }
+   ],
+   "force_apply_line_max_width": true,
+   "lyrics_template": {
+    "resource_id": "",
+    "path": ""
+   }
+  },
+  "seg": {
+   "id": "72A1A475-5921-4ca1-A5AE-6955CB596CF7",
+   "target_timerange": {
+    "duration": 2966666
+   },
+   "render_timerange": {},
+   "clip": {
+    "scale": {
+     "x": 1.0,
+     "y": 1.0
+    },
+    "transform": {
+     "x": -0.475177304964539,
+     "y": 0.834661354581673
+    },
+    "flip": {}
+   },
+   "uniform_scale": {},
+   "material_id": "2F0CE3D0-C09E-4923-9055-F1301424E2C4",
+   "extra_material_refs": [
+    "EE7460E9-F679-4e89-B311-1E3C28105617"
+   ],
+   "render_index": 14011,
+   "enable_lut": false,
+   "enable_adjust": false,
+   "enable_hsl": false,
+   "track_render_index": 1,
+   "responsive_layout": {},
+   "enable_adjust_mask": false,
+   "source": "segmentsourcenormal"
+  }
+ },
+ "card_shape": {
+  "mat": {
+   "id": "F5BB5865-D7EE-4c78-8347-6240610D55B4",
+   "type": "shape",
+   "shape_type": 4,
+   "roundness": [
+    40.0,
+    40.0,
+    40.0,
+    40.0
+   ],
+   "custom_points": [
+    -299.9999429697088,
+    160.0,
+    299.9999429697088,
+    160.0,
+    299.9999429697088,
+    -160.0,
+    -299.9999429697088,
+    -160.0
+   ],
+   "shape_size": [
+    599.9999974027594,
+    320.0
+   ],
+   "border_width": 4.0,
+   "border_color": "#CCCCCC",
+   "shadow_color": "#000000",
+   "shadow_alpha": 0.5,
+   "shadow_distance": 10.0,
+   "shadow_angle": 45.0,
+   "check_flag": 81,
+   "name": "rect_item",
+   "combo_info": {},
+   "custom_points_in": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "custom_points_out": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "border_alpha": 1.0,
+   "fill_render_style": {
+    "color": {
+     "solid": {
+      "color": "#c9c9c9"
+     },
+     "gradient": {
+      "color": [
+       "#CCCCCC",
+       "#CCCCCC",
+       "#CCCCCC"
+      ],
+      "alpha": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "percent": [
+       0.0,
+       0.5,
+       1.0
+      ],
+      "angle": 0.0
+     },
+     "texture": {
+      "path": "",
+      "angle": 0.0,
+      "range": 0,
+      "resource_id": ""
+     }
+    },
+    "alpha": 0.6
+   }
+  },
+  "seg": {
+   "id": "46588EFC-899A-4893-BE33-2C216AC7B995",
+   "target_timerange": {
+    "duration": 1900000
+   },
+   "render_timerange": {},
+   "clip": {
+    "scale": {
+     "x": 1.0,
+     "y": 1.0
+    },
+    "transform": {
+     "x": 0.0,
+     "y": -0.266932270916335
+    },
+    "flip": {}
+   },
+   "uniform_scale": {},
+   "material_id": "F5BB5865-D7EE-4c78-8347-6240610D55B4",
+   "render_index": 14011,
+   "enable_lut": false,
+   "enable_adjust": false,
+   "enable_hsl": false,
+   "track_render_index": 1,
+   "responsive_layout": {},
+   "enable_adjust_mask": false,
+   "source": "segmentsourcenormal"
+  },
+  "track": {
+   "id": "89101BF0-077F-436d-846B-4F8948EA5FAB",
+   "type": "sticker",
+   "is_default_name": true
+  }
+ },
+ "text:上下颌根尖下截骨": {
+  "mat": {
+   "recognize_task_id": "6ae04371efc1d601953dc011_8_2",
+   "id": "C4B06413-EADF-4759-8167-C85D37A097FE",
+   "recognize_text": "给他做了上下颌根尖下节骨",
+   "recognize_model": "3.3b",
+   "type": "subtitle",
+   "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"6807742980271641102\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf\"},\"range\":[0,8],\"shadows\":[{\"alpha\":0.899999976158142,\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":15}],\"text\":\"上下颌根尖下截骨\"}",
+   "base_content": "{\"text\":\"上下颌根尖下节骨\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.6.0.14552/Resources/Font/SystemFont/zh-hans.ttf\",\"id\":\"\"},\"size\":8,\"range\":[0,8]}]}",
+   "words": {
+    "start_time": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     494,
+     934,
+     1294,
+     1534
+    ],
+    "end_time": [
+     0,
+     0,
+     0,
+     0,
+     294,
+     774,
+     1174,
+     1334,
+     1774
+    ],
+    "text": [
+     "给他",
+     "做",
+     "了",
+     "上",
+     "下颌",
+     "根尖",
+     "下",
+     "节",
+     "骨"
+    ]
+   },
+   "current_words": {},
+   "combo_info": {},
+   "caption_template_info": {
+    "resource_id": "",
+    "path": ""
+   },
+   "layer_weight": 1,
+   "line_spacing": 0.02,
+   "has_shadow": true,
+   "shadow_color": "#000000",
+   "shadow_alpha": 0.899999976158142,
+   "shadow_smoothing": 0.450000017881393,
+   "shadow_distance": 5.0,
+   "shadow_point": {
+    "x": 0.636396103067893,
+    "y": -0.636396103067893
+   },
+   "shadow_angle": -45.0,
+   "border_width": 0.08,
+   "text_color": "#FFFFFF",
+   "font_title": "思源粗宋",
+   "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf",
+   "font_resource_id": "6807742980271641102",
+   "initial_scale": 1.0,
+   "check_flag": 39,
+   "font_category_name": "最近使用",
+   "font_source_platform": 1,
+   "font_category_id": "user",
+   "add_type": 1,
+   "operation_type": 2,
+   "fonts": [
+    {
+     "id": "58EECE61-2AB6-43d6-85E2-D4B602896131",
+     "resource_id": "6807742980271641102",
+     "category_id": "user",
+     "category_name": "最近使用",
+     "source_platform": 1,
+     "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf",
+     "effect_id": "6807742980271641102",
+     "title": "思源粗宋"
+    }
+   ],
+   "group_id": "Auto_1793082228275",
+   "subtitle_keywords": {},
+   "lyrics_template": {
+    "resource_id": "",
+    "path": ""
+   }
+  },
+  "seg": {
+   "id": "CC12972B-A26B-436e-9C56-EE9862D9A990",
+   "target_timerange": {
+    "duration": 1900000
+   },
+   "render_timerange": {},
+   "clip": {
+    "scale": {
+     "x": 1.0,
+     "y": 1.0
+    },
+    "transform": {
+     "x": 0.0,
+     "y": -0.247250996015936
+    },
+    "flip": {}
+   },
+   "uniform_scale": {},
+   "material_id": "C4B06413-EADF-4759-8167-C85D37A097FE",
+   "extra_material_refs": [
+    "C9792319-A0BF-4fd6-AD25-F2357CC76278"
+   ],
+   "render_index": 14009,
+   "enable_lut": false,
+   "enable_adjust": false,
+   "enable_hsl": false,
+   "track_render_index": 2,
+   "responsive_layout": {},
+   "enable_adjust_mask": false,
+   "source": "segmentsourcenormal"
+  }
+ },
+ "text:我的方案": {
+  "mat": {
+   "id": "9824BB8E-DEFD-4682-B4A0-297AFFD8299E",
+   "type": "text",
+   "content": "{\"text\":\"我的方案\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.96078431606292725,0.5372549295425415]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7312719210373714459/06ab9abe9d2e6f4d10152bafe691738c/字语咏楷体.ttf\",\"id\":\"7312719210373714459\"},\"size\":19.893365859985352,\"italic\":true,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.49585488438606262,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,4]}]}",
+   "words": {},
+   "current_words": {},
+   "combo_info": {},
+   "caption_template_info": {
+    "resource_id": "",
+    "path": ""
+   },
+   "layer_weight": 1,
+   "line_spacing": 0.02,
+   "has_shadow": true,
+   "shadow_color": "#000000",
+   "shadow_alpha": 0.495854884386063,
+   "shadow_smoothing": 0.450000017881393,
+   "shadow_distance": 5.0,
+   "shadow_point": {
+    "x": 0.636396103067893,
+    "y": -0.636396103067893
+   },
+   "shadow_angle": -45.0,
+   "border_width": 0.08,
+   "text_color": "#fff589",
+   "font_size": 19.893364928909993,
+   "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7312719210373714459/06ab9abe9d2e6f4d10152bafe691738c/字语咏楷体.ttf",
+   "font_resource_id": "7312719210373714459",
+   "initial_scale": 1.0,
+   "use_effect_default_color": false,
+   "italic_degree": 10,
+   "check_flag": 39,
+   "font_source_platform": 1,
+   "fonts": [
+    {
+     "id": "86F1C125-B180-42c7-B6B2-8453429616AC",
+     "resource_id": "7312719210373714459",
+     "source_platform": 1,
+     "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7312719210373714459/06ab9abe9d2e6f4d10152bafe691738c/字语咏楷体.ttf",
+     "effect_id": "7312719210373714459",
+     "title": "字语咏楷体",
+     "request_id": "20261027145035E5A56ED80EA3990A4774"
+    }
+   ],
+   "force_apply_line_max_width": true,
+   "lyrics_template": {
+    "resource_id": "",
+    "path": ""
+   }
+  },
+  "seg": {
+   "id": "499641B6-B91A-4766-927D-F87A0FAAA359",
+   "target_timerange": {
+    "duration": 1900000
+   },
+   "render_timerange": {},
+   "clip": {
+    "scale": {
+     "x": 1.0,
+     "y": 1.0
+    },
+    "transform": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "flip": {}
+   },
+   "uniform_scale": {},
+   "material_id": "9824BB8E-DEFD-4682-B4A0-297AFFD8299E",
+   "extra_material_refs": [
+    "9C4716B2-8A2A-4f58-8EC4-6C1F951211FB"
+   ],
+   "render_index": 14012,
+   "enable_lut": false,
+   "enable_adjust": false,
+   "enable_hsl": false,
+   "track_render_index": 3,
+   "responsive_layout": {},
+   "enable_adjust_mask": false,
+   "source": "segmentsourcenormal"
+  }
+ }
+}

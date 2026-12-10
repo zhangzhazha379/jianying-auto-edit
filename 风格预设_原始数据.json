@@ -1,0 +1,4892 @@
+{
+ "说明": "从你的剪映草稿中提取的原始样式数据，用于后续自动生成同风格草稿。presets=各类文字的完整原始参数；assets=动画/音效/字体/转场/贴纸的资源ID",
+ "presets": {
+  "口播-主字幕(纯白)": {
+   "source": "11月17日 (2)",
+   "canvas": {
+    "width": 1600,
+    "height": 2848
+   },
+   "segment": {
+    "target_timerange": {
+     "start": 3450000,
+     "duration": 900000
+    },
+    "clip": {
+     "scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "transform": {
+      "x": 0.0,
+      "y": -0.431559633027523
+     },
+     "flip": {}
+    },
+    "common_keyframes": null,
+    "render_index": 14002
+   },
+   "material": {
+    "recognize_task_id": "6afbff2e8a898a017e4fde86_8_2",
+    "id": "449D3C8D-6F29-4a61-BBF5-672F11C67297",
+    "recognize_text": "大学毕业以后才有时间来矫正",
+    "recognize_model": "3.3b",
+    "type": "subtitle",
+    "content": "{\"text\":\"大学毕业以后\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf\",\"id\":\"6807742980271641102\"},\"size\":15,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.5,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,6]}]}",
+    "base_content": "{\"text\":\"大学毕业以后\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf\",\"id\":\"6807742980271641102\"},\"size\":15,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.5,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,6]}]}",
+    "words": {
+     "start_time": [
+      0,
+      360,
+      600,
+      800,
+      960,
+      1080,
+      1280,
+      1520
+     ],
+     "end_time": [
+      360,
+      600,
+      800,
+      960,
+      1080,
+      1280,
+      1440,
+      1960
+     ],
+     "text": [
+      "大学",
+      "毕业",
+      "以后",
+      "才",
+      "有",
+      "时间",
+      "来",
+      "矫正"
+     ]
+    },
+    "current_words": {},
+    "combo_info": {},
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "line_spacing": 0.02,
+    "shadow_alpha": 0.9,
+    "shadow_smoothing": 0.45,
+    "shadow_distance": 5.0,
+    "shadow_point": {
+     "x": 0.636396103067893,
+     "y": -0.636396103067893
+    },
+    "shadow_angle": -45.0,
+    "border_width": 0.08,
+    "text_color": "#FFFFFF",
+    "font_size": 8.0,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf",
+    "initial_scale": 1.0,
+    "use_effect_default_color": false,
+    "check_flag": 39,
+    "add_type": 1,
+    "operation_type": 2,
+    "group_id": "Auto_1794899761818",
+    "fixed_width": 655.9621953964235,
+    "subtitle_keywords": {},
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    }
+   },
+   "content": {
+    "text": "大学毕业以后",
+    "styles": [
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          1,
+          1
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf",
+       "id": "6807742980271641102"
+      },
+      "size": 15,
+      "useLetterColor": true,
+      "shadows": [
+       {
+        "thickness_projection_angle": -45,
+        "thickness_projection_enable": false,
+        "diffuse": 0.02500000037252903,
+        "alpha": 0.5,
+        "distance": 4.999999523162842,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "angle": -45,
+        "thickness_projection_distance": 0
+       }
+      ],
+      "range": [
+       0,
+       6
+      ]
+     }
+    ]
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "1A9ED7B5-2828-4c1f-9C05-51C0CD6C5478",
+      "type": "sticker_animation",
+      "animations": [
+       {
+        "id": "1644339",
+        "type": "in",
+        "duration": 500000,
+        "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/1644339/2f250516dcea1a591656dabc9c40684f",
+        "resource_id": "7038882772450021896",
+        "third_resource_id": "0",
+        "name": "逐字显影",
+        "category_id": "ruchang_fav",
+        "category_name": "收藏",
+        "material_type": "sticker"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "口播-主字幕(部分高亮)": {
+   "source": "11月17日 (2)",
+   "canvas": {
+    "width": 1600,
+    "height": 2848
+   },
+   "segment": {
+    "target_timerange": {
+     "start": 6733333,
+     "duration": 1616667
+    },
+    "clip": {
+     "scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "transform": {
+      "x": 0.0,
+      "y": -0.431559633027523
+     },
+     "flip": {}
+    },
+    "common_keyframes": null,
+    "render_index": 14004
+   },
+   "material": {
+    "recognize_task_id": "6afbff2e8a898a017e4fde86_8_2",
+    "id": "57D9A8B4-81B0-4a1e-B1EA-D1B3F32260F1",
+    "recognize_text": "他的反颌特别明显",
+    "recognize_model": "3.3b",
+    "type": "subtitle",
+    "content": "{\"text\":\"他的反颌特别明显\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf\",\"id\":\"6807742980271641102\"},\"size\":15,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.5,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,2]},{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.96078431606292725,0.5372549295425415]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf\",\"id\":\"6807742980271641102\"},\"size\":15,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.5,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[2,4]},{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf\",\"id\":\"6807742980271641102\"},\"size\":15,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.5,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[4,8]}]}",
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,8],\"size\":8.0}],\"text\":\"他的反颌特别明显\"}",
+    "words": {
+     "start_time": [
+      0,
+      40,
+      280,
+      680,
+      920
+     ],
+     "end_time": [
+      40,
+      240,
+      560,
+      920,
+      1440
+     ],
+     "text": [
+      "他",
+      "的",
+      "反颌",
+      "特别",
+      "明显"
+     ]
+    },
+    "current_words": {},
+    "combo_info": {},
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "line_spacing": 0.02,
+    "shadow_alpha": 0.9,
+    "shadow_smoothing": 0.45,
+    "shadow_distance": 5.0,
+    "shadow_point": {
+     "x": 0.636396103067893,
+     "y": -0.636396103067893
+    },
+    "shadow_angle": -45.0,
+    "border_width": 0.08,
+    "text_color": "#fff589",
+    "font_size": 8.0,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf",
+    "initial_scale": 1.0,
+    "use_effect_default_color": false,
+    "is_rich_text": true,
+    "check_flag": 39,
+    "add_type": 1,
+    "group_id": "Auto_1794899761818",
+    "fixed_width": 655.9621953964235,
+    "subtitle_keywords": {},
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    }
+   },
+   "content": {
+    "text": "他的反颌特别明显",
+    "styles": [
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          1,
+          1
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf",
+       "id": "6807742980271641102"
+      },
+      "size": 15,
+      "useLetterColor": true,
+      "shadows": [
+       {
+        "thickness_projection_angle": -45,
+        "thickness_projection_enable": false,
+        "diffuse": 0.02500000037252903,
+        "alpha": 0.5,
+        "distance": 4.999999523162842,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "angle": -45,
+        "thickness_projection_distance": 0
+       }
+      ],
+      "range": [
+       0,
+       2
+      ]
+     },
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          0.9607843160629272,
+          0.5372549295425415
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf",
+       "id": "6807742980271641102"
+      },
+      "size": 15,
+      "useLetterColor": true,
+      "shadows": [
+       {
+        "thickness_projection_angle": -45,
+        "thickness_projection_enable": false,
+        "diffuse": 0.02500000037252903,
+        "alpha": 0.5,
+        "distance": 4.999999523162842,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "angle": -45,
+        "thickness_projection_distance": 0
+       }
+      ],
+      "range": [
+       2,
+       4
+      ]
+     },
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          1,
+          1
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf",
+       "id": "6807742980271641102"
+      },
+      "size": 15,
+      "useLetterColor": true,
+      "shadows": [
+       {
+        "thickness_projection_angle": -45,
+        "thickness_projection_enable": false,
+        "diffuse": 0.02500000037252903,
+        "alpha": 0.5,
+        "distance": 4.999999523162842,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "angle": -45,
+        "thickness_projection_distance": 0
+       }
+      ],
+      "range": [
+       4,
+       8
+      ]
+     }
+    ]
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "1DD76194-D347-4655-9690-E700B9DF55E6",
+      "type": "sticker_animation",
+      "animations": [
+       {
+        "id": "7194703971498332727",
+        "type": "in",
+        "duration": 500000,
+        "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7194703971498332727/0cf2050093a2bbe736ab4b2ee9002dcf",
+        "resource_id": "7194703971498332727",
+        "third_resource_id": "7194703971498332727",
+        "source_platform": 1,
+        "name": "向上翻转",
+        "category_id": "ruchang_fav",
+        "category_name": "收藏",
+        "material_type": "sticker"
+       },
+       {
+        "id": "7023684709737566728",
+        "type": "out",
+        "duration": 500000,
+        "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7023684709737566728/f25af0cdef9584d588584b3765350f64",
+        "resource_id": "7023684709737566728",
+        "third_resource_id": "7023684709737566728",
+        "source_platform": 1,
+        "name": "滚出",
+        "category_id": "chuchang_fav",
+        "category_name": "收藏",
+        "material_type": "sticker"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "口播-重点句(整句高亮)": {
+   "source": "11月4日",
+   "canvas": {
+    "width": 2160,
+    "height": 3840
+   },
+   "segment": {
+    "target_timerange": {
+     "start": 7983333,
+     "duration": 883333
+    },
+    "clip": {
+     "scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "transform": {
+      "x": 0.0,
+      "y": -0.435925925925926
+     },
+     "flip": {}
+    },
+    "common_keyframes": null,
+    "render_index": 14010
+   },
+   "material": {
+    "id": "67349359-0ECB-4a5d-B1EC-0400EB70A6EB",
+    "type": "subtitle",
+    "content": "{\"text\":\"骨性反颌\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.96078431606292725,0.5372549295425415]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf\",\"id\":\"6807742980271641102\"},\"size\":15,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.5,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,4]}]}",
+    "base_content": "{\"text\":\"骨性反颌\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf\",\"id\":\"6807742980271641102\"},\"size\":15,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.5,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,4]}]}",
+    "words": {},
+    "current_words": {},
+    "combo_info": {},
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "line_spacing": 0.02,
+    "has_shadow": true,
+    "shadow_color": "#000000",
+    "shadow_alpha": 0.5,
+    "shadow_smoothing": 0.450000006705523,
+    "shadow_distance": 4.999999523162842,
+    "shadow_point": {
+     "x": 0.636396042376431,
+     "y": -0.636396042376431
+    },
+    "shadow_angle": -45.0,
+    "border_width": 0.08,
+    "text_color": "#fff589",
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf",
+    "font_resource_id": "6807742980271641102",
+    "initial_scale": 1.0,
+    "use_effect_default_color": false,
+    "check_flag": 39,
+    "operation_type": 2,
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    }
+   },
+   "content": {
+    "text": "骨性反颌",
+    "styles": [
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          0.9607843160629272,
+          0.5372549295425415
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf",
+       "id": "6807742980271641102"
+      },
+      "size": 15,
+      "useLetterColor": true,
+      "shadows": [
+       {
+        "thickness_projection_angle": -45,
+        "thickness_projection_enable": false,
+        "diffuse": 0.02500000037252903,
+        "alpha": 0.5,
+        "distance": 4.999999523162842,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "angle": -45,
+        "thickness_projection_distance": 0
+       }
+      ],
+      "range": [
+       0,
+       4
+      ]
+     }
+    ]
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "DB11B2CC-AA80-48b2-9DFE-28DFF529C706",
+      "type": "sticker_animation",
+      "animations": [
+       {
+        "id": "7267849370727354936",
+        "type": "in",
+        "duration": 500000,
+        "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7267849370727354936/e6f8542e114dcb8b7aea821b1c954941",
+        "resource_id": "7267849370727354936",
+        "third_resource_id": "7267849370727354936",
+        "source_platform": 1,
+        "name": "放大震动",
+        "category_id": "ruchang_fav",
+        "category_name": "收藏",
+        "material_type": "sticker"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "口播-关键词放大(字号20)": {
+   "source": "11月4日",
+   "canvas": {
+    "width": 2160,
+    "height": 3840
+   },
+   "segment": {
+    "target_timerange": {
+     "start": 18266666,
+     "duration": 1733334
+    },
+    "clip": {
+     "scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "transform": {
+      "x": 0.0,
+      "y": -0.384074074074074
+     },
+     "flip": {}
+    },
+    "common_keyframes": [
+     {
+      "id": "51A95BFE-2F89-4e51-82C5-2D62183CA9ED",
+      "material_id": "",
+      "property_type": "KFTypePositionX",
+      "keyframe_list": [
+       {
+        "id": "A001875F-EEFA-4991-B528-DCE20A3166CE",
+        "time_offset": 650000,
+        "left_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "right_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "values": [
+         0.0
+        ]
+       },
+       {
+        "id": "1BF59E20-F3DC-4caa-A891-327DBA5327D5",
+        "time_offset": 1150000,
+        "left_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "right_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "values": [
+         0.0
+        ]
+       }
+      ]
+     },
+     {
+      "id": "12E97331-DB97-4f97-BD2F-5A46094A5200",
+      "material_id": "",
+      "property_type": "KFTypePositionY",
+      "keyframe_list": [
+       {
+        "id": "E11602D3-3939-4edd-97D7-A3C5D8D18996",
+        "time_offset": 650000,
+        "left_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "right_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "values": [
+         -0.435925925925926
+        ]
+       },
+       {
+        "id": "58F6B184-D108-4460-91AB-A95C0FBAA866",
+        "time_offset": 1150000,
+        "left_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "right_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "values": [
+         -0.384074074074074
+        ]
+       }
+      ]
+     },
+     {
+      "id": "0D5F4FE4-EA69-47f2-894E-C3CF4B0D558A",
+      "material_id": "",
+      "property_type": "KFTypeScaleX",
+      "keyframe_list": [
+       {
+        "id": "FF107F94-EEDE-4a44-982B-B45CE8A9FC43",
+        "time_offset": 650000,
+        "left_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "right_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "values": [
+         1.0
+        ]
+       }
+      ]
+     },
+     {
+      "id": "4C736D4A-079F-4121-A0D9-28D823C86251",
+      "material_id": "",
+      "property_type": "KFTypeRotation",
+      "keyframe_list": [
+       {
+        "id": "3F8B9728-7312-4459-A8CC-6BE70338B7C4",
+        "time_offset": 650000,
+        "left_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "right_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "values": [
+         0.0
+        ]
+       }
+      ]
+     },
+     {
+      "id": "54C2074C-306D-47ef-8248-C1DD45507E88",
+      "material_id": "",
+      "property_type": "KFTypeGlobalAlpha",
+      "keyframe_list": [
+       {
+        "id": "8F93F28B-A267-42b0-BD8D-B0AE05803C0C",
+        "time_offset": 650000,
+        "left_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "right_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "values": [
+         1.0
+        ]
+       },
+       {
+        "id": "C3088819-8DF3-40ea-8050-5447823BD5A9",
+        "time_offset": 1150000,
+        "left_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "right_control": {
+         "x": 0.0,
+         "y": 0.0
+        },
+        "values": [
+         0.304081632653061
+        ]
+       }
+      ]
+     }
+    ],
+    "render_index": 14006
+   },
+   "material": {
+    "recognize_task_id": "6aead7c8c1eb6d01b55008f9_8_2",
+    "id": "67CFAD10-A485-48a2-9330-3A8DF490F798",
+    "recognize_text": "所以给他做一个颏成形术",
+    "recognize_model": "3.3b",
+    "type": "subtitle",
+    "content": "{\"text\":\"颏成形术\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.96078431606292725,0.5372549295425415]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf\",\"id\":\"6807742980271641102\"},\"size\":20,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.5,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,4]}]}",
+    "base_content": "{\"text\":\"颏成形术\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf\",\"id\":\"6807742980271641102\"},\"size\":15,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.5,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,4]}]}",
+    "words": {
+     "start_time": [
+      0,
+      0,
+      484,
+      804,
+      1084,
+      1324,
+      1684
+     ],
+     "end_time": [
+      0,
+      0,
+      804,
+      1004,
+      1124,
+      1524,
+      1964
+     ],
+     "text": [
+      "所以",
+      "给他",
+      "做",
+      "一个",
+      "颏",
+      "成形",
+      "术"
+     ]
+    },
+    "current_words": {},
+    "global_alpha": 0.304081632653061,
+    "combo_info": {},
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "line_spacing": 0.02,
+    "shadow_alpha": 0.9,
+    "shadow_smoothing": 0.45,
+    "shadow_distance": 5.0,
+    "shadow_point": {
+     "x": 0.636396103067893,
+     "y": -0.636396103067893
+    },
+    "shadow_angle": -45.0,
+    "border_width": 0.08,
+    "text_color": "#fff589",
+    "font_size": 20.0,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.7.0.14652/Resources/Font/SystemFont/zh-hans.ttf",
+    "initial_scale": 1.0,
+    "use_effect_default_color": false,
+    "check_flag": 39,
+    "add_type": 1,
+    "operation_type": 2,
+    "group_id": "Auto_1793775564310",
+    "subtitle_keywords": {},
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    }
+   },
+   "content": {
+    "text": "颏成形术",
+    "styles": [
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          0.9607843160629272,
+          0.5372549295425415
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf",
+       "id": "6807742980271641102"
+      },
+      "size": 20,
+      "useLetterColor": true,
+      "shadows": [
+       {
+        "thickness_projection_angle": -45,
+        "thickness_projection_enable": false,
+        "diffuse": 0.02500000037252903,
+        "alpha": 0.5,
+        "distance": 4.999999523162842,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "angle": -45,
+        "thickness_projection_distance": 0
+       }
+      ],
+      "range": [
+       0,
+       4
+      ]
+     }
+    ]
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "5735E050-2447-4587-81F3-C55479C406E0",
+      "type": "sticker_animation",
+      "animations": [
+       {
+        "id": "6724919499042066958",
+        "type": "in",
+        "duration": 500000,
+        "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6724919499042066958/cf0f072aa31d3884ba90362af063f55a",
+        "resource_id": "6724919499042066958",
+        "third_resource_id": "6724919499042066958",
+        "source_platform": 1,
+        "name": "放大",
+        "category_id": "ruchang_fav",
+        "category_name": "收藏",
+        "material_type": "sticker"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "口播-关键词二次弹出": {
+   "source": "11月4日",
+   "canvas": {
+    "width": 2160,
+    "height": 3840
+   },
+   "segment": {
+    "target_timerange": {
+     "start": 16583333,
+     "duration": 566667
+    },
+    "clip": {
+     "scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "transform": {
+      "x": 0.433507432703897,
+      "y": -0.432250494769579
+     },
+     "flip": {}
+    },
+    "common_keyframes": null,
+    "render_index": 14013
+   },
+   "material": {
+    "recognize_task_id": "6aead7c8c1eb6d01b55008f9_8_2",
+    "id": "658EFE46-9B9B-4525-9F8F-70A8A78A7B3A",
+    "recognize_text": "他的下巴有点发育过度",
+    "recognize_model": "3.3b",
+    "type": "subtitle",
+    "content": "{\"text\":\"发育过度\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.96078431606292725,0.5372549295425415]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf\",\"id\":\"6807742980271641102\"},\"size\":15,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.5,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,4]}]}",
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.7.0.14652/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,10],\"size\":8.0}],\"text\":\"他的下巴有点发育过度\"}",
+    "words": {
+     "start_time": [
+      0,
+      160,
+      1120,
+      1680,
+      2800,
+      3240
+     ],
+     "end_time": [
+      40,
+      440,
+      1600,
+      2080,
+      3160,
+      3840
+     ],
+     "text": [
+      "他",
+      "的",
+      "下巴",
+      "有点",
+      "发育",
+      "过度"
+     ]
+    },
+    "current_words": {},
+    "combo_info": {},
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "line_spacing": 0.02,
+    "shadow_alpha": 0.9,
+    "shadow_smoothing": 0.45,
+    "shadow_distance": 5.0,
+    "shadow_point": {
+     "x": 0.636396103067893,
+     "y": -0.636396103067893
+    },
+    "shadow_angle": -45.0,
+    "border_width": 0.08,
+    "text_color": "#fff589",
+    "font_size": 8.0,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.7.0.14652/Resources/Font/SystemFont/zh-hans.ttf",
+    "initial_scale": 1.0,
+    "use_effect_default_color": false,
+    "check_flag": 39,
+    "add_type": 1,
+    "group_id": "Auto_1793775564310",
+    "subtitle_keywords": {},
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    }
+   },
+   "content": {
+    "text": "发育过度",
+    "styles": [
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          0.9607843160629272,
+          0.5372549295425415
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf",
+       "id": "6807742980271641102"
+      },
+      "size": 15,
+      "useLetterColor": true,
+      "shadows": [
+       {
+        "thickness_projection_angle": -45,
+        "thickness_projection_enable": false,
+        "diffuse": 0.02500000037252903,
+        "alpha": 0.5,
+        "distance": 4.999999523162842,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "angle": -45,
+        "thickness_projection_distance": 0
+       }
+      ],
+      "range": [
+       0,
+       4
+      ]
+     }
+    ]
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "62F7F84B-06CA-4c3e-800B-15EF8960D439",
+      "type": "sticker_animation",
+      "animations": [
+       {
+        "id": "8058189",
+        "type": "in",
+        "duration": 433333,
+        "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/8058189/7a2b94056fe6c1cba19e27a986cdcb64",
+        "resource_id": "7184797276181631546",
+        "third_resource_id": "0",
+        "name": "弹入跳动",
+        "category_id": "ruchang_fav",
+        "category_name": "收藏",
+        "material_type": "sticker"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "科普-顶部免责声明": {
+   "source": "11月4日",
+   "canvas": {
+    "width": 2160,
+    "height": 3840
+   },
+   "segment": {
+    "target_timerange": {
+     "start": 6600000,
+     "duration": 15216666
+    },
+    "clip": {
+     "scale": {
+      "x": 0.688196915776987,
+      "y": 0.948937615481733
+     },
+     "transform": {
+      "x": 0.0,
+      "y": 0.826633165829145
+     },
+     "flip": {}
+    },
+    "common_keyframes": null,
+    "render_index": 14011
+   },
+   "material": {
+    "id": "FD5CB4AF-A6B4-467f-86EB-F3BD6C561C8C",
+    "type": "text",
+    "content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"gradient\":{\"alpha\":[],\"angle\":0.0,\"color\":[],\"mode\":\"all\",\"percent\":[],\"style\":\"linear\"},\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]},\"texture\":{\"alpha\":1.0,\"angle\":0.0,\"blend\":\"no\",\"flip\":[],\"path\":\"\",\"playSpeed\":1.0,\"range\":0,\"scale\":1.0,\"stretchMode\":\"fit\",\"wrapMode\":\"repeat\"}}},\"font\":{\"id\":\"6740435892441190919\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349309/71a73f7e297831936018c928d61ce2b8/新青年体-文跃新青年体.ttf\"},\"range\":[0,30],\"size\":9.0,\"strokes\":[{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[0.0,0.0,0.0]}},\"width\":0.07999999821186066}],\"useLetterColor\":true}],\"text\":\"本视频仅作为医疗科普\\n不作为任何广告宣传 如有疑问请线下就医\"}",
+    "words": {},
+    "current_words": {},
+    "global_alpha": 0.351020408163265,
+    "combo_info": {},
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "line_spacing": 0.02,
+    "shadow_alpha": 0.9,
+    "shadow_smoothing": 0.45,
+    "shadow_distance": 5.0,
+    "shadow_point": {
+     "x": 0.636396103067893,
+     "y": -0.636396103067893
+    },
+    "shadow_angle": -45.0,
+    "border_color": "#000000",
+    "border_width": 0.079999998211861,
+    "text_color": "#ffffff",
+    "font_size": 9.0,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.7.0.14652/Resources/Font/新青年体.ttf",
+    "font_resource_id": "6740435892441190919",
+    "initial_scale": 1.0,
+    "use_effect_default_color": false,
+    "check_flag": 15,
+    "fixed_width": 652.0634651184082,
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    }
+   },
+   "content": {
+    "styles": [
+     {
+      "fill": {
+       "alpha": 1.0,
+       "content": {
+        "gradient": {
+         "alpha": [],
+         "angle": 0.0,
+         "color": [],
+         "mode": "all",
+         "percent": [],
+         "style": "linear"
+        },
+        "render_type": "solid",
+        "solid": {
+         "alpha": 1.0,
+         "color": [
+          1.0,
+          1.0,
+          1.0
+         ]
+        },
+        "texture": {
+         "alpha": 1.0,
+         "angle": 0.0,
+         "blend": "no",
+         "flip": [],
+         "path": "",
+         "playSpeed": 1.0,
+         "range": 0,
+         "scale": 1.0,
+         "stretchMode": "fit",
+         "wrapMode": "repeat"
+        }
+       }
+      },
+      "font": {
+       "id": "6740435892441190919",
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349309/71a73f7e297831936018c928d61ce2b8/新青年体-文跃新青年体.ttf"
+      },
+      "range": [
+       0,
+       30
+      ],
+      "size": 9.0,
+      "strokes": [
+       {
+        "alpha": 1.0,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "alpha": 1.0,
+          "color": [
+           0.0,
+           0.0,
+           0.0
+          ]
+         }
+        },
+        "width": 0.07999999821186066
+       }
+      ],
+      "useLetterColor": true
+     }
+    ],
+    "text": "本视频仅作为医疗科普\n不作为任何广告宣传 如有疑问请线下就医"
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "50EF098C-5F57-4580-AA29-024E21F06D77",
+      "type": "sticker_animation",
+      "animations": [
+       {
+        "id": "6724916044072227332",
+        "type": "in",
+        "duration": 500000,
+        "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6724916044072227332/40859aa05ff9f3e3a3f0de7bfead1c42",
+        "resource_id": "6724916044072227332",
+        "third_resource_id": "6724916044072227332",
+        "source_platform": 1,
+        "name": "渐显",
+        "category_id": "ruchang",
+        "category_name": "入场",
+        "material_type": "sticker"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "案例-底部免责声明": {
+   "source": "11月17日 (2)",
+   "canvas": {
+    "width": 1600,
+    "height": 2848
+   },
+   "segment": {
+    "target_timerange": {
+     "duration": 22266666
+    },
+    "clip": {
+     "scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "transform": {
+      "x": 0.0,
+      "y": -0.862287189139296
+     },
+     "flip": {}
+    },
+    "common_keyframes": null,
+    "render_index": 14018
+   },
+   "material": {
+    "id": "DD8033C8-70F7-41c0-B41B-01B67970EFC0",
+    "type": "text",
+    "content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"gradient\":{\"alpha\":[],\"angle\":0.0,\"color\":[],\"mode\":\"all\",\"percent\":[],\"style\":\"linear\"},\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]},\"texture\":{\"alpha\":1.0,\"angle\":0.0,\"blend\":\"no\",\"flip\":[],\"path\":\"\",\"playSpeed\":1.0,\"range\":0,\"scale\":1.0,\"stretchMode\":\"fit\",\"wrapMode\":\"repeat\"}}},\"font\":{\"id\":\"6740435494053614093\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/后现代体.otf\"},\"italic\":true,\"range\":[0,34],\"shadows\":[{\"alpha\":0.5,\"angle\":-45.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[0.0,0.0,0.0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842}],\"size\":7.0,\"useLetterColor\":true}],\"text\":\"出境方均已征得本人同意 真实案例\\n内容仅供参考 如有不适 请线下就医\"}",
+    "words": {},
+    "current_words": {},
+    "global_alpha": 0.95,
+    "combo_info": {},
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "line_spacing": 0.12,
+    "has_shadow": true,
+    "shadow_color": "#000000",
+    "shadow_alpha": 0.5,
+    "shadow_smoothing": 0.450000006705523,
+    "shadow_distance": 4.999999523162842,
+    "shadow_point": {
+     "x": 0.636396042376431,
+     "y": -0.636396042376431
+    },
+    "shadow_angle": -45.0,
+    "border_width": 0.08,
+    "text_color": "#ffffff",
+    "font_size": 7.0,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/后现代体.otf",
+    "font_resource_id": "6740435494053614093",
+    "initial_scale": 1.0,
+    "use_effect_default_color": false,
+    "italic_degree": 10,
+    "check_flag": 39,
+    "fixed_width": 545.6444406509399,
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    }
+   },
+   "content": {
+    "styles": [
+     {
+      "fill": {
+       "alpha": 1.0,
+       "content": {
+        "gradient": {
+         "alpha": [],
+         "angle": 0.0,
+         "color": [],
+         "mode": "all",
+         "percent": [],
+         "style": "linear"
+        },
+        "render_type": "solid",
+        "solid": {
+         "alpha": 1.0,
+         "color": [
+          1.0,
+          1.0,
+          1.0
+         ]
+        },
+        "texture": {
+         "alpha": 1.0,
+         "angle": 0.0,
+         "blend": "no",
+         "flip": [],
+         "path": "",
+         "playSpeed": 1.0,
+         "range": 0,
+         "scale": 1.0,
+         "stretchMode": "fit",
+         "wrapMode": "repeat"
+        }
+       }
+      },
+      "font": {
+       "id": "6740435494053614093",
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/后现代体.otf"
+      },
+      "italic": true,
+      "range": [
+       0,
+       34
+      ],
+      "shadows": [
+       {
+        "alpha": 0.5,
+        "angle": -45.0,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "alpha": 1.0,
+          "color": [
+           0.0,
+           0.0,
+           0.0
+          ]
+         }
+        },
+        "diffuse": 0.02500000037252903,
+        "distance": 4.999999523162842
+       }
+      ],
+      "size": 7.0,
+      "useLetterColor": true
+     }
+    ],
+    "text": "出境方均已征得本人同意 真实案例\n内容仅供参考 如有不适 请线下就医"
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "FD2A06A2-B683-4c97-BB5A-27CEF68779FF",
+      "type": "sticker_animation"
+     }
+    }
+   ]
+  },
+  "科普-医生名片": {
+   "source": "10月29日 (1)",
+   "canvas": {
+    "width": 1080,
+    "height": 1920
+   },
+   "segment": {
+    "target_timerange": {
+     "duration": 7966666
+    },
+    "clip": {
+     "scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "transform": {
+      "x": -0.248,
+      "y": 0.689887640449438
+     },
+     "flip": {}
+    },
+    "common_keyframes": null,
+    "render_index": 14026
+   },
+   "material": {
+    "id": "70FE54B7-9800-46f9-B89A-71C57644DA5C",
+    "type": "text",
+    "content": "{\"text\":\"姓名\\n口腔颌面外科副主任医师\\n正颌手术近万例\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.5372549295425415,0.125490203499794]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7312719210373714459/06ab9abe9d2e6f4d10152bafe691738c/字语咏楷体.ttf\",\"id\":\"7312719210373714459\"},\"size\":10.391634941101074,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.49591836333274841,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,22]}]}",
+    "words": {},
+    "current_words": {},
+    "combo_info": {},
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "line_spacing": 0.02,
+    "has_shadow": true,
+    "shadow_color": "#000000",
+    "shadow_alpha": 0.495918363332748,
+    "shadow_smoothing": 0.450000017881393,
+    "shadow_distance": 5.0,
+    "shadow_point": {
+     "x": 0.636396103067893,
+     "y": -0.636396103067893
+    },
+    "shadow_angle": -45.0,
+    "border_color": "#000000",
+    "border_width": 0.079999998211861,
+    "text_color": "#ff8920",
+    "font_size": 10.391634941101074,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7312719210373714459/06ab9abe9d2e6f4d10152bafe691738c/字语咏楷体.ttf",
+    "font_resource_id": "7312719210373714459",
+    "initial_scale": 1.0,
+    "use_effect_default_color": false,
+    "check_flag": 39,
+    "font_source_platform": 1,
+    "fonts": [
+     {
+      "id": "3F941285-1902-4be0-90F2-D43037D76FCD",
+      "resource_id": "7312719210373714459",
+      "category_id": "favoured",
+      "category_name": "我的收藏",
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7312719210373714459/06ab9abe9d2e6f4d10152bafe691738c/字语咏楷体.ttf",
+      "effect_id": "7312719210373714459",
+      "title": "字语咏楷体",
+      "request_id": "2026102911435521BA1F093A500101804B"
+     }
+    ],
+    "force_apply_line_max_width": true,
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    }
+   },
+   "content": {
+    "text": "姓名\n口腔颌面外科副主任医师\n正颌手术近万例",
+    "styles": [
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          0.5372549295425415,
+          0.125490203499794
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7312719210373714459/06ab9abe9d2e6f4d10152bafe691738c/字语咏楷体.ttf",
+       "id": "7312719210373714459"
+      },
+      "size": 10.391634941101074,
+      "useLetterColor": true,
+      "shadows": [
+       {
+        "thickness_projection_angle": -45,
+        "thickness_projection_enable": false,
+        "diffuse": 0.02500000037252903,
+        "alpha": 0.4959183633327484,
+        "distance": 4.999999523162842,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "angle": -45,
+        "thickness_projection_distance": 0
+       }
+      ],
+      "range": [
+       0,
+       22
+      ]
+     }
+    ]
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "83AAFDAC-C10B-4cca-B089-B7C31B912D72",
+      "type": "sticker_animation",
+      "animations": [
+       {
+        "id": "1644304",
+        "type": "in",
+        "duration": 766666,
+        "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/1644304/40859aa05ff9f3e3a3f0de7bfead1c42",
+        "resource_id": "6724916044072227332",
+        "third_resource_id": "0",
+        "name": "渐显",
+        "category_id": "ruchang_fav",
+        "category_name": "收藏",
+        "material_type": "sticker"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "案例-顶部标题": {
+   "source": "10月27日 (2)",
+   "canvas": {
+    "width": 720,
+    "height": 1280
+   },
+   "segment": {
+    "target_timerange": {
+     "duration": 23833333
+    },
+    "clip": {
+     "scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "transform": {
+      "x": 0.0,
+      "y": 0.754980079681275
+     },
+     "flip": {}
+    },
+    "common_keyframes": null,
+    "render_index": 14011
+   },
+   "material": {
+    "id": "7870EE27-9916-4105-98EB-7229D5375EFF",
+    "type": "text",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0.7176470756530762,0.10980392247438431,0.10980392247438431]}}},\"font\":{\"id\":\"6740435892441190919\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349309/71a73f7e297831936018c928d61ce2b8/新青年体-文跃新青年体.ttf\"},\"range\":[0,9],\"size\":15,\"strokes\":[{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}},\"mode\":0,\"width\":0.07999999821186066}],\"useLetterColor\":true},{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"6740435892441190919\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349309/71a73f7e297831936018c928d61ce2b8/新青年体-文跃新青年体.ttf\"},\"range\":[9,10],\"size\":15},{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,0.8705882430076599,0.0]}}},\"font\":{\"id\":\"6740435892441190919\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349309/71a73f7e297831936018c928d61ce2b8/新青年体-文跃新青年体.ttf\"},\"range\":[10,21],\"size\":15,\"strokes\":[{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[0.0,0.0,0.0]}},\"width\":0.07999999821186066}],\"useLetterColor\":true},{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"6740435892441190919\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349309/71a73f7e297831936018c928d61ce2b8/新青年体-文跃新青年体.ttf\"},\"range\":[21,30],\"size\":15}],\"text\":\"30+宝妈严重嘴凸\\n给自己40岁的生日礼物\\n术后老公问这是谁\"}",
+    "words": {},
+    "current_words": {},
+    "combo_info": {},
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "line_spacing": 0.02,
+    "shadow_alpha": 0.9,
+    "shadow_smoothing": 0.45,
+    "shadow_distance": 5.0,
+    "shadow_point": {
+     "x": 0.636396103067893,
+     "y": -0.636396103067893
+    },
+    "shadow_angle": -45.0,
+    "border_color": "#000000",
+    "border_width": 0.08,
+    "text_color": "#ffde00",
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.6.0.14552/Resources/Font/新青年体.ttf",
+    "font_resource_id": "6740435892441190919",
+    "initial_scale": 1.0,
+    "use_effect_default_color": false,
+    "is_rich_text": true,
+    "check_flag": 15,
+    "fonts": [
+     {
+      "id": "3814075F-AF7B-4497-8050-AE424B5AD73A",
+      "resource_id": "6740435892441190919",
+      "category_id": "preset_5914019",
+      "category_name": "热门",
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349309/71a73f7e297831936018c928d61ce2b8/新青年体-文跃新青年体.ttf",
+      "effect_id": "6740435892441190919",
+      "title": "新青年体"
+     }
+    ],
+    "background_color": "#000000",
+    "force_apply_line_max_width": true,
+    "fixed_width": 719.976053237915,
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    }
+   },
+   "content": {
+    "styles": [
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          0.7176470756530762,
+          0.10980392247438431,
+          0.10980392247438431
+         ]
+        }
+       }
+      },
+      "font": {
+       "id": "6740435892441190919",
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349309/71a73f7e297831936018c928d61ce2b8/新青年体-文跃新青年体.ttf"
+      },
+      "range": [
+       0,
+       9
+      ],
+      "size": 15,
+      "strokes": [
+       {
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           1,
+           1,
+           1
+          ]
+         }
+        },
+        "mode": 0,
+        "width": 0.07999999821186066
+       }
+      ],
+      "useLetterColor": true
+     },
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          1,
+          1
+         ]
+        }
+       }
+      },
+      "font": {
+       "id": "6740435892441190919",
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349309/71a73f7e297831936018c928d61ce2b8/新青年体-文跃新青年体.ttf"
+      },
+      "range": [
+       9,
+       10
+      ],
+      "size": 15
+     },
+     {
+      "fill": {
+       "alpha": 1.0,
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "alpha": 1.0,
+         "color": [
+          1.0,
+          0.8705882430076599,
+          0.0
+         ]
+        }
+       }
+      },
+      "font": {
+       "id": "6740435892441190919",
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349309/71a73f7e297831936018c928d61ce2b8/新青年体-文跃新青年体.ttf"
+      },
+      "range": [
+       10,
+       21
+      ],
+      "size": 15,
+      "strokes": [
+       {
+        "alpha": 1.0,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "alpha": 1.0,
+          "color": [
+           0.0,
+           0.0,
+           0.0
+          ]
+         }
+        },
+        "width": 0.07999999821186066
+       }
+      ],
+      "useLetterColor": true
+     },
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          1,
+          1
+         ]
+        }
+       }
+      },
+      "font": {
+       "id": "6740435892441190919",
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349309/71a73f7e297831936018c928d61ce2b8/新青年体-文跃新青年体.ttf"
+      },
+      "range": [
+       21,
+       30
+      ],
+      "size": 15
+     }
+    ],
+    "text": "30+宝妈严重嘴凸\n给自己40岁的生日礼物\n术后老公问这是谁"
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "70AA83F6-743F-4171-B909-958F52E737F5",
+      "type": "sticker_animation"
+     }
+    }
+   ]
+  },
+  "顶部小标签": {
+   "source": "10月29日 (1)",
+   "canvas": {
+    "width": 1080,
+    "height": 1920
+   },
+   "segment": {
+    "target_timerange": {
+     "start": 7966666,
+     "duration": 9733334
+    },
+    "clip": {
+     "scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "transform": {
+      "x": 0.0,
+      "y": 0.755056179775281
+     },
+     "flip": {}
+    },
+    "common_keyframes": null,
+    "render_index": 14027
+   },
+   "material": {
+    "id": "69377A2A-0D5D-45a2-A36A-61C731FEF0CE",
+    "type": "text",
+    "content": "{\"text\":\"正颌3D动画演示\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.6.0.14552/Resources/Font/新青年体.ttf\",\"id\":\"6740435892441190919\"},\"size\":15,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.49591836333274841,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,8]}]}",
+    "words": {},
+    "current_words": {},
+    "combo_info": {},
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "line_spacing": 0.02,
+    "has_shadow": true,
+    "shadow_color": "#000000",
+    "shadow_alpha": 0.495918363332748,
+    "shadow_smoothing": 0.450000017881393,
+    "shadow_distance": 5.0,
+    "shadow_point": {
+     "x": 0.636396103067893,
+     "y": -0.636396103067893
+    },
+    "shadow_angle": -45.0,
+    "border_width": 0.08,
+    "text_color": "#FFFFFF",
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.6.0.14552/Resources/Font/新青年体.ttf",
+    "font_resource_id": "6740435892441190919",
+    "initial_scale": 1.0,
+    "check_flag": 39,
+    "fonts": [
+     {
+      "id": "EAC97B64-A4E9-4563-AA3A-9AE9FB071256",
+      "resource_id": "6740435892441190919",
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.6.0.14552/Resources/Font/新青年体.ttf",
+      "effect_id": "6740435892441190919",
+      "title": "新青年体"
+     }
+    ],
+    "force_apply_line_max_width": true,
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    }
+   },
+   "content": {
+    "text": "正颌3D动画演示",
+    "styles": [
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          1,
+          1
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.6.0.14552/Resources/Font/新青年体.ttf",
+       "id": "6740435892441190919"
+      },
+      "size": 15,
+      "shadows": [
+       {
+        "thickness_projection_angle": -45,
+        "thickness_projection_enable": false,
+        "diffuse": 0.02500000037252903,
+        "alpha": 0.4959183633327484,
+        "distance": 4.999999523162842,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "angle": -45,
+        "thickness_projection_distance": 0
+       }
+      ],
+      "range": [
+       0,
+       8
+      ]
+     }
+    ]
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "F83C9559-5E57-474a-834A-01227795CED1",
+      "type": "sticker_animation",
+      "animations": [
+       {
+        "id": "1644304",
+        "type": "in",
+        "duration": 500000,
+        "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/1644304/40859aa05ff9f3e3a3f0de7bfead1c42",
+        "resource_id": "6724916044072227332",
+        "third_resource_id": "0",
+        "name": "渐显",
+        "category_id": "ruchang_fav",
+        "category_name": "收藏",
+        "material_type": "sticker"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "采访-提问(斜贴)": {
+   "source": "10月17日 (2)",
+   "canvas": {
+    "height": 1920,
+    "ratio": "original",
+    "width": 1080
+   },
+   "segment": {
+    "target_timerange": {
+     "start": 6933333,
+     "duration": 1733333
+    },
+    "clip": {
+     "rotation": 14.043967974618203,
+     "transform": {
+      "y": -0.23323301805675,
+      "x": 0.533862704508594
+     },
+     "flip": {
+      "horizontal": false,
+      "vertical": false
+     },
+     "scale": {
+      "y": 0.602293123764037,
+      "x": 0.602293123764037
+     },
+     "alpha": 1
+    },
+    "common_keyframes": [],
+    "render_index": 14006
+   },
+   "material": {
+    "recognize_task_id": "",
+    "text_size": 30,
+    "use_effect_default_color": false,
+    "single_char_bg_color": "",
+    "operation_type": 0,
+    "single_char_bg_width": 0,
+    "font_resource_id": "7078971008769593887",
+    "adjust_params": [],
+    "single_char_bg_horizontal_offset": 0,
+    "font_source_platform": 1,
+    "font_size": 15,
+    "text_loop_on_path": false,
+    "is_batch_replace": false,
+    "relevance_segment": [],
+    "line_spacing": 0.02,
+    "sub_type": 0,
+    "initial_scale": 1,
+    "sub_template_id": -1,
+    "fixed_width": 535.4419383553789,
+    "multi_language_current": "none",
+    "border_width": 0.019316239282489,
+    "is_rich_text": false,
+    "line_max_width": 0.82,
+    "background_color": "",
+    "shadow_color": "#000000",
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7078971008769593887/4f96b92a0023d2da2a4c9cb4e09e9565/造字工房俊雅体.ttf",
+    "content": "{\"text\":\"你为什么想做这个正颌\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.96078431606292725,0.5372549295425415]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7078971008769593887/4f96b92a0023d2da2a4c9cb4e09e9565/造字工房俊雅体.ttf\",\"id\":\"7078971008769593887\"},\"strokes\":[{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"width\":0.019316239282488823,\"mode\":0}],\"size\":15,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.44871795177459717,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,10]}]}",
+    "is_words_linear": false,
+    "lyrics_template": {
+     "panel": "",
+     "resource_id": "",
+     "effect_id": "",
+     "request_id": "",
+     "category_name": "",
+     "path": "",
+     "category_id": "",
+     "resource_name": ""
+    },
+    "border_alpha": 1,
+    "recognize_type": 0,
+    "type": "text",
+    "ssml_content": "",
+    "line_feed": 1,
+    "italic_degree": 0,
+    "background_horizontal_offset": 0,
+    "source_from": "",
+    "font_third_resource_id": "",
+    "inner_padding": -1,
+    "subtitle_template_original_fontsize": 0,
+    "is_lyric_effect": false,
+    "font_name": "",
+    "letter_spacing": 0,
+    "fixed_height": -1,
+    "autoAdaptCanvasEnabled": false,
+    "words": {
+     "start_time": [],
+     "text": [],
+     "end_time": []
+    },
+    "oneline_cutoff": false,
+    "bold_width": 0,
+    "border_color": "#000000",
+    "original_size": [],
+    "underline_offset": 0.22,
+    "current_words": {
+     "start_time": [],
+     "text": [],
+     "end_time": []
+    },
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7078971008769593887/4f96b92a0023d2da2a4c9cb4e09e9565/造字工房俊雅体.ttf",
+      "effect_id": "7078971008769593887",
+      "id": "14199DB3-0737-47d9-8C6D-B896A060D938",
+      "file_uri": "",
+      "category_id": "",
+      "third_resource_id": "",
+      "team_id": "",
+      "resource_id": "7078971008769593887",
+      "title": "俊雅体",
+      "request_id": "20261018085123514FDE2E18E9540E49BB",
+      "category_name": ""
+     }
+    ],
+    "single_char_bg_height": 0,
+    "background_vertical_offset": 0,
+    "preset_category": "",
+    "force_apply_line_max_width": true,
+    "font_url": "",
+    "shadow_alpha": 0.448717951774597,
+    "preset_has_set_alignment": false,
+    "font_team_id": "",
+    "background_style": 0,
+    "background_alpha": 1,
+    "preset_category_id": "",
+    "preset_name": "",
+    "underline": false,
+    "preset_id": "",
+    "group_id": "",
+    "text_preset_resource_id": "",
+    "shadow_angle": -45,
+    "tts_auto_update": false,
+    "single_char_bg_vertical_offset": 0,
+    "shape_clip_x": false,
+    "language": "",
+    "global_alpha": 1,
+    "underline_width": 0.05,
+    "single_char_bg_alpha": 1,
+    "caption_template_info": {
+     "source_platform": 0,
+     "path": "",
+     "effect_id": "",
+     "category_id": "",
+     "third_resource_id": "",
+     "resource_id": "",
+     "category_name": "",
+     "is_new": false,
+     "request_id": "",
+     "resource_name": ""
+    },
+    "text_color": "#fff589",
+    "single_char_bg_enable": false,
+    "background_fill": "",
+    "style_name": "",
+    "font_category_id": "",
+    "background_height": 0.14,
+    "background_width": 0.14,
+    "name": "",
+    "enable_path_typesetting": false,
+    "background_round_radius": 0,
+    "offset_on_path": 0,
+    "preset_index": 0,
+    "add_type": 0,
+    "font_category_name": "",
+    "ktv_color": "",
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "check_flag": 47,
+    "shadow_smoothing": 0.450000017881393,
+    "text_typesetting_paths_file": "",
+    "single_char_bg_round_radius": 0.3,
+    "font_id": "",
+    "translate_original_text": "",
+    "combo_info": {
+     "text_templates": []
+    },
+    "shadow_thickness_projection_angle": 0,
+    "recognize_text": "",
+    "shape_clip_y": false,
+    "shadow_thickness_projection_distance": 0,
+    "text_to_audio_ids": [],
+    "border_mode": 0,
+    "base_content": "",
+    "font_title": "none",
+    "text_typesetting_path_index": 0,
+    "text_exceeds_path_process_type": 0,
+    "id": "EF6468AC-C39F-4229-8901-D8A35B7E07E4",
+    "typesetting": 0,
+    "shadow_thickness_projection_enable": false,
+    "alignment": 1,
+    "lyric_group_id": "",
+    "punc_model": "",
+    "recognize_model": "",
+    "shadow_distance": 5,
+    "cutoff_postfix": "",
+    "text_alpha": 1,
+    "layer_weight": 1,
+    "has_shadow": true
+   },
+   "content": {
+    "text": "你为什么想做这个正颌",
+    "styles": [
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          0.9607843160629272,
+          0.5372549295425415
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7078971008769593887/4f96b92a0023d2da2a4c9cb4e09e9565/造字工房俊雅体.ttf",
+       "id": "7078971008769593887"
+      },
+      "strokes": [
+       {
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "width": 0.019316239282488823,
+        "mode": 0
+       }
+      ],
+      "size": 15,
+      "useLetterColor": true,
+      "shadows": [
+       {
+        "thickness_projection_angle": -45,
+        "thickness_projection_enable": false,
+        "diffuse": 0.02500000037252903,
+        "alpha": 0.44871795177459717,
+        "distance": 4.999999523162842,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "angle": -45,
+        "thickness_projection_distance": 0
+       }
+      ],
+      "range": [
+       0,
+       10
+      ]
+     }
+    ]
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "75DAC6C1-2E95-46f3-855D-C97E3DC4D7F1",
+      "type": "sticker_animation",
+      "animations": [
+       {
+        "source_platform": 1,
+        "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6724921985282871816/f5506a1b5ebcf9d0636d7809bf3cb81a",
+        "category_name": "入场",
+        "request_id": "20261018085125E1EEB316BE5007109770",
+        "id": "6724921985282871816",
+        "duration": 366666,
+        "category_id": "ruchang",
+        "third_resource_id": "6724921985282871816",
+        "material_type": "sticker",
+        "resource_id": "6724921985282871816",
+        "name": "向下滑动",
+        "start": 0,
+        "panel": "",
+        "type": "in",
+        "platform": "all"
+       }
+      ],
+      "multi_language_current": "none"
+     }
+    }
+   ]
+  },
+  "采访-回答主字幕": {
+   "source": "10月17日 (2)",
+   "canvas": {
+    "height": 1920,
+    "ratio": "original",
+    "width": 1080
+   },
+   "segment": {
+    "target_timerange": {
+     "start": 17633333,
+     "duration": 966667
+    },
+    "clip": {
+     "rotation": 0,
+     "transform": {
+      "y": -0.255154503796222,
+      "x": 0
+     },
+     "flip": {
+      "horizontal": false,
+      "vertical": false
+     },
+     "scale": {
+      "y": 0.779094451504631,
+      "x": 0.779094451504631
+     },
+     "alpha": 1
+    },
+    "common_keyframes": [],
+    "render_index": 14014
+   },
+   "material": {
+    "subtitle_keywords": {
+     "range": []
+    },
+    "recognize_task_id": "a6dc3af6-7161-4fdd-832b-407714e1c2d0",
+    "text_size": 30,
+    "use_effect_default_color": true,
+    "single_char_bg_color": "",
+    "operation_type": 0,
+    "single_char_bg_width": 0,
+    "font_resource_id": "7423616268952932902",
+    "adjust_params": [],
+    "single_char_bg_horizontal_offset": 0,
+    "font_source_platform": 1,
+    "font_size": 18,
+    "text_loop_on_path": false,
+    "is_batch_replace": false,
+    "relevance_segment": [],
+    "line_spacing": 0.02,
+    "sub_type": 0,
+    "initial_scale": 1,
+    "sub_template_id": -1,
+    "fixed_width": 823.1472015380859,
+    "multi_language_current": "none",
+    "border_width": 0.08,
+    "is_rich_text": false,
+    "line_max_width": 0.82,
+    "background_color": "",
+    "shadow_color": "#000000",
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7423616268952932902/ab6662733ccf500d7de099211e31423c/知新体.ttf",
+    "content": "{\"text\":\"她跟我讲了以后\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7423616268952932902/ab6662733ccf500d7de099211e31423c/知新体.ttf\",\"id\":\"7423616268952932902\"},\"size\":18,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.899999976158142,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,7]}]}",
+    "is_words_linear": false,
+    "lyrics_template": {
+     "panel": "",
+     "resource_id": "",
+     "effect_id": "",
+     "request_id": "",
+     "category_name": "",
+     "path": "",
+     "category_id": "",
+     "resource_name": ""
+    },
+    "border_alpha": 1,
+    "recognize_type": 0,
+    "type": "subtitle",
+    "ssml_content": "",
+    "line_feed": 1,
+    "italic_degree": 0,
+    "background_horizontal_offset": 0,
+    "source_from": "",
+    "font_third_resource_id": "",
+    "inner_padding": -1,
+    "subtitle_template_original_fontsize": 0,
+    "is_lyric_effect": false,
+    "font_name": "",
+    "letter_spacing": 0,
+    "fixed_height": -1,
+    "autoAdaptCanvasEnabled": false,
+    "words": {
+     "start_time": [
+      30416,
+      30576,
+      30896
+     ],
+     "text": [
+      "让",
+      "对方",
+      "觉得"
+     ],
+     "end_time": [
+      30576,
+      30896,
+      31256
+     ]
+    },
+    "oneline_cutoff": false,
+    "bold_width": 0,
+    "border_color": "",
+    "original_size": [],
+    "underline_offset": 0.22,
+    "current_words": {
+     "start_time": [],
+     "text": [],
+     "end_time": []
+    },
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7423616268952932902/ab6662733ccf500d7de099211e31423c/知新体.ttf",
+      "effect_id": "7423616268952932902",
+      "id": "99D486D1-5CBF-4800-8DD5-1EDDB101D774",
+      "file_uri": "",
+      "category_id": "favoured",
+      "third_resource_id": "",
+      "team_id": "",
+      "resource_id": "7423616268952932902",
+      "title": "知新体",
+      "request_id": "",
+      "category_name": "我的收藏"
+     }
+    ],
+    "single_char_bg_height": 0,
+    "background_vertical_offset": 0,
+    "preset_category": "",
+    "force_apply_line_max_width": false,
+    "font_url": "",
+    "shadow_alpha": 0.899999976158142,
+    "preset_has_set_alignment": false,
+    "font_team_id": "",
+    "background_style": 0,
+    "background_alpha": 1,
+    "preset_category_id": "",
+    "preset_name": "",
+    "underline": false,
+    "preset_id": "",
+    "group_id": "",
+    "text_preset_resource_id": "",
+    "shadow_angle": -45,
+    "tts_auto_update": false,
+    "single_char_bg_vertical_offset": 0,
+    "shape_clip_x": false,
+    "language": "",
+    "global_alpha": 1,
+    "underline_width": 0.05,
+    "single_char_bg_alpha": 1,
+    "caption_template_info": {
+     "source_platform": 0,
+     "path": "",
+     "effect_id": "",
+     "category_id": "",
+     "third_resource_id": "",
+     "resource_id": "",
+     "category_name": "",
+     "is_new": false,
+     "request_id": "",
+     "resource_name": ""
+    },
+    "text_color": "#FFFFFF",
+    "single_char_bg_enable": false,
+    "background_fill": "",
+    "style_name": "",
+    "font_category_id": "",
+    "background_height": 0.14,
+    "background_width": 0.14,
+    "name": "",
+    "enable_path_typesetting": false,
+    "background_round_radius": 0,
+    "offset_on_path": 0,
+    "preset_index": 0,
+    "add_type": 1,
+    "font_category_name": "",
+    "ktv_color": "",
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "check_flag": 39,
+    "shadow_smoothing": 0.450000017881393,
+    "text_typesetting_paths_file": "",
+    "single_char_bg_round_radius": 0.3,
+    "font_id": "",
+    "translate_original_text": "让对方觉得",
+    "combo_info": {
+     "text_templates": []
+    },
+    "shadow_thickness_projection_angle": 0,
+    "recognize_text": "让对方觉得",
+    "shape_clip_y": false,
+    "shadow_thickness_projection_distance": 0,
+    "text_to_audio_ids": [],
+    "border_mode": 0,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"D:/剪映/JianyingPro/11.0.0.14267/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,5],\"size\":8.0}],\"text\":\"让对方觉得\"}",
+    "font_title": "none",
+    "text_typesetting_path_index": 0,
+    "text_exceeds_path_process_type": 0,
+    "id": "3CCDA301-D9C5-4fef-AF6F-76812CEDBCAC",
+    "typesetting": 0,
+    "shadow_thickness_projection_enable": false,
+    "alignment": 1,
+    "lyric_group_id": "",
+    "punc_model": "",
+    "recognize_model": "",
+    "shadow_distance": 5,
+    "cutoff_postfix": "",
+    "text_alpha": 1,
+    "layer_weight": 1,
+    "has_shadow": true
+   },
+   "content": {
+    "text": "她跟我讲了以后",
+    "styles": [
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          1,
+          1
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7423616268952932902/ab6662733ccf500d7de099211e31423c/知新体.ttf",
+       "id": "7423616268952932902"
+      },
+      "size": 18,
+      "shadows": [
+       {
+        "thickness_projection_angle": -45,
+        "thickness_projection_enable": false,
+        "diffuse": 0.02500000037252903,
+        "alpha": 0.899999976158142,
+        "distance": 4.999999523162842,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "angle": -45,
+        "thickness_projection_distance": 0
+       }
+      ],
+      "range": [
+       0,
+       7
+      ]
+     }
+    ]
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "51D5217D-E23D-43d0-ABC8-F056E0D717E0",
+      "type": "sticker_animation",
+      "animations": [],
+      "multi_language_current": "none"
+     }
+    }
+   ]
+  },
+  "采访-负面重点(暗红)": {
+   "source": "10月17日 (2)",
+   "canvas": {
+    "height": 1920,
+    "ratio": "original",
+    "width": 1080
+   },
+   "segment": {
+    "target_timerange": {
+     "start": 48800000,
+     "duration": 1366666
+    },
+    "clip": {
+     "rotation": 0,
+     "transform": {
+      "y": -0.261648215821152,
+      "x": 0.022935779816514
+     },
+     "flip": {
+      "horizontal": false,
+      "vertical": false
+     },
+     "scale": {
+      "y": 1,
+      "x": 1
+     },
+     "alpha": 1
+    },
+    "common_keyframes": [],
+    "render_index": 14000
+   },
+   "material": {
+    "recognize_task_id": "non_cache:3ae9176f09357022027d6893a794b714:35ee2c0b-7673-428d-bf00-af62096ed3d6:false:2:[wordsPerLine]16",
+    "text_size": 30,
+    "use_effect_default_color": false,
+    "single_char_bg_color": "",
+    "operation_type": 0,
+    "single_char_bg_width": 0,
+    "font_resource_id": "7078971008769593887",
+    "adjust_params": [],
+    "single_char_bg_horizontal_offset": 0,
+    "font_source_platform": 0,
+    "font_size": 24,
+    "text_loop_on_path": false,
+    "is_batch_replace": false,
+    "relevance_segment": [],
+    "line_spacing": 0.02,
+    "sub_type": 0,
+    "initial_scale": 1,
+    "sub_template_id": -1,
+    "fixed_width": -1,
+    "multi_language_current": "none",
+    "border_width": 0.08,
+    "is_rich_text": true,
+    "line_max_width": 0.82,
+    "background_color": "",
+    "shadow_color": "#000000",
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7078971008769593887/4f96b92a0023d2da2a4c9cb4e09e9565/造字工房俊雅体.ttf",
+    "content": "{\"text\":\"丧着一张脸干嘛\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0.71764707565307617,0.10980392247438431,0.10980392247438431]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7078971008769593887/4f96b92a0023d2da2a4c9cb4e09e9565/造字工房俊雅体.ttf\",\"id\":\"7078971008769593887\"},\"size\":24,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.704673945903778,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,7]}]}",
+    "is_words_linear": false,
+    "lyrics_template": {
+     "panel": "",
+     "resource_id": "",
+     "effect_id": "",
+     "request_id": "",
+     "category_name": "",
+     "path": "",
+     "category_id": "",
+     "resource_name": ""
+    },
+    "border_alpha": 1,
+    "recognize_type": 0,
+    "type": "subtitle",
+    "ssml_content": "",
+    "line_feed": 1,
+    "italic_degree": 0,
+    "background_horizontal_offset": 0,
+    "source_from": "",
+    "font_third_resource_id": "",
+    "inner_padding": -1,
+    "subtitle_template_original_fontsize": 0,
+    "is_lyric_effect": false,
+    "font_name": "",
+    "letter_spacing": 0,
+    "fixed_height": -1,
+    "autoAdaptCanvasEnabled": false,
+    "words": {
+     "start_time": [
+      0,
+      187,
+      467,
+      587
+     ],
+     "text": [
+      "赚到",
+      "大钱",
+      "的",
+      "人"
+     ],
+     "end_time": [
+      187,
+      467,
+      587,
+      827
+     ]
+    },
+    "oneline_cutoff": false,
+    "bold_width": 0,
+    "border_color": "",
+    "original_size": [],
+    "underline_offset": 0.22,
+    "current_words": {
+     "start_time": [],
+     "text": [],
+     "end_time": []
+    },
+    "fonts": [
+     {
+      "source_platform": 0,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7078971008769593887/4f96b92a0023d2da2a4c9cb4e09e9565/造字工房俊雅体.ttf",
+      "effect_id": "7078971008769593887",
+      "id": "294F47E0-AC51-47ce-84E3-B63D944937E6",
+      "file_uri": "",
+      "category_id": "favoured",
+      "third_resource_id": "",
+      "team_id": "",
+      "resource_id": "7078971008769593887",
+      "title": "俊雅体",
+      "request_id": "2025010122591603F66B1DFFB6109ED65B",
+      "category_name": "我的收藏"
+     }
+    ],
+    "single_char_bg_height": 0,
+    "background_vertical_offset": 0,
+    "preset_category": "",
+    "force_apply_line_max_width": false,
+    "font_url": "",
+    "shadow_alpha": 0.704673945903778,
+    "preset_has_set_alignment": false,
+    "font_team_id": "",
+    "background_style": 0,
+    "background_alpha": 1,
+    "preset_category_id": "",
+    "preset_name": "",
+    "underline": false,
+    "preset_id": "",
+    "group_id": "",
+    "text_preset_resource_id": "",
+    "shadow_angle": -45,
+    "tts_auto_update": false,
+    "single_char_bg_vertical_offset": 0,
+    "shape_clip_x": false,
+    "language": "",
+    "global_alpha": 1,
+    "underline_width": 0.05,
+    "single_char_bg_alpha": 1,
+    "caption_template_info": {
+     "source_platform": 0,
+     "path": "",
+     "effect_id": "",
+     "category_id": "",
+     "third_resource_id": "",
+     "resource_id": "",
+     "category_name": "",
+     "is_new": false,
+     "request_id": "",
+     "resource_name": ""
+    },
+    "text_color": "#b71c1c",
+    "single_char_bg_enable": false,
+    "background_fill": "",
+    "style_name": "",
+    "font_category_id": "",
+    "background_height": 0.14,
+    "background_width": 0.14,
+    "name": "",
+    "enable_path_typesetting": false,
+    "background_round_radius": 0,
+    "offset_on_path": 0,
+    "preset_index": 0,
+    "add_type": 1,
+    "font_category_name": "",
+    "ktv_color": "",
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "check_flag": 39,
+    "shadow_smoothing": 0.450000017881393,
+    "text_typesetting_paths_file": "",
+    "single_char_bg_round_radius": 0.3,
+    "font_id": "",
+    "translate_original_text": "赚到大钱的人",
+    "combo_info": {
+     "text_templates": []
+    },
+    "shadow_thickness_projection_angle": 0,
+    "recognize_text": "",
+    "shape_clip_y": false,
+    "shadow_thickness_projection_distance": 0,
+    "text_to_audio_ids": [],
+    "border_mode": 0,
+    "base_content": "",
+    "font_title": "none",
+    "text_typesetting_path_index": 0,
+    "text_exceeds_path_process_type": 0,
+    "id": "5A10A28E-B684-44b6-B22A-8CFD65942FE6",
+    "typesetting": 0,
+    "shadow_thickness_projection_enable": false,
+    "alignment": 1,
+    "lyric_group_id": "",
+    "punc_model": "",
+    "recognize_model": "",
+    "shadow_distance": 5,
+    "cutoff_postfix": "",
+    "text_alpha": 1,
+    "layer_weight": 1,
+    "has_shadow": true
+   },
+   "content": {
+    "text": "丧着一张脸干嘛",
+    "styles": [
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          0.7176470756530762,
+          0.10980392247438431,
+          0.10980392247438431
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7078971008769593887/4f96b92a0023d2da2a4c9cb4e09e9565/造字工房俊雅体.ttf",
+       "id": "7078971008769593887"
+      },
+      "size": 24,
+      "useLetterColor": true,
+      "shadows": [
+       {
+        "thickness_projection_angle": -45,
+        "thickness_projection_enable": false,
+        "diffuse": 0.02500000037252903,
+        "alpha": 0.704673945903778,
+        "distance": 4.999999523162842,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "angle": -45,
+        "thickness_projection_distance": 0
+       }
+      ],
+      "range": [
+       0,
+       7
+      ]
+     }
+    ]
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "6FB77CD6-1329-4c54-944A-87DCDFD46F54",
+      "type": "sticker_animation",
+      "animations": [
+       {
+        "source_platform": 0,
+        "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6763469998330483213/6f5ec0bb82bfd24a72706e2006c0e806",
+        "category_name": "收藏",
+        "request_id": "",
+        "id": "1644262",
+        "duration": 500000,
+        "category_id": "ruchang_fav",
+        "third_resource_id": "0",
+        "material_type": "sticker",
+        "resource_id": "6763469998330483213",
+        "name": "轻微放大",
+        "start": 0,
+        "panel": "",
+        "type": "in",
+        "platform": "all"
+       }
+      ],
+      "multi_language_current": "none"
+     }
+    }
+   ]
+  },
+  "采访-提问括号字": {
+   "source": "10月24日 (1)",
+   "canvas": {
+    "height": 3072,
+    "ratio": "9:16",
+    "width": 1728
+   },
+   "segment": {
+    "target_timerange": {
+     "start": 6266666,
+     "duration": 1000000
+    },
+    "clip": {
+     "transform": {
+      "y": -0.227382742570713,
+      "x": -0.285076530612245
+     },
+     "flip": {}
+    },
+    "common_keyframes": null,
+    "render_index": 14000
+   },
+   "material": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6adc56af37984201b692c174_8_2",
+    "use_effect_default_color": false,
+    "shadow_angle": -45,
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#ffa800",
+    "initial_scale": 1,
+    "border_width": 0.08,
+    "shadow_color": "#000000",
+    "content": "{\"text\":\"（今天主要是为了）\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.658823549747467,0]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265610359807939132/254c324257a74cfdcf35d4e9eb5da964/优设好身体.ttf\",\"id\":\"7265610359807939132\"},\"size\":11,\"italic\":true,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.699999988079071,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,9]}]}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265610359807939132/254c324257a74cfdcf35d4e9eb5da964/优设好身体.ttf",
+    "italic_degree": 10,
+    "combo_info": {},
+    "recognize_text": "今天主要是为了",
+    "add_type": 1,
+    "letter_spacing": -0.05,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.6.0.14552/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,7],\"size\":8.0}],\"text\":\"今天主要是为了\"}",
+    "type": "subtitle",
+    "id": "5AA561AF-55E7-4985-997B-294A3D0C9A38",
+    "words": {
+     "end_time": [
+      320,
+      520,
+      680,
+      840,
+      1000
+     ],
+     "text": [
+      "今天",
+      "主要",
+      "是",
+      "为",
+      "了"
+     ],
+     "start_time": [
+      0,
+      320,
+      520,
+      680,
+      840
+     ]
+    },
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265610359807939132/254c324257a74cfdcf35d4e9eb5da964/优设好身体.ttf",
+      "effect_id": "7265610359807939132",
+      "id": "DD3F5EC6-70A3-4d49-8BE5-D6BED1F8ABEB",
+      "category_id": "preset_5914019",
+      "request_id": "20261024084517DF5514854F181781191B",
+      "resource_id": "7265610359807939132",
+      "title": "优设好身体",
+      "category_name": "热门"
+     }
+    ],
+    "layer_weight": 1,
+    "font_resource_id": "7265610359807939132",
+    "shadow_distance": 5,
+    "check_flag": 39,
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 0.699999988079071,
+    "font_size": 11
+   },
+   "content": {
+    "text": "（今天主要是为了）",
+    "styles": [
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          0.658823549747467,
+          0
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265610359807939132/254c324257a74cfdcf35d4e9eb5da964/优设好身体.ttf",
+       "id": "7265610359807939132"
+      },
+      "size": 11,
+      "italic": true,
+      "useLetterColor": true,
+      "shadows": [
+       {
+        "thickness_projection_angle": -45,
+        "thickness_projection_enable": false,
+        "diffuse": 0.02500000037252903,
+        "alpha": 0.699999988079071,
+        "distance": 4.999999523162842,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "angle": -45,
+        "thickness_projection_distance": 0
+       }
+      ],
+      "range": [
+       0,
+       9
+      ]
+     }
+    ]
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "B87FBC20-177C-4d73-AC6F-DB581F86D42E",
+      "type": "sticker_animation"
+     }
+    }
+   ]
+  },
+  "采访-章节标签": {
+   "source": "10月24日 (1)",
+   "canvas": {
+    "height": 3072,
+    "ratio": "9:16",
+    "width": 1728
+   },
+   "segment": {
+    "target_timerange": {
+     "start": 6266666,
+     "duration": 3833334
+    },
+    "clip": {
+     "transform": {
+      "y": 0.820999868091281,
+      "x": -0.374627272091087
+     },
+     "flip": {}
+    },
+    "common_keyframes": null,
+    "render_index": 14046
+   },
+   "material": {
+    "background_style": 1,
+    "background_alpha": 0.25,
+    "use_effect_default_color": false,
+    "shadow_angle": -45,
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "text_color": "#fff589",
+    "initial_scale": 1,
+    "border_width": 0.08,
+    "is_rich_text": true,
+    "shadow_color": "#000000",
+    "content": "{\"text\":\"·解决什么问题\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.96078431606292725,0.5372549295425415]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7068207165277737502/d9f1238f50005595eff5f545aa54776c/优设标题黑.ttf\",\"id\":\"7068207165277737502\"},\"size\":13,\"italic\":true,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.699999988079071,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,7]}]}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "background_round_radius": 0.35,
+    "italic_degree": 10,
+    "combo_info": {},
+    "check_flag": 55,
+    "type": "text",
+    "words": {},
+    "id": "B92CE30E-8589-49b6-A301-640DD5D77A37",
+    "shadow_alpha": 0.699999988079071,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7068207165277737502/d9f1238f50005595eff5f545aa54776c/优设标题黑.ttf",
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7068207165277737502/d9f1238f50005595eff5f545aa54776c/优设标题黑.ttf",
+      "effect_id": "7068207165277737502",
+      "id": "C786905C-2788-4b23-BBD8-C1869AE08973",
+      "category_id": "text_search",
+      "request_id": "20261024084517DF5514854F181781191B",
+      "resource_id": "7068207165277737502",
+      "title": "优设标题黑",
+      "category_name": "剪映预设"
+     }
+    ],
+    "background_color": "#ffffff",
+    "line_spacing": 0.02,
+    "shadow_distance": 5,
+    "font_resource_id": "7068207165277737502",
+    "force_apply_line_max_width": true,
+    "layer_weight": 1,
+    "font_size": 13
+   },
+   "content": {
+    "text": "·解决什么问题",
+    "styles": [
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          0.9607843160629272,
+          0.5372549295425415
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7068207165277737502/d9f1238f50005595eff5f545aa54776c/优设标题黑.ttf",
+       "id": "7068207165277737502"
+      },
+      "size": 13,
+      "italic": true,
+      "useLetterColor": true,
+      "shadows": [
+       {
+        "thickness_projection_angle": -45,
+        "thickness_projection_enable": false,
+        "diffuse": 0.02500000037252903,
+        "alpha": 0.699999988079071,
+        "distance": 4.999999523162842,
+        "content": {
+         "render_type": "solid",
+         "solid": {
+          "color": [
+           0,
+           0,
+           0
+          ]
+         }
+        },
+        "angle": -45,
+        "thickness_projection_distance": 0
+       }
+      ],
+      "range": [
+       0,
+       7
+      ]
+     }
+    ]
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "875FF470-B58B-41e3-94EE-7D7D444B5BEF",
+      "type": "sticker_animation"
+     }
+    }
+   ]
+  },
+  "采访-片头标题": {
+   "source": "10月24日 (1)",
+   "canvas": {
+    "height": 3072,
+    "ratio": "9:16",
+    "width": 1728
+   },
+   "segment": {
+    "target_timerange": {
+     "duration": 5633333
+    },
+    "clip": {
+     "transform": {
+      "y": 0.848903311009622,
+      "x": 0.198962808807734
+     },
+     "flip": {}
+    },
+    "common_keyframes": null,
+    "render_index": 14047
+   },
+   "material": {
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.45,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "force_apply_line_max_width": true,
+    "combo_info": {},
+    "font_resource_id": "7265597144600416827",
+    "words": {},
+    "font_source_platform": 1,
+    "use_effect_default_color": false,
+    "layer_weight": 1,
+    "shadow_angle": -45,
+    "type": "text",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "text_color": "#ffa800",
+    "id": "74D6D844-2EED-472d-B1AA-F1ACBD4BD80D",
+    "shadow_alpha": 0.9,
+    "fixed_width": 699.5608806610107,
+    "current_words": {},
+    "font_size": 10,
+    "is_rich_text": true,
+    "line_spacing": 0.02,
+    "shadow_distance": 5,
+    "initial_scale": 1,
+    "border_width": 0.08,
+    "content": "{\"text\":\"千里求医| 从广州到长沙\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.658823549747467,0]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\",\"id\":\"7265597144600416827\"},\"size\":15,\"useLetterColor\":true,\"range\":[0,6]},{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\",\"id\":\"7265597144600416827\"},\"size\":10,\"range\":[6,12]}]}",
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "2A444BCF-0804-40a5-95E1-CDC73D6B4E1C",
+      "category_id": "preset_5914019",
+      "request_id": "20261024084517DF5514854F181781191B",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "热门"
+     }
+    ]
+   },
+   "content": {
+    "text": "千里求医| 从广州到长沙",
+    "styles": [
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          0.658823549747467,
+          0
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+       "id": "7265597144600416827"
+      },
+      "size": 15,
+      "useLetterColor": true,
+      "range": [
+       0,
+       6
+      ]
+     },
+     {
+      "fill": {
+       "content": {
+        "render_type": "solid",
+        "solid": {
+         "color": [
+          1,
+          1,
+          1
+         ]
+        }
+       }
+      },
+      "font": {
+       "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+       "id": "7265597144600416827"
+      },
+      "size": 10,
+      "range": [
+       6,
+       12
+      ]
+     }
+    ]
+   },
+   "refs": [
+    {
+     "kind": "material_animations",
+     "data": {
+      "id": "3C5673E7-C9A9-4b3e-BD9C-E3FB5FD680B7",
+      "type": "sticker_animation",
+      "animations": [
+       {
+        "source_platform": 1,
+        "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7275687883011265083/9ab223e5e9a0b9611b04062048173de9",
+        "category_name": "ruchang",
+        "id": "7275687883011265083",
+        "duration": 500000,
+        "category_id": "ruchang",
+        "request_id": "20261024084521C1A1E43F2B801A8801FC",
+        "material_type": "sticker",
+        "resource_id": "7275687883011265083",
+        "name": "滑动上升",
+        "type": "in",
+        "third_resource_id": "7275687883011265083"
+       },
+       {
+        "source_platform": 1,
+        "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6872642354898014728/46389f9f5f72e1b58020a0b8293a23b9",
+        "category_name": "出场",
+        "id": "6872642354898014728",
+        "duration": 800000,
+        "category_id": "chuchang",
+        "request_id": "20261024084521C1A1E43F2B801A8801FC",
+        "material_type": "sticker",
+        "resource_id": "6872642354898014728",
+        "name": "溶解",
+        "type": "out",
+        "third_resource_id": "6872642354898014728"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "assets": {
+  "anims": {
+   "sticker_animation | in | 放大": {
+    "id": "6798332733694153230",
+    "type": "in",
+    "duration": 425994,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6798332733694153230/028a77e121c22a4dd130a46a0ed90714",
+    "resource_id": "6798332733694153230",
+    "third_resource_id": "6798332733694153230",
+    "source_platform": 1,
+    "name": "放大",
+    "category_name": "in",
+    "panel": "video",
+    "material_type": "video",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | out | 渐隐": {
+    "id": "6798320902548230669",
+    "type": "out",
+    "start": 1156379,
+    "duration": 510287,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6798320902548230669/07d916d9179660641ae0f427315c5591",
+    "resource_id": "6798320902548230669",
+    "third_resource_id": "6798320902548230669",
+    "source_platform": 1,
+    "name": "渐隐",
+    "category_id": "out_fav",
+    "category_name": "收藏",
+    "panel": "video",
+    "material_type": "video",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | in | 渐显": {
+    "id": "6798320778182922760",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6798320778182922760/ee269b77e45a2466bd3e9cab0cff7137",
+    "resource_id": "6798320778182922760",
+    "third_resource_id": "6798320778182922760",
+    "source_platform": 1,
+    "name": "渐显",
+    "category_id": "in_fav",
+    "category_name": "收藏",
+    "panel": "video",
+    "material_type": "video",
+    "request_id": "2026102911435714D41718D37AF93AD8CB",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | in | 向左滑动": {
+    "id": "6798332871267324423",
+    "type": "in",
+    "duration": 229212,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6798332871267324423/5b60ce256ff3e027d8faac4cbf9b333a",
+    "resource_id": "6798332871267324423",
+    "third_resource_id": "6798332871267324423",
+    "source_platform": 1,
+    "name": "向左滑动",
+    "category_id": "3340",
+    "category_name": "入场",
+    "panel": "video",
+    "material_type": "video",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | out | 溶解": {
+    "id": "6872642354898014728",
+    "type": "out",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6872642354898014728/46389f9f5f72e1b58020a0b8293a23b9",
+    "resource_id": "6872642354898014728",
+    "third_resource_id": "6872642354898014728",
+    "source_platform": 1,
+    "name": "溶解",
+    "category_id": "chuchang",
+    "category_name": "出场",
+    "material_type": "sticker",
+    "request_id": "202610291143578C0E70B90654DB028D91",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | in | 向下露出": {
+    "id": "7163514502128865823",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7163514502128865823/a7b05a11c6bdc7010cc4dc7f1d276407",
+    "resource_id": "7163514502128865823",
+    "third_resource_id": "7163514502128865823",
+    "source_platform": 1,
+    "name": "向下露出",
+    "category_id": "ruchang",
+    "category_name": "入场",
+    "material_type": "sticker",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | in | 渐显入场": {
+    "id": "7660452282344983851",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7660452282344983851/f00a815ef71c28085edefb4fb42392be",
+    "resource_id": "7660452282344983851",
+    "third_resource_id": "0",
+    "source_platform": 1,
+    "name": "渐显入场",
+    "category_id": "ruchang",
+    "category_name": "入场",
+    "material_type": "sticker",
+    "request_id": "202610291143578C0E70B90654DB028D91",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | in | 滚入": {
+    "id": "7426685617498639616",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7426685617498639616/d631585b87e866b31fe20fa8d578b7cd",
+    "resource_id": "7426685617498639616",
+    "third_resource_id": "7026674824537707038",
+    "source_platform": 1,
+    "name": "滚入",
+    "category_id": "ruchang_fav",
+    "category_name": "收藏",
+    "material_type": "sticker",
+    "request_id": "202610291143578C0E70B90654DB028D91",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | in | 随机上升": {
+    "id": "7233662263805088314",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7233662263805088314/98142c53838b5a382f79cc2d89e30c04",
+    "resource_id": "7233662263805088314",
+    "third_resource_id": "7233662263805088314",
+    "source_platform": 1,
+    "name": "随机上升",
+    "category_id": "ruchang",
+    "category_name": "入场",
+    "material_type": "sticker",
+    "request_id": "202610291143578C0E70B90654DB028D91",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | in | 向上翻转": {
+    "id": "7194703971498332727",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7194703971498332727/0cf2050093a2bbe736ab4b2ee9002dcf",
+    "resource_id": "7194703971498332727",
+    "third_resource_id": "7194703971498332727",
+    "source_platform": 1,
+    "name": "向上翻转",
+    "category_id": "ruchang",
+    "category_name": "入场",
+    "material_type": "sticker",
+    "request_id": "202610291143578C0E70B90654DB028D91",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | in | 放大震动": {
+    "id": "7267849370727354936",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7267849370727354936/e6f8542e114dcb8b7aea821b1c954941",
+    "resource_id": "7267849370727354936",
+    "third_resource_id": "7267849370727354936",
+    "source_platform": 1,
+    "name": "放大震动",
+    "category_id": "ruchang",
+    "category_name": "ruchang",
+    "material_type": "sticker",
+    "request_id": "202610291143578C0E70B90654DB028D91",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | in | 光线划过": {
+    "id": "7678660986047352102",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7678660986047352102/1923999d889c9c3ec45b87b6dad0df99",
+    "resource_id": "7678660986047352102",
+    "third_resource_id": "0",
+    "source_platform": 1,
+    "name": "光线划过",
+    "category_id": "ruchang",
+    "category_name": "入场",
+    "material_type": "sticker",
+    "request_id": "202610291143578C0E70B90654DB028D91",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | in | 光标打字": {
+    "id": "7683450448988081451",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7683450448988081451/844c3b60bda2fdac2215ae82df16ca27",
+    "resource_id": "7683450448988081451",
+    "third_resource_id": "0",
+    "source_platform": 1,
+    "name": "光标打字",
+    "category_id": "ruchang_fav",
+    "category_name": "收藏",
+    "material_type": "sticker",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | in | 向上弹入": {
+    "id": "7123116334677758501",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7123116334677758501/28d9145ead32c23742082a37e511370e",
+    "resource_id": "7123116334677758501",
+    "third_resource_id": "7123116334677758501",
+    "source_platform": 1,
+    "name": "向上弹入",
+    "category_id": "ruchang",
+    "category_name": "入场",
+    "material_type": "sticker",
+    "request_id": "202610291143578C0E70B90654DB028D91",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | in | 正向展开": {
+    "id": "7672699016873790730",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7672699016873790730/8f10ef49ff18a81f45d71fb21fe64383",
+    "resource_id": "7672699016873790730",
+    "third_resource_id": "0",
+    "source_platform": 1,
+    "name": "正向展开",
+    "category_id": "ruchang",
+    "category_name": "入场",
+    "material_type": "sticker",
+    "request_id": "202610291143578C0E70B90654DB028D91",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | out | 星点消散": {
+    "id": "7566974100141264155",
+    "type": "out",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7566974100141264155/63fb38c7f323edb456ff599506729132",
+    "resource_id": "7566974100141264155",
+    "third_resource_id": "0",
+    "source_platform": 1,
+    "name": "星点消散",
+    "category_id": "chuchang",
+    "category_name": "出场",
+    "material_type": "sticker",
+    "request_id": "202610291143578C0E70B90654DB028D91",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | out | 向下擦除": {
+    "id": "6774626081791021576",
+    "type": "out",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6774626081791021576/4dafd6a7cbde862044fcbc543ecd818a",
+    "resource_id": "6774626081791021576",
+    "third_resource_id": "6774626081791021576",
+    "source_platform": 1,
+    "name": "向下擦除",
+    "category_id": "chuchang",
+    "category_name": "出场",
+    "material_type": "sticker",
+    "request_id": "202610291143578C0E70B90654DB028D91",
+    "_owner": "sticker_animation",
+    "_proj": "10月29日 (1)"
+   },
+   "sticker_animation | in | 鼠标拖入": {
+    "id": "7633819552584994110",
+    "type": "in",
+    "duration": 1816666,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7633819552584994110/210caf7a5c259627ed06e8a1efb5957a",
+    "resource_id": "7633819552584994110",
+    "third_resource_id": "0",
+    "source_platform": 1,
+    "name": "鼠标拖入",
+    "category_name": "in",
+    "panel": "video",
+    "material_type": "video",
+    "request_id": "20261104160849172018010105431A4ED",
+    "_owner": "sticker_animation",
+    "_proj": "11月4日"
+   },
+   "sticker_animation | in | 逐字显影": {
+    "id": "1644339",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/1644339/2f250516dcea1a591656dabc9c40684f",
+    "resource_id": "7038882772450021896",
+    "third_resource_id": "0",
+    "name": "逐字显影",
+    "category_id": "ruchang_fav",
+    "category_name": "收藏",
+    "material_type": "sticker",
+    "_owner": "sticker_animation",
+    "_proj": "11月4日"
+   },
+   "sticker_animation | in | 弹入跳动": {
+    "id": "8058189",
+    "type": "in",
+    "duration": 433333,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/8058189/7a2b94056fe6c1cba19e27a986cdcb64",
+    "resource_id": "7184797276181631546",
+    "third_resource_id": "0",
+    "name": "弹入跳动",
+    "category_id": "ruchang_fav",
+    "category_name": "收藏",
+    "material_type": "sticker",
+    "_owner": "sticker_animation",
+    "_proj": "11月4日"
+   },
+   "sticker_animation | in | 向上滑动": {
+    "id": "",
+    "type": "in",
+    "duration": 850000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7153177238970569223/351378c2d3743d2998e1a8012b269959",
+    "resource_id": "7153177238970569223",
+    "third_resource_id": "7153177238970569223",
+    "source_platform": 1,
+    "name": "向上滑动",
+    "material_type": "sticker",
+    "request_id": "202611171543588C31940ED557316EF81F",
+    "_owner": "sticker_animation",
+    "_proj": "11月17日 (2)"
+   },
+   "sticker_animation | in | 向下滑动": {
+    "id": "",
+    "type": "in",
+    "duration": 833333,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7153177238970569229/ad1360b9dec6080f3be8fc3613da01c9",
+    "resource_id": "7153177238970569229",
+    "third_resource_id": "7153177238970569229",
+    "source_platform": 1,
+    "name": "向下滑动",
+    "material_type": "sticker",
+    "request_id": "202611171543588C31940ED557316EF81F",
+    "_owner": "sticker_animation",
+    "_proj": "11月17日 (2)"
+   },
+   "sticker_animation | out | 滚出": {
+    "id": "7023684709737566728",
+    "type": "out",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7023684709737566728/f25af0cdef9584d588584b3765350f64",
+    "resource_id": "7023684709737566728",
+    "third_resource_id": "7023684709737566728",
+    "source_platform": 1,
+    "name": "滚出",
+    "category_id": "chuchang_fav",
+    "category_name": "收藏",
+    "material_type": "sticker",
+    "_owner": "sticker_animation",
+    "_proj": "11月17日 (2)"
+   },
+   "sticker_animation | in | 向上露出": {
+    "id": "7163514358935327268",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7163514358935327268/3786ff3fcc9795eead5fd5629ff7e4e9",
+    "resource_id": "7163514358935327268",
+    "third_resource_id": "7163514358935327268",
+    "source_platform": 1,
+    "name": "向上露出",
+    "category_id": "ruchang",
+    "category_name": "入场",
+    "material_type": "sticker",
+    "request_id": "20261111093536553623D5CC8D536722E6",
+    "_owner": "sticker_animation",
+    "_proj": "11月10日 (1)"
+   },
+   "sticker_animation | in | 左上弹入": {
+    "id": "7078586233030447629",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7078586233030447629/6467514ec2a8740953d29c3915364a31",
+    "resource_id": "7078586233030447629",
+    "third_resource_id": "7078586233030447629",
+    "source_platform": 1,
+    "name": "左上弹入",
+    "category_id": "ruchang",
+    "category_name": "入场",
+    "material_type": "sticker",
+    "request_id": "20261111093536553623D5CC8D536722E6",
+    "_owner": "sticker_animation",
+    "_proj": "11月10日 (1)"
+   },
+   "sticker_animation | in | 生长 II": {
+    "id": "7210312869282320933",
+    "type": "in",
+    "duration": 500000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7210312869282320933/562300bfab6b00c4853118b058f429a2",
+    "resource_id": "7210312869282320933",
+    "third_resource_id": "7210312869282320933",
+    "source_platform": 1,
+    "name": "生长 II",
+    "category_id": "ruchang_fav",
+    "category_name": "收藏",
+    "material_type": "sticker",
+    "_owner": "sticker_animation",
+    "_proj": "10月27日 (2)"
+   },
+   "sticker_animation | in | 动感弹窗": {
+    "id": "7570218816635096345",
+    "type": "in",
+    "duration": 1900000,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7570218816635096345/1b0cb3ae726aee3e09ada87cdee2635b",
+    "resource_id": "7570218816635096345",
+    "third_resource_id": "0",
+    "source_platform": 1,
+    "name": "动感弹窗",
+    "category_name": "in",
+    "panel": "video",
+    "material_type": "video",
+    "request_id": "202610271543181720180070973563862",
+    "_owner": "sticker_animation",
+    "_proj": "10月27日 (2)"
+   },
+   "sticker_animation | in | 向右模糊 II": {
+    "source_platform": 1,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7254503374622560828/6b3c54ef781f16f20204d766b799abec",
+    "category_name": "收藏",
+    "request_id": "202506081448543486837B050C394DFFD6",
+    "id": "7254503374622560828",
+    "duration": 500000,
+    "category_id": "ruchang_fav",
+    "third_resource_id": "7254503374622560828",
+    "material_type": "sticker",
+    "resource_id": "7254503374622560828",
+    "name": "向右模糊 II",
+    "start": 0,
+    "panel": "",
+    "type": "in",
+    "platform": "all",
+    "_owner": "sticker_animation",
+    "_proj": "10月17日 (2)"
+   },
+   "sticker_animation | in | 向左模糊": {
+    "source_platform": 0,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7112368349257929230/f99acc8cc6b3fcd2b4ea661670c4c048",
+    "category_name": "收藏",
+    "request_id": "",
+    "id": "3147126",
+    "duration": 500000,
+    "category_id": "ruchang_fav",
+    "third_resource_id": "0",
+    "material_type": "sticker",
+    "resource_id": "7112368349257929230",
+    "name": "向左模糊",
+    "start": 0,
+    "panel": "",
+    "type": "in",
+    "platform": "all",
+    "_owner": "sticker_animation",
+    "_proj": "10月17日 (2)"
+   },
+   "sticker_animation | in | 向右露出": {
+    "source_platform": 0,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7163514730525495839/6f8e0a5cd98c44b79f9ec09b0b913059",
+    "category_name": "收藏",
+    "request_id": "",
+    "id": "5925714",
+    "duration": 300000,
+    "category_id": "ruchang_fav",
+    "third_resource_id": "0",
+    "material_type": "sticker",
+    "resource_id": "7163514730525495839",
+    "name": "向右露出",
+    "start": 0,
+    "panel": "",
+    "type": "in",
+    "platform": "all",
+    "_owner": "sticker_animation",
+    "_proj": "10月17日 (2)"
+   },
+   "sticker_animation | in | 开幕": {
+    "source_platform": 0,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6835571502050447879/c26a12a1cacc6b85f8439a0bc600335d",
+    "category_name": "收藏",
+    "request_id": "",
+    "id": "1644279",
+    "duration": 500000,
+    "category_id": "ruchang_fav",
+    "third_resource_id": "0",
+    "material_type": "sticker",
+    "resource_id": "6835571502050447879",
+    "name": "开幕",
+    "start": 0,
+    "panel": "",
+    "type": "in",
+    "platform": "all",
+    "_owner": "sticker_animation",
+    "_proj": "10月17日 (2)"
+   },
+   "sticker_animation | in | 收拢": {
+    "source_platform": 0,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6779879712261935619/b173da2fb68d5f8e7dbb2cc000a50bdd",
+    "category_name": "收藏",
+    "request_id": "",
+    "id": "1644261",
+    "duration": 333333,
+    "category_id": "ruchang_fav",
+    "third_resource_id": "",
+    "material_type": "sticker",
+    "resource_id": "6779879712261935619",
+    "name": "收拢",
+    "start": 0,
+    "panel": "",
+    "type": "in",
+    "platform": "all",
+    "_owner": "sticker_animation",
+    "_proj": "10月17日 (2)"
+   },
+   "sticker_animation | in | 轻微放大": {
+    "source_platform": 0,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6763469998330483213/6f5ec0bb82bfd24a72706e2006c0e806",
+    "category_name": "收藏",
+    "request_id": "",
+    "id": "1644262",
+    "duration": 500000,
+    "category_id": "ruchang_fav",
+    "third_resource_id": "0",
+    "material_type": "sticker",
+    "resource_id": "6763469998330483213",
+    "name": "轻微放大",
+    "start": 0,
+    "panel": "",
+    "type": "in",
+    "platform": "all",
+    "_owner": "sticker_animation",
+    "_proj": "10月17日 (2)"
+   },
+   "sticker_animation | in | 晕开": {
+    "source_platform": 0,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/1714696/2f7aebf0f525ef21f8b00070c17d2fc2",
+    "category_name": "收藏",
+    "request_id": "",
+    "id": "1714696",
+    "duration": 300000,
+    "category_id": "ruchang_fav",
+    "third_resource_id": "0",
+    "material_type": "sticker",
+    "resource_id": "7088531060341871141",
+    "name": "晕开",
+    "start": 0,
+    "panel": "",
+    "type": "in",
+    "platform": "all",
+    "_owner": "sticker_animation",
+    "_proj": "10月17日 (2)"
+   },
+   "sticker_animation | in | 辉光": {
+    "source_platform": 0,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/18786330/5bf3d95b86ac00f59c51dd3822d2b569",
+    "category_name": "收藏",
+    "request_id": "",
+    "id": "18786330",
+    "duration": 500000,
+    "category_id": "ruchang_fav",
+    "third_resource_id": "0",
+    "material_type": "sticker",
+    "resource_id": "7258179345192063525",
+    "name": "辉光",
+    "start": 0,
+    "panel": "",
+    "type": "in",
+    "platform": "all",
+    "_owner": "sticker_animation",
+    "_proj": "10月17日 (2)"
+   },
+   "sticker_animation | in | 模糊发光": {
+    "source_platform": 0,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7301535952101446170/ea9d91ad5b58f1f9a1e95264f77e9a15",
+    "category_name": "收藏",
+    "request_id": "",
+    "id": "29690460",
+    "duration": 500000,
+    "category_id": "ruchang_fav",
+    "third_resource_id": "0",
+    "material_type": "sticker",
+    "resource_id": "7301535952101446170",
+    "name": "模糊发光",
+    "start": 0,
+    "panel": "",
+    "type": "in",
+    "platform": "all",
+    "_owner": "sticker_animation",
+    "_proj": "10月17日 (2)"
+   },
+   "sticker_animation | in | 缩小": {
+    "source_platform": 0,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6724921217721045515/0b58ad7d0d7cc93080e7bedfd0caa222",
+    "category_name": "收藏",
+    "request_id": "",
+    "id": "1644263",
+    "duration": 400000,
+    "category_id": "ruchang_fav",
+    "third_resource_id": "",
+    "material_type": "sticker",
+    "resource_id": "6724921217721045515",
+    "name": "缩小",
+    "start": 0,
+    "panel": "",
+    "type": "in",
+    "platform": "all",
+    "_owner": "sticker_animation",
+    "_proj": "10月17日 (2)"
+   },
+   "sticker_animation | in | 向左露出": {
+    "source_platform": 0,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7163514612690719269/b4119cf3405c71bc556e1c5562e22d01",
+    "category_name": "收藏",
+    "request_id": "",
+    "id": "5925715",
+    "duration": 400000,
+    "category_id": "ruchang_fav",
+    "third_resource_id": "0",
+    "material_type": "sticker",
+    "resource_id": "7163514612690719269",
+    "name": "向左露出",
+    "start": 0,
+    "panel": "",
+    "type": "in",
+    "platform": "all",
+    "_owner": "sticker_animation",
+    "_proj": "10月17日 (2)"
+   },
+   "sticker_animation | in | 模糊缩小": {
+    "source_platform": 0,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7294147761765618186/40ab2b55ff9265a35a757b31c50186bc",
+    "category_name": "收藏",
+    "request_id": "",
+    "id": "27144470",
+    "duration": 500000,
+    "category_id": "ruchang_fav",
+    "third_resource_id": "0",
+    "material_type": "sticker",
+    "resource_id": "7294147761765618186",
+    "name": "模糊缩小",
+    "start": 0,
+    "panel": "",
+    "type": "in",
+    "platform": "all",
+    "_owner": "sticker_animation",
+    "_proj": "10月17日 (2)"
+   },
+   "sticker_animation | in | 发光模糊": {
+    "source_platform": 0,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7054482687297327630/ba83061e43e95969f5a19cfa236120b7",
+    "category_name": "收藏",
+    "request_id": "",
+    "id": "1696131",
+    "duration": 300000,
+    "category_id": "ruchang_fav",
+    "third_resource_id": "0",
+    "material_type": "sticker",
+    "resource_id": "7054482687297327630",
+    "name": "发光模糊",
+    "start": 0,
+    "panel": "",
+    "type": "in",
+    "platform": "all",
+    "_owner": "sticker_animation",
+    "_proj": "10月17日 (2)"
+   },
+   "sticker_animation | in | 激光雕刻": {
+    "source_platform": 0,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/15261101/affa14b4f89ceb4dd01a69a24b42651f",
+    "category_name": "收藏",
+    "request_id": "",
+    "id": "15261101",
+    "duration": 500000,
+    "category_id": "ruchang_fav",
+    "third_resource_id": "0",
+    "material_type": "sticker",
+    "resource_id": "7244102612700631589",
+    "name": "激光雕刻",
+    "start": 0,
+    "panel": "",
+    "type": "in",
+    "platform": "all",
+    "_owner": "sticker_animation",
+    "_proj": "10月17日 (2)"
+   },
+   "sticker_animation | in | 向上滚动": {
+    "panel": "video",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7312341574988337690/14e7c85bfa04ecbacc1e63ee386840b7",
+    "category_name": "in",
+    "id": "7312341574988337690",
+    "duration": 566666,
+    "third_resource_id": "7312341574988337690",
+    "material_type": "video",
+    "resource_id": "7312341574988337690",
+    "name": "向上滚动",
+    "type": "in",
+    "source_platform": 1,
+    "_owner": "sticker_animation",
+    "_proj": "10月24日 (1)"
+   },
+   "sticker_animation | in | 滑动上升": {
+    "source_platform": 1,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7275687883011265083/9ab223e5e9a0b9611b04062048173de9",
+    "category_name": "ruchang",
+    "id": "7275687883011265083",
+    "duration": 500000,
+    "category_id": "ruchang",
+    "request_id": "20261024084521C1A1E43F2B801A8801FC",
+    "material_type": "sticker",
+    "resource_id": "7275687883011265083",
+    "name": "滑动上升",
+    "type": "in",
+    "third_resource_id": "7275687883011265083",
+    "_owner": "sticker_animation",
+    "_proj": "10月24日 (1)"
+   }
+  },
+  "sfx": {
+   "啵2": {
+    "name": "啵2",
+    "effect_id": "6896679322715802894",
+    "resource_id": "6896679322715802894",
+    "duration": 233333,
+    "category_name": "收藏",
+    "category_id": "-100",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/c2cb9b7412f4a7300c55b17b10431c7f.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月29日 (1)"
+   },
+   "鼠标单击": {
+    "name": "鼠标单击",
+    "effect_id": "6896679376260189453",
+    "resource_id": "6896679376260189453",
+    "duration": 366666,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/6981c8b55192649f0bd92a92bf89533a.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月29日 (1)"
+   },
+   "Swish": {
+    "name": "Swish",
+    "effect_id": "7179129774248381728",
+    "resource_id": "7179129774248381728",
+    "duration": 466666,
+    "category_name": "收藏",
+    "category_id": "-100",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/e63eeb752c31a6c00310ffa6caf71edb.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月29日 (1)"
+   },
+   "啵1": {
+    "name": "啵1",
+    "effect_id": "6896679322715786510",
+    "resource_id": "6896679322715786510",
+    "duration": 366666,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/5bb4c18515e6059da16432af0db0f1dc.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月29日 (1)"
+   },
+   "打字机键盘敲击声2": {
+    "name": "打字机键盘敲击声2",
+    "effect_id": "6896679370962767117",
+    "resource_id": "6896679370962767117",
+    "duration": 6866666,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/93e68828d788a4ec170be64d7a9be2c3.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月29日 (1)"
+   },
+   "综艺冒泡": {
+    "name": "综艺冒泡",
+    "effect_id": "6974674793236909348",
+    "resource_id": "6974674793236909348",
+    "duration": 300000,
+    "category_name": "收藏",
+    "category_id": "-100",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/41e16bfec1cc057d8fb84fec75ddab92.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月29日 (1)"
+   },
+   "唰": {
+    "name": "唰",
+    "effect_id": "6969082701886360868",
+    "resource_id": "6969082701886360868",
+    "duration": 433333,
+    "category_name": "收藏",
+    "category_id": "-100",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/8c73a5c20941fd34f95cee992919a1fe.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月29日 (1)"
+   },
+   "叮，收银机提示音1": {
+    "name": "叮，收银机提示音1",
+    "effect_id": "6896679477816904968",
+    "resource_id": "6896679477816904968",
+    "duration": 2266666,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/c41049563dcdf1c520a847a0b799920a.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月29日 (1)"
+   },
+   "按空格键": {
+    "name": "按空格键",
+    "effect_id": "7030055489027263774",
+    "resource_id": "7030055489027263774",
+    "duration": 366666,
+    "category_name": "收藏",
+    "category_id": "-100",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/6f6194af15a263e66a03bd78c8655c3b.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月29日 (1)"
+   },
+   "闪亮登场音效": {
+    "name": "闪亮登场音效",
+    "effect_id": "6896680544193580296",
+    "resource_id": "6896680544193580296",
+    "duration": 2666666,
+    "category_name": "热门",
+    "category_id": "10892",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/b2db11dada1e90bbf3e6ff64f6379a2e.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月29日 (1)"
+   },
+   "咚": {
+    "name": "咚",
+    "effect_id": "6966239456932154654",
+    "resource_id": "6966239456932154654",
+    "duration": 1133333,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/4c4801715dbe9272b61a6d0fa1f4d6f6.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月29日 (1)"
+   },
+   "仙尘音效": {
+    "name": "仙尘音效",
+    "effect_id": "6896680544193481992",
+    "resource_id": "6896680544193481992",
+    "duration": 2766666,
+    "category_name": "热门",
+    "category_id": "10892",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/3b06bd9e49ba9786418e3e54d0a61795.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月29日 (1)"
+   },
+   "疑问-啊？": {
+    "name": "疑问-啊？",
+    "effect_id": "6896679322715688206",
+    "resource_id": "6896679322715688206",
+    "duration": 1100000,
+    "category_name": "热门",
+    "category_id": "10892",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/108b01baf64fb01229e806e1987be2d0.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月29日 (1)"
+   },
+   "胶卷过卷声": {
+    "name": "胶卷过卷声",
+    "effect_id": "6896679376260173069",
+    "resource_id": "6896679376260173069",
+    "duration": 2566666,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/6308db122181411199861a4e93502515.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月29日 (1)"
+   },
+   "重音转场 砰": {
+    "name": "重音转场 砰",
+    "effect_id": "7037423155517967646",
+    "resource_id": "7037423155517967646",
+    "duration": 1133333,
+    "category_name": "收藏",
+    "category_id": "-100",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/b997d3487234bf9240b9ce64155eca41.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "11月4日"
+   },
+   "一滴水滴声": {
+    "name": "一滴水滴声",
+    "effect_id": "6974688834588036388",
+    "resource_id": "6974688834588036388",
+    "duration": 1633333,
+    "category_name": "收藏",
+    "category_id": "-100",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/fd8b75a140bba2a6bad77df92e6598dd.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "11月4日"
+   },
+   "哦~懂了": {
+    "name": "哦~懂了",
+    "effect_id": "6996149261666635039",
+    "resource_id": "6996149261666635039",
+    "duration": 783333,
+    "category_name": "收藏",
+    "category_id": "-100",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/648813ea110d123d842a5e11e16ff6b1.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "11月4日"
+   },
+   "错误": {
+    "name": "错误",
+    "effect_id": "6896679349576158477",
+    "resource_id": "6896679349576158477",
+    "duration": 3066666,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/74144ef7b1c8fd8917788b9af6a2f911.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "11月4日"
+   },
+   "收线": {
+    "name": "收线",
+    "effect_id": "6987216708490644766",
+    "resource_id": "6987216708490644766",
+    "duration": 1850000,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/e37f4898593c868c885a9cd13fc1da87.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "11月17日 (2)"
+   },
+   "情景剧笑": {
+    "name": "情景剧笑",
+    "effect_id": "6896682943784176910",
+    "resource_id": "6896682943784176910",
+    "duration": 2900000,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/82b661751d1fb49ee7c7774901216f6c.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月27日 (2)"
+   },
+   "哎（叹气）": {
+    "name": "哎（叹气）",
+    "effect_id": "6976442876368653604",
+    "resource_id": "6976442876368653604",
+    "duration": 666666,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/007f86a3475665126b8a55cf5a18d398.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月27日 (2)"
+   },
+   "弹出1": {
+    "name": "弹出1",
+    "effect_id": "6896679852296965383",
+    "resource_id": "6896679852296965383",
+    "duration": 400000,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "##_draftpath_placeholder_0E685133-18CE-45ED-8CB8-2904A212EC80_##/materials/audio/02dbfa51b3c4bcbcc548884e963ff848.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月27日 (2)"
+   },
+   "啾": {
+    "name": "啾",
+    "effect_id": "6896679799100558600",
+    "resource_id": "6896679799100558600",
+    "duration": 1033333,
+    "category_name": "热门",
+    "category_id": "10892",
+    "source_platform": 1,
+    "path": "materials/audio/6473bc088737a9c145379c094d2f5dfa.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "“呼”2": {
+    "name": "“呼”2\t",
+    "effect_id": "6896679958656109837",
+    "resource_id": "",
+    "duration": 1283333,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/95c55b86d67e28378c731468af761dc2.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "诡异的滴水声": {
+    "name": "诡异的滴水声",
+    "effect_id": "6906409561431854343",
+    "resource_id": "",
+    "duration": 2766666,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/72a4200a2eedc379937675c34b017f2e.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "水滴回响声音效": {
+    "name": "水滴回响声音效",
+    "effect_id": "6937936842293644580",
+    "resource_id": "",
+    "duration": 3616666,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/be2d5ac0a06282f3b8dcf736ac446e42.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "鼠标敲击声": {
+    "name": "鼠标敲击声",
+    "effect_id": "7298263719623036197",
+    "resource_id": "7298263719623036197",
+    "duration": 566666,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "materials/audio/6631fa73e20000461cc7c64f7d826a59.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "单击“弹出”": {
+    "name": "单击“弹出”",
+    "effect_id": "6948321131153640718",
+    "resource_id": "6948321131153640718",
+    "duration": 266666,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "materials/audio/af857090a3ea9632e1df7d0c5d9f68e4.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "“呼”的转场音效": {
+    "name": "“呼”的转场音效",
+    "effect_id": "6896679799100656904",
+    "resource_id": "",
+    "duration": 3116666,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/249bf13f91735789e519cd940682ff6d.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "综艺清脆敲声": {
+    "name": "综艺清脆敲声",
+    "effect_id": "7088647211290086687",
+    "resource_id": "",
+    "duration": 3850000,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/a2dff0c5dad5119935bc453734fa9dff.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "风1": {
+    "name": "风1",
+    "effect_id": "6896681662663478536",
+    "resource_id": "",
+    "duration": 4450000,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/08238a7eb93eb5ccf52bfcf547232154.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "卡式录音机磁带倒带或者快进": {
+    "name": "卡式录音机磁带倒带或者快进",
+    "effect_id": "6976803541276986637",
+    "resource_id": "",
+    "duration": 11833333,
+    "category_name": "收藏",
+    "category_id": "101",
+    "source_platform": 1,
+    "path": "materials/audio/3a8337a29636f93606df680871811aaa.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "综艺叮~~": {
+    "name": "综艺叮~~",
+    "effect_id": "7023736387312700679",
+    "resource_id": "",
+    "duration": 2016666,
+    "category_name": "收藏",
+    "category_id": "101",
+    "source_platform": 1,
+    "path": "materials/audio/81c9b77247f6790ffa633240491c049d.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "风铃 魔法转场": {
+    "name": "风铃 魔法转场",
+    "effect_id": "6969012828153842951",
+    "resource_id": "",
+    "duration": 1716666,
+    "category_name": "收藏",
+    "category_id": "101",
+    "source_platform": 1,
+    "path": "materials/audio/7bab912599926b49ee6fe4835e3c3e7d.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "空灵转场音效": {
+    "name": "空灵转场音效",
+    "effect_id": "6940075129267424549",
+    "resource_id": "",
+    "duration": 2433333,
+    "category_name": "收藏",
+    "category_id": "101",
+    "source_platform": 1,
+    "path": "materials/audio/442f81f350a678e89eb83f926e1f2b83.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "综艺咚": {
+    "name": "综艺咚",
+    "effect_id": "7072236855973924103",
+    "resource_id": "",
+    "duration": 2483333,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/e0b6cdbe113da884ac73a6b4cf87996a.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "拍照声2": {
+    "name": "拍照声2",
+    "effect_id": "6896679370962832653",
+    "resource_id": "",
+    "duration": 1266666,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/d99d0a10645dd38c26b53865f013f6e0.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "叮咚，提示音2": {
+    "name": "叮咚，提示音2",
+    "effect_id": "6896683528977681678",
+    "resource_id": "",
+    "duration": 316666,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/ce0183e92cb284b430839ca81c072c60.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "扫光音效4": {
+    "name": "扫光音效4",
+    "effect_id": "6971486764775099656",
+    "resource_id": "",
+    "duration": 1900000,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/a79088f3a0e3479e74a1ff02356ee254.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "空灵的水滴声": {
+    "name": "空灵的水滴声",
+    "effect_id": "6976263951122287885",
+    "resource_id": "",
+    "duration": 1683333,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/2ac7f5bff801d79967d6f0abc94ad180.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "综艺影视紧张回响": {
+    "name": "综艺影视紧张回响",
+    "effect_id": "7064379583742692638",
+    "resource_id": "7064379583742692638",
+    "duration": 966666,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "materials/audio/405d5246e7bc7032c99e7574c254b928.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "综艺悬疑 沙锤长": {
+    "name": "综艺悬疑 沙锤长",
+    "effect_id": "7092221148858993950",
+    "resource_id": "",
+    "duration": 4400000,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/a0e1ee3ae1424dca165da12d6d3cf7aa.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "综艺开头-咚（空旷）": {
+    "name": "综艺开头-咚（空旷）",
+    "effect_id": "7132789318354996487",
+    "resource_id": "7132789318354996487",
+    "duration": 5633333,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "materials/audio/8ea334544c166a40d01f051f795bc3eb.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "综艺悬疑 不对劲": {
+    "name": "综艺悬疑 不对劲",
+    "effect_id": "7091950823202180365",
+    "resource_id": "",
+    "duration": 2483333,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/5fc7f68d44009bfc459399d59bd54f12.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "综艺 悬疑 轻敲": {
+    "name": "综艺 悬疑 轻敲",
+    "effect_id": "7091937278595058957",
+    "resource_id": "",
+    "duration": 1900000,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/4b794323ffb30c6a8ab0b6e1389f6d2b.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "旋风": {
+    "name": "旋风",
+    "effect_id": "6896679745677823246",
+    "resource_id": "",
+    "duration": 3016666,
+    "category_name": "heycan_search_sound",
+    "category_id": "heycan_search_sound",
+    "source_platform": 1,
+    "path": "materials/audio/bc601aa191ae40a6cf64c93f46af3635.mp3",
+    "music_id": "",
+    "third_resource_id": "",
+    "type": "sound",
+    "_proj": "10月17日 (2)"
+   },
+   "高音闪光转场": {
+    "name": "高音闪光转场",
+    "effect_id": "6976953788519206175",
+    "resource_id": "6976953788519206175",
+    "duration": 3100000,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "materials/audio/19513a150512c5a388d4b2c3051880ca.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月24日 (1)"
+   },
+   "综艺倒带": {
+    "name": "综艺倒带",
+    "effect_id": "7018939453905341727",
+    "resource_id": "7018939453905341727",
+    "duration": 3200000,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "materials/audio/f5d806569d306a17b77261b94c379f7f.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月24日 (1)"
+   },
+   "打响指声": {
+    "name": "打响指声\t",
+    "effect_id": "6896679344148696327",
+    "resource_id": "6896679344148696327",
+    "duration": 600000,
+    "category_name": "heycan_search_sound",
+    "category_id": "0",
+    "source_platform": 1,
+    "path": "materials/audio/9257269bfe0aa1adf0f029c665b1f8db.mp3",
+    "music_id": null,
+    "third_resource_id": null,
+    "type": "sound",
+    "_proj": "10月24日 (1)"
+   }
+  },
+  "fonts": {
+   "SourceHanSerifCN-Heavy.otf": {
+    "id": "6807742980271641102",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6807742980271641102/e4387517f584be39bb2e1ca4ede6cbe3/SourceHanSerifCN-Heavy.otf",
+    "count": 117
+   },
+   "新青年体.ttf": {
+    "id": "6740435892441190919",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.6.0.14552/Resources/Font/新青年体.ttf",
+    "count": 3
+   },
+   "字语咏楷体.ttf": {
+    "id": "7312719210373714459",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7312719210373714459/06ab9abe9d2e6f4d10152bafe691738c/字语咏楷体.ttf",
+    "count": 1
+   },
+   "新青年体-文跃新青年体.ttf": {
+    "id": "6740435892441190919",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349309/71a73f7e297831936018c928d61ce2b8/新青年体-文跃新青年体.ttf",
+    "count": 5
+   },
+   "后现代体.otf": {
+    "id": "6740435494053614093",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/后现代体.otf",
+    "count": 1
+   },
+   "zh-hans.ttf": {
+    "id": "",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.7.0.14652/Resources/Font/SystemFont/zh-hans.ttf",
+    "count": 2
+   },
+   "知新体.ttf": {
+    "id": "7423616268952932902",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7423616268952932902/ab6662733ccf500d7de099211e31423c/知新体.ttf",
+    "count": 50
+   },
+   "造字工房俊雅体.ttf": {
+    "id": "7078971008769593887",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7078971008769593887/4f96b92a0023d2da2a4c9cb4e09e9565/造字工房俊雅体.ttf",
+    "count": 24
+   },
+   "FZCuJinLJW.ttf": {
+    "id": "7086699209738424840",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7086699209738424840/599831579b8aa5b5f0608d5e7d4ec5ce/FZCuJinLJW.ttf",
+    "count": 52
+   },
+   "Aa研宋.ttf": {
+    "id": "7130644288047682085",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7130644288047682085/06458c13377d445fe3368cd2c786c7a5/Aa研宋.ttf",
+    "count": 2
+   },
+   "喜鹊古字典体(字节试用版).ttf": {
+    "id": "7035911487646339598",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7035911487646339598/37cd7f9d7364c200a37c7f9ee2192ae9/喜鹊古字典体(字节试用版).ttf",
+    "count": 3
+   },
+   "特黑体-思源黑体1号.otf": {
+    "id": "6740439840254333443",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6740439840254333443/92988aefce8a45c8fd7fe58a60fc72cc/特黑体-思源黑体1号.otf",
+    "count": 1
+   },
+   "font.ttf": {
+    "id": "7675199846361419014",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7675199846361419014/fc146e73205fbc57e88ccaba2fd8f935/font.ttf",
+    "count": 4
+   },
+   "优设好身体.ttf": {
+    "id": "7265610359807939132",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265610359807939132/254c324257a74cfdcf35d4e9eb5da964/优设好身体.ttf",
+    "count": 14
+   },
+   "SourceHanSerifCN-Bold.otf": {
+    "id": "7265597144600416827",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "count": 3
+   },
+   "优设标题黑.ttf": {
+    "id": "7068207165277737502",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7068207165277737502/d9f1238f50005595eff5f545aa54776c/优设标题黑.ttf",
+    "count": 5
+   },
+   "得意黑.ttf": {
+    "id": "7399865900821647935",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7399865900821647935/5219d1f012f4944aaaa2ec19556fdea6/得意黑.ttf",
+    "count": 1
+   },
+   "WenYue-HouXianDaiTi-NC-W4-75.otf": {
+    "id": "6740435494053614093",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/349307/35b4b7201d26c9a26a038be8813efdd2/WenYue-HouXianDaiTi-NC-W4-75.otf",
+    "count": 4
+   }
+  },
+  "transitions": {
+   "闪黑": {
+    "name": "闪黑",
+    "effect_id": "321493",
+    "resource_id": "6724239388189921806",
+    "duration": 466667,
+    "category_name": null,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/321493/3bca53e9f3dfa2c184fbee96438ea097",
+    "is_overlap": null
+   },
+   "叠化": {
+    "name": "叠化",
+    "effect_id": "6724845717472416269",
+    "resource_id": "6724845717472416269",
+    "duration": 466666,
+    "category_name": null,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6724845717472416269/33d3a1ad16e89a4e2c9b6d45e3ec7aa1",
+    "is_overlap": true
+   },
+   "炫光 II": {
+    "name": "炫光 II",
+    "effect_id": "6950255790762496548",
+    "resource_id": "6950255790762496548",
+    "duration": 733333,
+    "category_name": "转场效果",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6950255790762496548/9ef716847be9198a7a66cec2feea5dda",
+    "is_overlap": null
+   },
+   "眨眼": {
+    "name": "眨眼",
+    "effect_id": "6864867302936941064",
+    "resource_id": "6864867302936941064",
+    "duration": 366666,
+    "category_name": null,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6864867302936941064/161c6b9e74f15281ba930ea758040f4f",
+    "is_overlap": true
+   },
+   "推近": {
+    "name": "推近",
+    "effect_id": "6724226861666144779",
+    "resource_id": "6724226861666144779",
+    "duration": 966666,
+    "category_name": "热门",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6724226861666144779/4d5a316f2eae582e7d0604b47feb8c32",
+    "is_overlap": null
+   },
+   "震动 II": {
+    "name": "震动 II",
+    "effect_id": "7195815265337086520",
+    "resource_id": "7195815265337086520",
+    "duration": 500000,
+    "category_name": "运镜",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7195815265337086520/f5685f90de96d6541417f0331f84de8a",
+    "is_overlap": true
+   },
+   "穿越 III": {
+    "name": "穿越 III",
+    "effect_id": "7341295618863665690",
+    "resource_id": "7341295618863665690",
+    "duration": 800000,
+    "category_name": "热门",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7341295618863665690/6d6fa95fe1414d4b4a45db9ddec0ee9b",
+    "is_overlap": true
+   },
+   "向左": {
+    "name": "向左",
+    "effect_id": "6724227717195108867",
+    "resource_id": "6724227717195108867",
+    "duration": 466666,
+    "category_name": "热门",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6724227717195108867/6c139b36797d49c9cd0d6ed819bdf184",
+    "is_overlap": null
+   },
+   "相片切换": {
+    "name": "相片切换",
+    "effect_id": "7324946677305971226",
+    "resource_id": "7324946677305971226",
+    "duration": 666666,
+    "category_name": "热门",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7324946677305971226/2b28047ea940ac36d717d8ad47214557",
+    "is_overlap": true
+   }
+  },
+  "stickers": {
+   "手术刀医疗健康医生剪刀医院护士 ": {
+    "name": "手术刀医疗健康医生剪刀医院护士 ",
+    "resource_id": "6975432703848025380",
+    "sticker_id": "6975432703848025380",
+    "type": "sticker",
+    "category_name": "贴纸素材",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/artistEffect/6975432703848025380/f268a74667a3756501bb71d3963e1311"
+   },
+   "动态  红色  箭头  引导  标记": {
+    "name": "动态  红色  箭头  引导  标记",
+    "resource_id": "7317917408637848844",
+    "sticker_id": "7317917408637848844",
+    "type": "sticker",
+    "category_name": "贴纸素材",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/artistEffect/7317917408637848844/a2bf2e48cf527ca26b4757e48acec29a"
+   },
+   "妈妈是超人母亲节妈妈头像遮脸": {
+    "name": "妈妈是超人母亲节妈妈头像遮脸",
+    "resource_id": "7361715893325335819",
+    "sticker_id": "7361715893325335819",
+    "type": "sticker",
+    "category_name": "贴纸素材",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/artistEffect/7361715893325335819/0d3243d21b4cc5f5765800399eb93b8f"
+   }
+  },
+  "effects": {
+   "brightness | None": {
+    "name": null,
+    "type": "brightness",
+    "effect_id": "7416258989467374091",
+    "resource_id": "7416258989467374091",
+    "category_name": null,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7416258989467374091/9e1cfdca2b07a183049bfc9b5ed32895"
+   },
+   "video_effect | 模糊": {
+    "name": "模糊",
+    "type": "video_effect",
+    "effect_id": "7399495140399746304",
+    "resource_id": "7399495140399746304",
+    "category_name": "画面特效",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7399495140399746304/abb0b0e8472b73a42e796086c708d216"
+   },
+   "figure | 智能眼神矫正": {
+    "name": "智能眼神矫正",
+    "type": "figure",
+    "effect_id": null,
+    "resource_id": "7412485503909432611",
+    "category_name": "智能眼神矫正",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7412485503909432611/0e2fac0bafff0795142f2752bef0f022"
+   },
+   "text_shape | 会话10": {
+    "name": "会话10",
+    "type": "text_shape",
+    "effect_id": "6738659916631773709",
+    "resource_id": "6738659916631773709",
+    "category_name": "气泡",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6738659916631773709/8d37315e8ffffbcbde3be4b7dde00bdc"
+   },
+   "text_effect | 拼贴位移字": {
+    "name": "拼贴位移字",
+    "type": "text_effect",
+    "effect_id": "7343806780583038247",
+    "resource_id": "7343806780583038247",
+    "category_name": "panel-text-flower",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/artistEffect/7343806780583038247/09ea033a158e1a90047e5baaf253acb1"
+   },
+   "text_effect | 潮酷橙底黄色渐变立体花字": {
+    "name": "潮酷橙底黄色渐变立体花字",
+    "type": "text_effect",
+    "effect_id": "7160594825933262087",
+    "resource_id": "7160594825933262087",
+    "category_name": "panel-text-flower",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/artistEffect/7160594825933262087/9d0e43e7b98846d0859a9d2603416190"
+   },
+   "video_effect | 暗角": {
+    "name": "暗角",
+    "type": "video_effect",
+    "effect_id": "7399495012515433728",
+    "resource_id": "7399495012515433728",
+    "category_name": "画面特效",
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7399495012515433728/ef7abad9671e2f3da7993b7673ece5fc"
+   }
+  }
+ }
+}

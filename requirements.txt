@@ -1,0 +1,4 @@
+pyJianYingDraft
+Pillow
+# 可选：语音转写
+# faster-whisper

@@ -1,0 +1,5880 @@
+{
+ "texts": {
+  "有颞下颌关节弹响": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "shadow_angle": -45,
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#fff589",
+    "initial_scale": 1,
+    "border_width": 0.08,
+    "shadow_color": "#000000",
+    "content": "{\"text\":\"有颞下颌关节弹响\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.96078431606292725,0.5372549295425415]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\",\"id\":\"7265597144600416827\"},\"size\":12,\"useLetterColor\":true,\"shadows\":[{\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"thickness_projection_distance\":0}],\"range\":[0,8]}]}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "有颞下颌关节弹响",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,8],\"size\":8.0}],\"text\":\"有颞下颌关节弹响\"}",
+    "type": "subtitle",
+    "id": "D57CF5AA-4788-4a67-BE63-BBB70BCCB75E",
+    "words": {
+     "end_time": [
+      320,
+      520,
+      960,
+      1360,
+      2120
+     ],
+     "text": [
+      "有",
+      "颞",
+      "下颌",
+      "关节",
+      "弹响"
+     ],
+     "start_time": [
+      0,
+      480,
+      720,
+      1160,
+      1560
+     ]
+    },
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "AFF03B1C-ABC4-49fc-89D0-B931EA163B13",
+      "title": "SourceHanSerifCN-Bold",
+      "resource_id": "7265597144600416827",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832"
+     }
+    ],
+    "layer_weight": 1,
+    "recognize_model": "3.3b",
+    "shadow_distance": 5,
+    "font_resource_id": "7265597144600416827",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "font_size": 12
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "F996D408-0234-4289-942A-5F07D460BDAF",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "E3D59F63-3F64-4efa-8814-0676D758609F"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14000,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 33333,
+     "duration": 2100000
+    },
+    "clip": {
+     "transform": {
+      "y": -0.364832713754647,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "D57CF5AA-4788-4a67-BE63-BBB70BCCB75E"
+   },
+   "anims": [
+    "sticker|in|拉伸登场"
+   ],
+   "track": 3
+  },
+  "很多准备做正颌的朋友": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#fff589",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "is_rich_text": true,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,2],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12},{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.9607843160629272,0.5372549295425415]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[2,7],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12,\"useLetterColor\":true},{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[7,10],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"很多准备做正颌的朋友\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "很多准备做正颌的朋友",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,10],\"size\":8.0}],\"text\":\"很多准备做正颌的朋友\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      640,
+      1440,
+      1680,
+      2040,
+      2320,
+      2920
+     ],
+     "text": [
+      "很多",
+      "准备",
+      "做",
+      "正颌",
+      "的",
+      "朋友"
+     ],
+     "start_time": [
+      0,
+      1000,
+      1440,
+      1800,
+      2120,
+      2320
+     ]
+    },
+    "id": "9648E337-62AD-42a6-B4C9-083D3F914B9A",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "9CBD7492-FD61-4a7b-8A95-E03042A68EA7",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "shadow_alpha": 1,
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "EA0E1E0C-4EB4-40b1-B132-B88A8686DF8E",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "A18787D2-C130-494f-A55A-82287CCB64CB"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14002,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 4200000,
+     "duration": 2783333
+    },
+    "clip": {
+     "transform": {
+      "y": -0.364832713754647,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "9648E337-62AD-42a6-B4C9-083D3F914B9A"
+   },
+   "anims": [
+    "sticker|in|随机落下"
+   ],
+   "track": 3
+  },
+  "本身就有关节的弹响": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#fff589",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "is_rich_text": true,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,3],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12},{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.9607843160629272,0.5372549295425415]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[3,9],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12,\"useLetterColor\":true}],\"text\":\"本身就有关节的弹响\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "本身就有关节的弹响",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,9],\"size\":8.0}],\"text\":\"本身就有关节的弹响\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      520,
+      880,
+      1080,
+      1400,
+      1600,
+      2200
+     ],
+     "text": [
+      "本身",
+      "就",
+      "有",
+      "关节",
+      "的",
+      "弹响"
+     ],
+     "start_time": [
+      0,
+      640,
+      880,
+      1160,
+      1440,
+      1680
+     ]
+    },
+    "id": "4B7AE081-627A-4c5a-89A4-6B7BCA5C7222",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "4019816E-6976-4816-B517-34B2C9069A14",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "shadow_alpha": 1,
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "DDA0762B-13D3-43a8-88C6-6DA00789BEBB",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "5D8171D8-E947-48e3-8DAD-96FF0E547D08"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14003,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 7116666,
+     "duration": 2050000
+    },
+    "clip": {
+     "transform": {
+      "y": -0.364832713754647,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "4B7AE081-627A-4c5a-89A4-6B7BCA5C7222"
+   },
+   "anims": [
+    "sticker|in|向右滑动"
+   ],
+   "track": 3
+  },
+  "张嘴不舒服的情况": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#fe5252",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0.9960784316062927,0.321568638086319,0.321568638086319]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,8],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12,\"useLetterColor\":true}],\"text\":\"张嘴不舒服的情况\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "张嘴不舒服的情况",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,8],\"size\":8.0}],\"text\":\"张嘴不舒服的情况\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      640,
+      1000,
+      1280,
+      1520,
+      2080
+     ],
+     "text": [
+      "张嘴",
+      "不",
+      "舒服",
+      "的",
+      "情况"
+     ],
+     "start_time": [
+      0,
+      720,
+      1000,
+      1280,
+      1520
+     ]
+    },
+    "id": "1E636949-01F1-4539-9440-69B30BEC116C",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "95EE82B2-8372-4493-8AC6-DF10C5E75CAD",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "83C2AFE2-5438-40d9-9A7F-3CF8E3856B49",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "F8D26F38-52EC-4c06-B9BC-3110EA7935CA"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14004,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 9166666,
+     "duration": 2016667
+    },
+    "clip": {
+     "scale": {
+      "y": 1.233642953661508,
+      "x": 1.233642953661508
+     },
+     "transform": {
+      "y": -0.563485130111524,
+      "x": 0.057851239669422
+     },
+     "flip": {}
+    },
+    "material_id": "1E636949-01F1-4539-9440-69B30BEC116C"
+   },
+   "anims": [
+    "sticker|in|生长 II"
+   ],
+   "track": 3
+  },
+  "担心手术会把关节做坏": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#c5c4ff",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0.772549033164978,0.7686274647712708,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,10],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12,\"useLetterColor\":true}],\"text\":\"担心手术会把关节做坏\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "担心手术会把关节做坏",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,10],\"size\":8.0}],\"text\":\"担心手术会把关节做坏\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      400,
+      800,
+      1120,
+      1360,
+      1720,
+      2000,
+      2520
+     ],
+     "text": [
+      "担心",
+      "手术",
+      "会",
+      "把",
+      "关节",
+      "做",
+      "坏"
+     ],
+     "start_time": [
+      0,
+      440,
+      880,
+      1120,
+      1440,
+      1760,
+      2000
+     ]
+    },
+    "type": "subtitle",
+    "id": "16413102-97E5-4ddd-9B07-9C24FEC81274",
+    "shadow_distance": 5,
+    "shadow_angle": -45,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "7400F22E-857B-4e66-9BC2-B3ADF287B121",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_alpha": 1,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "global_alpha": 0.529411764705882,
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "0DF9E58A-67F5-45fe-A343-574A0FFB1610",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "ADAD05DD-A8C8-441f-BE5A-70F75215D402"
+    ],
+    "enable_adjust": false,
+    "material_id": "16413102-97E5-4ddd-9B07-9C24FEC81274",
+    "enable_lut": false,
+    "source": "segmentsourcenormal",
+    "common_keyframes": [
+     {
+      "id": "63E134A6-3469-466e-9A5A-F2D034E4CB8E",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0
+        ],
+        "id": "50DA31BB-B1AC-4569-AB43-FD2A11F7D1D4",
+        "time_offset": 2400000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       },
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0
+        ],
+        "id": "AC7E5F05-23C1-4a91-B81D-F9ABC6953216",
+        "time_offset": 2900000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypePositionX"
+     },
+     {
+      "id": "2672CD6D-485E-41e4-9EFE-78D9F438745E",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         -0.360185873605948
+        ],
+        "id": "AAF0780D-8867-4e33-AE59-A3B72B5E9500",
+        "time_offset": 2400000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       },
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         -0.315625
+        ],
+        "id": "9EEC8FEB-1D05-450a-905A-0A532589A7C7",
+        "time_offset": 2900000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypePositionY"
+     },
+     {
+      "id": "95F30C4C-0847-4426-97A0-98763BDF8326",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         1
+        ],
+        "id": "23DBA233-C97D-4ed2-9C2C-8D9E8519B771",
+        "time_offset": 2400000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       },
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         1.15
+        ],
+        "id": "BDED2CF3-B051-4479-BAB1-7B7AC6186BA9",
+        "time_offset": 2900000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeScaleX"
+     },
+     {
+      "id": "BFDD0360-092D-4dab-9AB6-F81F3866FD98",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0
+        ],
+        "id": "FF282021-4D4A-4dfd-B021-517EC61F36C9",
+        "time_offset": 2400000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeRotation"
+     },
+     {
+      "id": "6AA82EB4-7B24-45f9-A26D-86287E3DF6DF",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         1
+        ],
+        "id": "C9A5196B-6048-44ae-B011-DC951365B2B6",
+        "time_offset": 2400000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       },
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0.529411764705882
+        ],
+        "id": "5C5EFF19-4DF5-4bd3-B460-FF16C4A78FE2",
+        "time_offset": 2900000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeGlobalAlpha"
+     }
+    ],
+    "render_index": 14005,
+    "target_timerange": {
+     "start": 11283333,
+     "duration": 7316667
+    },
+    "clip": {
+     "scale": {
+      "y": 1.15,
+      "x": 1.15
+     },
+     "transform": {
+      "y": -0.315625,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "enable_hsl": false
+   },
+   "anims": [
+    "sticker|in|向右滑动"
+   ],
+   "track": 3
+  },
+  "不是有关节问题": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "operation_type": 2,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#FFFFFF",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,7],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"不是有关节问题\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "不是有关节问题就",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,7],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"不是有关节问题\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      480,
+      720,
+      1000,
+      1440,
+      2000
+     ],
+     "text": [
+      "不是",
+      "有",
+      "关节",
+      "问题",
+      "就"
+     ],
+     "start_time": [
+      0,
+      480,
+      720,
+      1120,
+      1680
+     ]
+    },
+    "id": "142C4C07-22B1-4851-AD7C-1A92C1ABDFEC",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "7CADB473-0A86-429b-98BB-72D9C193629B",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "85A95ABE-6B3E-43e8-A1DB-2BE817FCBF5A",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "87CB544F-033A-41a3-B91A-80902836338E"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14008,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 18600000,
+     "duration": 1566666
+    },
+    "clip": {
+     "transform": {
+      "y": -0.364832713754647,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "142C4C07-22B1-4851-AD7C-1A92C1ABDFEC"
+   },
+   "anims": [],
+   "track": 3
+  },
+  "就一定不能做正颌手术": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "operation_type": 2,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#FFFFFF",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,10],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"就一定不能做正颌手术\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "不是有关节问题就",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,10],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"就一定不能做正颌手术\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      100,
+      100,
+      100,
+      100,
+      534,
+      1034,
+      1514,
+      1714,
+      2034,
+      2674
+     ],
+     "text": [
+      "不是",
+      "有",
+      "关节",
+      "问题",
+      "就",
+      "一定",
+      "不能",
+      "做",
+      "正颌",
+      "手术"
+     ],
+     "start_time": [
+      100,
+      100,
+      100,
+      100,
+      214,
+      634,
+      1074,
+      1514,
+      1794,
+      2194
+     ]
+    },
+    "id": "587917F7-B49E-42d6-8C6A-72A7B63FFC2F",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "D55A1EF3-824B-4ae3-8795-7C6BEB9B5E93",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "12F063A1-D750-4e6c-8CCA-B400266C5252",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "DD7AB74D-C883-49d7-865A-51CB73432753"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14008,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 20166666,
+     "duration": 2266667
+    },
+    "clip": {
+     "transform": {
+      "y": -0.364832713754647,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "587917F7-B49E-42d6-8C6A-72A7B63FFC2F"
+   },
+   "anims": [],
+   "track": 3
+  },
+  "但是不能": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "operation_type": 2,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#FFFFFF",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,4],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"但是不能\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "但是不能直接一上来就做手术",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,4],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"但是不能\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      560,
+      1000,
+      2520,
+      2840,
+      3200,
+      3360,
+      3560,
+      4160
+     ],
+     "text": [
+      "但是",
+      "不能",
+      "直接",
+      "一",
+      "上来",
+      "就",
+      "做",
+      "手术"
+     ],
+     "start_time": [
+      0,
+      560,
+      2000,
+      2520,
+      2840,
+      3200,
+      3360,
+      3560
+     ]
+    },
+    "id": "A59C302F-4ED0-4beb-BA3F-F6BBEEB674ED",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "F56487C4-22AB-4713-978B-A6A8F6984F0E",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "FFBC8F8A-0520-44cb-A870-8F5FFC8EDAF2",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "5D5BE8FD-FF8E-42b3-A7D4-8ADB6DC81384"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14010,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 22433333,
+     "duration": 1100000
+    },
+    "clip": {
+     "transform": {
+      "y": -0.364832713754647,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "A59C302F-4ED0-4beb-BA3F-F6BBEEB674ED"
+   },
+   "anims": [],
+   "track": 3
+  },
+  "直接一上来就做手术": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "operation_type": 2,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#FFFFFF",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,9],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"直接一上来就做手术\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "但是不能直接一上来就做手术",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,9],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"直接一上来就做手术\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      0,
+      0,
+      1420,
+      1740,
+      2100,
+      2260,
+      2460,
+      3060
+     ],
+     "text": [
+      "但是",
+      "不能",
+      "直接",
+      "一",
+      "上来",
+      "就",
+      "做",
+      "手术"
+     ],
+     "start_time": [
+      0,
+      0,
+      900,
+      1420,
+      1740,
+      2100,
+      2260,
+      2460
+     ]
+    },
+    "id": "453AF298-B27D-480a-AFF0-0A26D38408DC",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "FF112DB8-196C-4c49-9AAE-94BFFE18DF61",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "0480715D-BF07-43e8-BCFA-3C6E605E1F40",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "6A427F6E-952F-46b4-8229-A46176C6C135"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14010,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 23533333,
+     "duration": 2500000
+    },
+    "clip": {
+     "transform": {
+      "y": -0.364832713754647,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "453AF298-B27D-480a-AFF0-0A26D38408DC"
+   },
+   "anims": [],
+   "track": 3
+  },
+  "我在做方案的时候会判断": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#FFFFFF",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,11],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"我在做方案的时候会判断\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "我在做方案的时候会判断",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,11],\"size\":8.0}],\"text\":\"我在做方案的时候会判断\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      400,
+      640,
+      920,
+      2320,
+      2480,
+      2840,
+      4520,
+      5680
+     ],
+     "text": [
+      "我",
+      "在",
+      "做",
+      "方案",
+      "的",
+      "时候",
+      "会",
+      "判断"
+     ],
+     "start_time": [
+      0,
+      400,
+      640,
+      1800,
+      2320,
+      2480,
+      4040,
+      4720
+     ]
+    },
+    "id": "ED39450D-9004-4a14-B099-ABCA1148CD25",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "00FACD8A-705F-434e-BDE9-41BD28FF0FA3",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "EB73ABBD-3A81-425c-B2DB-276E82CB2956",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "837D26FE-2162-4f28-A916-E8D585860C7E"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14011,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 26033333,
+     "duration": 2600000
+    },
+    "clip": {
+     "transform": {
+      "y": -0.023289962825279,
+      "x": 0.053719008264463
+     },
+     "flip": {}
+    },
+    "material_id": "ED39450D-9004-4a14-B099-ABCA1148CD25"
+   },
+   "anims": [
+    "sticker|in|打字机 I"
+   ],
+   "track": 3
+  },
+  "咬合调整的方向会不会": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#c5c4ff",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0.772549033164978,0.7686274647712708,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,10],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12,\"useLetterColor\":true}],\"text\":\"咬合调整的方向会不会\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "咬合调整的方向会不会",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,10],\"size\":8.0}],\"text\":\"咬合调整的方向会不会\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      320,
+      1000,
+      1200,
+      1600,
+      2800,
+      3360
+     ],
+     "text": [
+      "咬合",
+      "调整",
+      "的",
+      "方向",
+      "会",
+      "不会"
+     ],
+     "start_time": [
+      0,
+      600,
+      1000,
+      1200,
+      2560,
+      2800
+     ]
+    },
+    "type": "subtitle",
+    "id": "A8AD7633-2936-42df-9943-014134A7629D",
+    "shadow_distance": 5,
+    "shadow_angle": -45,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "FB39E509-14FB-453c-93FA-11A5852697BB",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_alpha": 1,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "global_alpha": 0.603715170278638,
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "CC936C91-D272-4d55-B8FD-4E2E48EDDFFB",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "F1C0B2DE-50B6-4656-A352-526DEC9D9C4F"
+    ],
+    "enable_adjust": false,
+    "material_id": "A8AD7633-2936-42df-9943-014134A7629D",
+    "enable_lut": false,
+    "source": "segmentsourcenormal",
+    "common_keyframes": [
+     {
+      "id": "FA0AF41A-ED3F-4886-B5C6-4759DD2FB0B0",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0
+        ],
+        "id": "AB44A783-4DC9-424a-9EC7-6C9CF88DBEBA",
+        "time_offset": 2400000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       },
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0
+        ],
+        "id": "72F20EC5-2200-4d24-A5E0-68A02E563954",
+        "time_offset": 2833334,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypePositionX"
+     },
+     {
+      "id": "0C12BA0A-ACAA-4896-9935-1DB30AD0182A",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         -0.072081784386617
+        ],
+        "id": "02E3882E-EE6B-4bf7-8D8B-6626E000B424",
+        "time_offset": 2400000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       },
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         -0.026041666666667
+        ],
+        "id": "DA7A439C-E369-4264-A48D-8E0B7346ED63",
+        "time_offset": 2833334,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypePositionY"
+     },
+     {
+      "id": "40F1FA3B-0FAC-4995-A458-B8FBA103E565",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         1
+        ],
+        "id": "EBD6C4FE-F5E3-46ba-938A-6A64D2009F7C",
+        "time_offset": 2400000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeScaleX"
+     },
+     {
+      "id": "BF0AD07D-3723-4288-A1A3-4FFDEEF6E6A1",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0
+        ],
+        "id": "1D9527FA-5340-494a-8C9F-104E22CA1F26",
+        "time_offset": 2400000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeRotation"
+     },
+     {
+      "id": "57473FAA-23E7-4805-B6AF-7A8CD6EDA73E",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         1
+        ],
+        "id": "5BDD33D6-5C99-48cf-94F4-13520D0E25E3",
+        "time_offset": 2400000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       },
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0.603715170278638
+        ],
+        "id": "2DF5E962-B6AF-48d7-B235-15F2894137D9",
+        "time_offset": 2833334,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeGlobalAlpha"
+     }
+    ],
+    "render_index": 14013,
+    "target_timerange": {
+     "start": 31366666,
+     "duration": 4216667
+    },
+    "clip": {
+     "transform": {
+      "y": -0.026041666666667,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "enable_hsl": false
+   },
+   "anims": [
+    "sticker|in|打字光标"
+   ],
+   "track": 3
+  },
+  "好的方案是在矫正": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "operation_type": 2,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#c5c4ff",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0.772549033164978,0.7686274647712708,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,8],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12,\"useLetterColor\":true}],\"text\":\"好的方案是在矫正\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "好的方案是在矫正颌面畸形的同时",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,8],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"好的方案是在矫正\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      360,
+      560,
+      960,
+      2360,
+      2600,
+      2920,
+      3440,
+      3760,
+      4040,
+      4640
+     ],
+     "text": [
+      "好",
+      "的",
+      "方案",
+      "是",
+      "在",
+      "矫正",
+      "颌面",
+      "畸形",
+      "的",
+      "同时"
+     ],
+     "start_time": [
+      0,
+      360,
+      560,
+      2000,
+      2360,
+      2680,
+      3080,
+      3520,
+      3800,
+      4040
+     ]
+    },
+    "id": "95C2ABDE-4D8E-4cda-A353-47AA5001D531",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "90C695CF-D47C-43c1-842C-A6F4DCDDADA7",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "F4FB426E-3FD4-47fe-BA9E-4C51262EF4FD",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "791A914D-8501-489f-9532-B36182F44F43"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14015,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 35616666,
+     "duration": 3483334
+    },
+    "clip": {
+     "scale": {
+      "y": 1.170255818761085,
+      "x": 1.170255818761085
+     },
+     "transform": {
+      "y": -0.271895910780669,
+      "x": -0.152892561983471
+     },
+     "flip": {}
+    },
+    "material_id": "95C2ABDE-4D8E-4cda-A353-47AA5001D531"
+   },
+   "anims": [
+    "sticker|in|向右滑动"
+   ],
+   "track": 3
+  },
+  "尽量改善关节的受力": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#FFFFFF",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,9],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"尽量改善关节的受力\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "尽量改善关节的受力",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,9],\"size\":8.0}],\"text\":\"尽量改善关节的受力\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      560,
+      1840,
+      2320,
+      2560,
+      3280
+     ],
+     "text": [
+      "尽量",
+      "改善",
+      "关节",
+      "的",
+      "受力"
+     ],
+     "start_time": [
+      0,
+      1320,
+      2040,
+      2320,
+      2560
+     ]
+    },
+    "id": "FF076B10-0EEF-4efe-B74D-957C98231A91",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "88558CD4-DEC6-437c-BCE6-694FE0C352FB",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "560FD519-6CCC-4a2f-AA8B-4E4AF97F49B8",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "ED02DF94-346F-46a7-8C39-3C0F0C692A0E"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14016,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 39100000,
+     "duration": 2583333
+    },
+    "clip": {
+     "transform": {
+      "y": -0.378773234200743,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "FF076B10-0EEF-4efe-B74D-957C98231A91"
+   },
+   "anims": [
+    "sticker|in|拉伸登场"
+   ],
+   "track": 3
+  },
+  "而不是加重关节的不适": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#FFFFFF",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,10],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"而不是加重关节的不适\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "而不是加重关节的不适",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,10],\"size\":8.0}],\"text\":\"而不是加重关节的不适\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      400,
+      760,
+      1320,
+      2560,
+      2760,
+      3240
+     ],
+     "text": [
+      "而",
+      "不是",
+      "加重",
+      "关节",
+      "的",
+      "不适"
+     ],
+     "start_time": [
+      0,
+      400,
+      760,
+      2280,
+      2560,
+      2760
+     ]
+    },
+    "id": "050FF675-53F3-4169-963F-F79D4C469214",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "BBAF3CEC-AC5E-4087-B5D9-915A92A850FE",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "0B457770-9CDE-4cdc-8CB0-B22216E9CCB6",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "54DBED9E-F059-449f-8566-1A2C59AD283D"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14017,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 41683333,
+     "duration": 2283333
+    },
+    "clip": {
+     "transform": {
+      "y": -0.364832713754647,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "050FF675-53F3-4169-963F-F79D4C469214"
+   },
+   "anims": [
+    "sticker|in|亮字渐隐"
+   ],
+   "track": 3
+  },
+  "如果关节是处于": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "operation_type": 2,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#FFFFFF",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,7],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"如果关节是处于\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "如果关节是处于急性的发炎",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,7],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"如果关节是处于\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      400,
+      920,
+      1400,
+      1720,
+      2240,
+      2560,
+      4480
+     ],
+     "text": [
+      "如果",
+      "关节",
+      "是",
+      "处于",
+      "急性",
+      "的",
+      "发炎"
+     ],
+     "start_time": [
+      0,
+      520,
+      1080,
+      1400,
+      1920,
+      2240,
+      3720
+     ]
+    },
+    "id": "E7EF2F2D-513C-4953-BD94-5620739A3B26",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "4506426C-88AB-4bb2-A546-347BFDD11335",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "9D3C6622-087C-44af-BD6D-774E6808D990",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "6EAADDA0-B9FB-4719-A819-E32EDD0242D4"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14018,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 44050000,
+     "duration": 2250000
+    },
+    "clip": {
+     "transform": {
+      "y": -0.364832713754647,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "E7EF2F2D-513C-4953-BD94-5620739A3B26"
+   },
+   "anims": [],
+   "track": 3
+  },
+  "急性的发炎": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "operation_type": 2,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#fe5252",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0.9960784316062927,0.321568638086319,0.321568638086319]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,5],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12,\"useLetterColor\":true}],\"text\":\"急性的发炎\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "如果关节是处于急性的发炎",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,5],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"急性的发炎\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      310,
+      2230
+     ],
+     "text": [
+      "如果",
+      "关节",
+      "是",
+      "处于",
+      "急性",
+      "的",
+      "发炎"
+     ],
+     "start_time": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1470
+     ]
+    },
+    "id": "997D6CF9-A517-4088-B1D6-36D9E921B166",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "36F46399-0ECA-4b4a-80F7-43B1DAA2DC09",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "EF805184-64FF-4546-9F98-8F0ECAC5EEF8",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "075264BE-C6DB-466a-8EE6-83E88D94EDA7"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14018,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 46300000,
+     "duration": 1633333
+    },
+    "clip": {
+     "transform": {
+      "y": -0.364832713754647,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "997D6CF9-A517-4088-B1D6-36D9E921B166"
+   },
+   "anims": [],
+   "track": 3
+  },
+  "持续的疼痛阶段": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#FFFFFF",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,7],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"持续的疼痛阶段\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "持续的疼痛阶段",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,7],\"size\":8.0}],\"text\":\"持续的疼痛阶段\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      400,
+      640,
+      1000,
+      1600
+     ],
+     "text": [
+      "持续",
+      "的",
+      "疼痛",
+      "阶段"
+     ],
+     "start_time": [
+      0,
+      400,
+      640,
+      1040
+     ]
+    },
+    "id": "F5DF7A1E-24AB-4f3c-977D-9A1AF4ED429B",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "0BF7CE59-A5F9-4a99-97F0-0284AC2A8F47",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "0A20756F-A3F4-40a4-AE8D-6F69356B964F",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "56A23BE2-7266-4052-9D86-287CE5B40109"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14019,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 47933333,
+     "duration": 1583333
+    },
+    "clip": {
+     "transform": {
+      "y": -0.364832713754647,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "F5DF7A1E-24AB-4f3c-977D-9A1AF4ED429B"
+   },
+   "anims": [],
+   "track": 3
+  },
+  "一般会先考虑": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#c5c4ff",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0.772549033164978,0.7686274647712708,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,6],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12,\"useLetterColor\":true}],\"text\":\"一般会先考虑\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "一般会先考虑",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,6],\"size\":8.0}],\"text\":\"一般会先考虑\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      480,
+      920,
+      1160,
+      1760
+     ],
+     "text": [
+      "一般",
+      "会",
+      "先",
+      "考虑"
+     ],
+     "start_time": [
+      0,
+      600,
+      920,
+      1200
+     ]
+    },
+    "type": "subtitle",
+    "id": "401D7C1D-ED16-4a40-AFF2-8C8335B8545B",
+    "shadow_distance": 5,
+    "shadow_angle": -45,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "5E60D41D-431E-4ecb-9DD2-7633E965E57C",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_alpha": 1,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "global_alpha": 0.529411764705882,
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 3,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "3FBB9049-5914-4ea2-A41E-8E1633CC4F0C",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "FBE789B2-6A12-4b3c-A090-66460BDD89FA"
+    ],
+    "enable_adjust": false,
+    "material_id": "401D7C1D-ED16-4a40-AFF2-8C8335B8545B",
+    "enable_lut": false,
+    "source": "segmentsourcenormal",
+    "common_keyframes": [
+     {
+      "id": "813C1F91-ACC0-475c-B8AA-06D16660E8EB",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         1
+        ],
+        "id": "B3B246DA-EB50-4d84-BFAB-6164A986CF62",
+        "time_offset": 3066666,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       },
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0.529411764705882
+        ],
+        "id": "27672E16-C278-4fba-83BF-9E93B1CBD851",
+        "time_offset": 3466666,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeGlobalAlpha"
+     }
+    ],
+    "render_index": 14020,
+    "target_timerange": {
+     "start": 49650000,
+     "duration": 4100000
+    },
+    "clip": {
+     "scale": {
+      "y": 1.44855357457277,
+      "x": 1.44855357457277
+     },
+     "transform": {
+      "y": -0.2475,
+      "x": -0.156198370456695
+     },
+     "flip": {}
+    },
+    "enable_hsl": false
+   },
+   "anims": [
+    "sticker|in|拉伸登场"
+   ],
+   "track": 3
+  },
+  "？": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "font_resource_id": "7494187329054052901",
+    "font_source_platform": 1,
+    "global_alpha": 0.73374613003096,
+    "line_spacing": 0.02,
+    "text_color": "#ffde00",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"text\":\"？\",\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.87058824300766,0]}}},\"font\":{\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7494187329054052901/f8122ed54493f8f66c8ebf6c422e6df2/三极极宋 超粗新.ttf\",\"id\":\"7494187329054052901\"},\"size\":12,\"useLetterColor\":true,\"shadows\":[{\"thickness_projection_angle\":-45,\"thickness_projection_enable\":false,\"diffuse\":0.02500000037252903,\"alpha\":0.30959752202034,\"distance\":4.9999995231628418,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"angle\":-45,\"thickness_projection_distance\":0}],\"range\":[0,1]}]}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7494187329054052901/f8122ed54493f8f66c8ebf6c422e6df2/三极极宋 超粗新.ttf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "还能做正颌手术吗",
+    "add_type": 1,
+    "check_flag": 39,
+    "words": {
+     "end_time": [
+      280,
+      480,
+      720,
+      1120,
+      1560,
+      2080
+     ],
+     "text": [
+      "还",
+      "能",
+      "做",
+      "正颌",
+      "手术",
+      "吗"
+     ],
+     "start_time": [
+      0,
+      280,
+      480,
+      840,
+      1240,
+      1600
+     ]
+    },
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,8],\"size\":8.0}],\"text\":\"还能做正颌手术吗\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "id": "E29A466D-4CE3-4732-99EC-FE26087A4B7A",
+    "shadow_alpha": 0.30959752202034,
+    "shadow_angle": -45,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7494187329054052901/f8122ed54493f8f66c8ebf6c422e6df2/三极极宋 超粗新.ttf",
+      "effect_id": "7494187329054052901",
+      "id": "E6E02B16-07E6-4da0-AA53-61F574697002",
+      "title": "三极极宋超粗",
+      "resource_id": "7494187329054052901",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832"
+     }
+    ],
+    "has_shadow": true,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "border_color": "#ffffff",
+    "layer_weight": 1,
+    "border_width": 0.079999998211861
+   },
+   "seg": {
+    "track_render_index": 4,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "872D0FB2-2913-4d40-B29F-AC6A0C419368",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "6C614FDF-185A-46fa-8F5C-501B6CA81EEA"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14024,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 3366666,
+     "duration": 833334
+    },
+    "clip": {
+     "rotation": 11.233947481817683,
+     "transform": {
+      "y": -0.363671003717472,
+      "x": 0.229338842975207
+     },
+     "scale": {
+      "y": 7.638062252293702,
+      "x": 7.638062252293702
+     },
+     "flip": {}
+    },
+    "material_id": "E29A466D-4CE3-4732-99EC-FE26087A4B7A"
+   },
+   "anims": [
+    "sticker|in|向下露出"
+   ],
+   "track": 4
+  },
+  "关节不稳定确实是": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#fe8a80",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0.9960784316062927,0.5411764979362488,0.501960813999176]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,8],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12,\"useLetterColor\":true}],\"text\":\"关节不稳定确实是\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "关节不稳定确实是",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,8],\"size\":8.0}],\"text\":\"关节不稳定确实是\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      280,
+      640,
+      1080,
+      2600,
+      3200
+     ],
+     "text": [
+      "关节",
+      "不",
+      "稳定",
+      "确实",
+      "是"
+     ],
+     "start_time": [
+      0,
+      360,
+      640,
+      2280,
+      2640
+     ]
+    },
+    "type": "subtitle",
+    "id": "0F7D980C-FA9C-4de5-B477-1F72EEAC25B0",
+    "shadow_distance": 5,
+    "shadow_angle": -45,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "2C076513-C1DA-407e-B2A5-31C636A964D6",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_alpha": 1,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "global_alpha": 0.535603715170279,
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 4,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "15726967-3AA5-40fa-BC4B-471E158527C3",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "559E6B62-7F65-4706-9DF1-2EE649AB9054"
+    ],
+    "enable_adjust": false,
+    "material_id": "0F7D980C-FA9C-4de5-B477-1F72EEAC25B0",
+    "enable_lut": false,
+    "source": "segmentsourcenormal",
+    "common_keyframes": [
+     {
+      "id": "FE74D666-2ABC-46c2-9CD8-FB5BEF22F6D9",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         1
+        ],
+        "id": "0623D4E6-3BB4-4eb7-8736-CB9157CAC75A",
+        "time_offset": 2300000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       },
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0.535603715170279
+        ],
+        "id": "33DBAF5A-F4B4-49c7-A1D8-FA03BB120A3F",
+        "time_offset": 2800000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeGlobalAlpha"
+     }
+    ],
+    "render_index": 14006,
+    "target_timerange": {
+     "start": 13683333,
+     "duration": 4916667
+    },
+    "clip": {
+     "transform": {
+      "y": -0.364832713754647,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "enable_hsl": false
+   },
+   "anims": [
+    "sticker|in|向下露出"
+   ],
+   "track": 4
+  },
+  "当下关节是不是稳定的": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#FFFFFF",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,10],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"当下关节是不是稳定的\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "当下关节是不是稳定的",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,10],\"size\":8.0}],\"text\":\"当下关节是不是稳定的\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      760,
+      2120,
+      2560,
+      2840,
+      3240,
+      3760
+     ],
+     "text": [
+      "当下",
+      "关节",
+      "是",
+      "不是",
+      "稳定",
+      "的"
+     ],
+     "start_time": [
+      0,
+      1760,
+      2320,
+      2560,
+      2840,
+      3240
+     ]
+    },
+    "id": "380C2019-8E21-42c3-88BC-15D0C4E45BA6",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "6F0D7494-9CC3-41d7-A5B4-20E5D529CCB7",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 4,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "47AF22DE-D879-475a-A6CE-BA209A888B55",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "95E3E1A7-05C2-43a6-9012-B73E340CEF41"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14012,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 28633333,
+     "duration": 2733333
+    },
+    "clip": {
+     "transform": {
+      "y": -0.364832713754647,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "380C2019-8E21-42c3-88BC-15D0C4E45BA6"
+   },
+   "anims": [
+    "sticker|in|拉伸登场"
+   ],
+   "track": 4
+  },
+  "额外增加关节的负担": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#FFFFFF",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,9],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"额外增加关节的负担\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "额外增加关节的负担",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,9],\"size\":8.0}],\"text\":\"额外增加关节的负担\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      360,
+      760,
+      1120,
+      1360,
+      1840
+     ],
+     "text": [
+      "额外",
+      "增加",
+      "关节",
+      "的",
+      "负担"
+     ],
+     "start_time": [
+      0,
+      360,
+      880,
+      1160,
+      1360
+     ]
+    },
+    "id": "AADC87DA-0C0F-4f17-A11A-386745F6138D",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "BF7514A4-5FEF-48d4-9919-60DEEFA7AEBF",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 4,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "8952DAB4-26EA-4a78-8A15-1C9CB95D8EFD",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "4BA8FB79-F4E2-4134-AEB3-FA79442E7B2F"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14014,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 33766666,
+     "duration": 1850000
+    },
+    "clip": {
+     "transform": {
+      "y": -0.081375464684015,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "AADC87DA-0C0F-4f17-A11A-386745F6138D"
+   },
+   "anims": [
+    "sticker|in|生长 II"
+   ],
+   "track": 4
+  },
+  "颌面畸形的同时": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "operation_type": 2,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#FFDC3B",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.8627451062202454,0.23137255012989044]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,7],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12,\"useLetterColor\":true}],\"text\":\"颌面畸形的同时\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "好的方案是在矫正颌面畸形的同时",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,7],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"颌面畸形的同时\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      0,
+      0,
+      0,
+      510,
+      750,
+      1070,
+      1590,
+      1910,
+      2190,
+      2790
+     ],
+     "text": [
+      "好",
+      "的",
+      "方案",
+      "是",
+      "在",
+      "矫正",
+      "颌面",
+      "畸形",
+      "的",
+      "同时"
+     ],
+     "start_time": [
+      0,
+      0,
+      0,
+      150,
+      510,
+      830,
+      1230,
+      1670,
+      1950,
+      2190
+     ]
+    },
+    "id": "4F33E34B-53B1-4dae-B74F-D7D48A9A0FA7",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "FE7D04F5-7946-4aab-B5CF-BC1DFDB1C36D",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 4,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "9CA9E705-69F7-4cae-A0CC-3A94A8CDD2F8",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "BFF41707-CF4F-4a90-99AA-D5D639F3EB15"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14015,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 37466666,
+     "duration": 1633334
+    },
+    "clip": {
+     "scale": {
+      "y": 1.218008318449433,
+      "x": 1.218008318449433
+     },
+     "transform": {
+      "y": -0.41478624535316,
+      "x": 0.174079048633575
+     },
+     "flip": {}
+    },
+    "material_id": "4F33E34B-53B1-4dae-B74F-D7D48A9A0FA7"
+   },
+   "anims": [
+    "sticker|in|向下露出"
+   ],
+   "track": 4
+  },
+  "处理缓解": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#fe5252",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0.9960784316062927,0.321568638086319,0.321568638086319]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,4],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12,\"useLetterColor\":true}],\"text\":\"处理缓解\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "先处理缓解",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,5],\"size\":8.0}],\"text\":\"先处理缓解\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      240,
+      760,
+      2320
+     ],
+     "text": [
+      "先",
+      "处理",
+      "缓解"
+     ],
+     "start_time": [
+      0,
+      440,
+      1760
+     ]
+    },
+    "type": "subtitle",
+    "id": "4B99568E-2D97-4c8f-9343-85B80689A5AE",
+    "shadow_distance": 5,
+    "shadow_angle": -45,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "2E65920B-CC34-4e29-84B7-258877177272",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_alpha": 1,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "global_alpha": 0.507739938080495,
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 4,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "E4775F70-5319-49e8-9436-8CBD6EE790D9",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "0BB4FE56-BEFF-4732-98E5-BA62747A3F63"
+    ],
+    "enable_adjust": false,
+    "material_id": "4B99568E-2D97-4c8f-9343-85B80689A5AE",
+    "enable_lut": false,
+    "source": "segmentsourcenormal",
+    "common_keyframes": [
+     {
+      "id": "EFCF91F3-22A4-4c4f-94CA-02D1D6F4FF13",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         1
+        ],
+        "id": "1F0B3819-BF60-4bbf-9494-46A6754ACDDE",
+        "time_offset": 1550000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       },
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0.507739938080495
+        ],
+        "id": "197D7471-06DB-460a-8979-17D7E1DBCF5E",
+        "time_offset": 1950000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeGlobalAlpha"
+     }
+    ],
+    "render_index": 14021,
+    "target_timerange": {
+     "start": 51166666,
+     "duration": 2583334
+    },
+    "clip": {
+     "scale": {
+      "y": 1.668021558792285,
+      "x": 1.668021558792285
+     },
+     "transform": {
+      "y": -0.450799256505576,
+      "x": 0.290326642990112
+     },
+     "flip": {}
+    },
+    "enable_hsl": false
+   },
+   "anims": [
+    "sticker|in|向下露出"
+   ],
+   "track": 4
+  },
+  "还能做正颌手术吗": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#FFFFFF",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,8],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"还能做正颌手术吗\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "还能做正颌手术吗",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,8],\"size\":8.0}],\"text\":\"还能做正颌手术吗\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      280,
+      480,
+      720,
+      1120,
+      1560,
+      2080
+     ],
+     "text": [
+      "还",
+      "能",
+      "做",
+      "正颌",
+      "手术",
+      "吗"
+     ],
+     "start_time": [
+      0,
+      280,
+      480,
+      840,
+      1240,
+      1600
+     ]
+    },
+    "id": "835F92FF-C60C-4c9b-90D2-B9C291A47EFD",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "CF58349F-B661-45e0-82BC-3F16A1E7389A",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 5,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "72771DFA-C21B-4315-A272-F916667C9A0F",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "88909B07-4270-4cae-9231-B3A2D52C9D02"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14001,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 2283333,
+     "duration": 1916667
+    },
+    "clip": {
+     "scale": {
+      "y": 1.393044737447402,
+      "x": 1.393044737447402
+     },
+     "transform": {
+      "y": -0.364832713754647,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "835F92FF-C60C-4c9b-90D2-B9C291A47EFD"
+   },
+   "anims": [
+    "sticker|in|打字光标"
+   ],
+   "track": 5
+  },
+  "正颌手术要": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "operation_type": 2,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#ffde00",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.87058824300766,0]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,5],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12,\"useLetterColor\":true}],\"text\":\"正颌手术要\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "正颌手术要评估的关键问题",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,5],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"正颌手术要\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      280,
+      800,
+      2280,
+      2680,
+      2960,
+      3280,
+      3880
+     ],
+     "text": [
+      "正颌",
+      "手术",
+      "要",
+      "评估",
+      "的",
+      "关键",
+      "问题"
+     ],
+     "start_time": [
+      0,
+      440,
+      1840,
+      2280,
+      2720,
+      2960,
+      3280
+     ]
+    },
+    "id": "5DA24C24-84F1-4768-A65B-D478A922952E",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "28CB08CE-BF64-406d-9137-D2FFE732D005",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 5,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "8E43D236-A65E-47b5-BE9D-A3A8606DD071",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "C556A340-A194-41a5-B2EC-87F52ED85771"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14007,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 15983333,
+     "duration": 2616667
+    },
+    "clip": {
+     "scale": {
+      "y": 1.474385719009486,
+      "x": 1.474385719009486
+     },
+     "transform": {
+      "y": -0.224265799256505,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "5DA24C24-84F1-4768-A65B-D478A922952E"
+   },
+   "anims": [
+    "sticker|in|向上露出"
+   ],
+   "track": 5
+  },
+  "再考虑手术": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#fff589",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,0.9607843160629272,0.5372549295425415]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,5],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12,\"useLetterColor\":true}],\"text\":\"再考虑手术\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "再考虑手术",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/Apps/11.8.0.14778/Resources/Font/SystemFont/zh-hans.ttf\"},\"range\":[0,5],\"size\":8.0}],\"text\":\"再考虑手术\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      320,
+      600,
+      1200
+     ],
+     "text": [
+      "再",
+      "考虑",
+      "手术"
+     ],
+     "start_time": [
+      0,
+      320,
+      680
+     ]
+    },
+    "id": "E3F7C4BE-D8EB-4106-A68F-B20B27A3724E",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "C28B3C19-E370-4935-B148-884B95687B99",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 5,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "FE31F790-D0E5-4322-B999-CFCBA22410B1",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "92238461-1B72-4b54-94AD-3837EE3C61F8"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14022,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 52716666,
+     "duration": 1033334
+    },
+    "clip": {
+     "scale": {
+      "y": 2.001101701424678,
+      "x": 2.001101701424678
+     },
+     "transform": {
+      "y": -0.338113382899628,
+      "x": -0.024793388429752
+     },
+     "flip": {}
+    },
+    "material_id": "E3F7C4BE-D8EB-4106-A68F-B20B27A3724E"
+   },
+   "anims": [
+    "sticker|in|生长 II"
+   ],
+   "track": 5
+  },
+  "评估的关键问题": {
+   "mat": {
+    "subtitle_keywords": {},
+    "recognize_task_id": "6b0bbd54f8cb0101d73af695_8_2",
+    "use_effect_default_color": false,
+    "operation_type": 2,
+    "font_resource_id": "7265597144600416827",
+    "font_source_platform": 1,
+    "has_shadow": true,
+    "line_spacing": 0.02,
+    "text_color": "#C276B0",
+    "initial_scale": 1,
+    "font_category_id": "user",
+    "font_size": 12,
+    "shadow_color": "#000000",
+    "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0.7607843279838562,0.4627451002597809,0.6901960968971252]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,7],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12,\"useLetterColor\":true}],\"text\":\"评估的关键问题\"}",
+    "lyrics_template": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_point": {
+     "y": -0.636396103067893,
+     "x": 0.636396103067893
+    },
+    "shadow_smoothing": 0.450000017881393,
+    "font_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+    "group_id": "Auto_1795931481286",
+    "combo_info": {},
+    "recognize_text": "正颌手术要评估的关键问题",
+    "add_type": 1,
+    "check_flag": 39,
+    "base_content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"7265597144600416827\",\"path\":\"C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf\"},\"range\":[0,7],\"shadows\":[{\"angle\":-45,\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[0,0,0]}},\"diffuse\":0.02500000037252903,\"distance\":4.999999523162842,\"thickness_projection_angle\":-45,\"thickness_projection_distance\":0,\"thickness_projection_enable\":false}],\"size\":12}],\"text\":\"评估的关键问题\"}",
+    "font_title": "SourceHanSerifCN-Bold",
+    "words": {
+     "end_time": [
+      0,
+      0,
+      1197,
+      1597,
+      1877,
+      2197,
+      2797
+     ],
+     "text": [
+      "正颌",
+      "手术",
+      "要",
+      "评估",
+      "的",
+      "关键",
+      "问题"
+     ],
+     "start_time": [
+      0,
+      0,
+      757,
+      1197,
+      1637,
+      1877,
+      2197
+     ]
+    },
+    "id": "4AA782AD-07D9-432b-8F7F-B0840C594A29",
+    "type": "subtitle",
+    "shadow_distance": 5,
+    "current_words": {},
+    "fonts": [
+     {
+      "source_platform": 1,
+      "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7265597144600416827/3a3f2f08644467089cadaeb22596a407/SourceHanSerifCN-Bold.otf",
+      "effect_id": "7265597144600416827",
+      "id": "460E7313-57E3-4097-806B-914C0EF663BE",
+      "category_id": "user",
+      "request_id": "2026112914400963EBB5A60CFBFE89D832",
+      "resource_id": "7265597144600416827",
+      "title": "SourceHanSerifCN-Bold",
+      "category_name": "最近使用"
+     }
+    ],
+    "shadow_angle": -45,
+    "recognize_model": "3.3b",
+    "font_category_name": "最近使用",
+    "caption_template_info": {
+     "resource_id": "",
+     "path": ""
+    },
+    "shadow_alpha": 1,
+    "layer_weight": 1,
+    "border_width": 0.08
+   },
+   "seg": {
+    "track_render_index": 6,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "BC40D492-E8DF-4f82-AB86-E2A2BF63E864",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "7653D104-BCD0-478a-B784-309C2C6E3210"
+    ],
+    "enable_adjust": false,
+    "enable_lut": false,
+    "render_index": 14007,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 17066666,
+     "duration": 1533334
+    },
+    "clip": {
+     "scale": {
+      "y": 1.632492724145561,
+      "x": 1.632492724145561
+     },
+     "transform": {
+      "y": -0.404330855018587,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "material_id": "4AA782AD-07D9-432b-8F7F-B0840C594A29"
+   },
+   "anims": [
+    "sticker|in|生长 II"
+   ],
+   "track": 6
+  }
+ },
+ "anims": {
+  "video|in|向左转入": {
+   "panel": "video",
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6816560956647150093/154e410f1e8b2e36a30ff4d5201c8146",
+   "category_name": "入场",
+   "id": "6816560956647150093",
+   "duration": 500000,
+   "category_id": "3340",
+   "request_id": "20261129144012043BCEFAA58F34C260C1",
+   "material_type": "video",
+   "resource_id": "6816560956647150093",
+   "name": "向左转入",
+   "type": "in",
+   "third_resource_id": "6816560956647150093",
+   "source_platform": 1
+  },
+  "video|in|光缝开幕": {
+   "panel": "video",
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7697251259363118361/b3b58846c23e08229823d9694c4a84e9",
+   "category_name": "入场",
+   "id": "7697251259363118361",
+   "duration": 1200000,
+   "category_id": "3340",
+   "request_id": "20261129144012043BCEFAA58F34C260C1",
+   "material_type": "video",
+   "resource_id": "7697251259363118361",
+   "name": "光缝开幕",
+   "type": "in",
+   "third_resource_id": "0",
+   "source_platform": 1
+  },
+  "video|in|金环旋移": {
+   "panel": "video",
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7707184330337979667/4017ce7802b7962ddda8ad669ec107d1",
+   "category_name": "入场",
+   "id": "7707184330337979667",
+   "duration": 1200000,
+   "category_id": "3340",
+   "request_id": "20261129144012043BCEFAA58F34C260C1",
+   "material_type": "video",
+   "resource_id": "7707184330337979667",
+   "name": "金环旋移",
+   "type": "in",
+   "third_resource_id": "0",
+   "source_platform": 1
+  },
+  "video|in|向下滑动": {
+   "panel": "video",
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6798333705401143816/1b122a36e9704adc7ed708dc38b5cde3",
+   "category_name": "入场",
+   "id": "6798333705401143816",
+   "duration": 500000,
+   "category_id": "3340",
+   "request_id": "20261129144012043BCEFAA58F34C260C1",
+   "material_type": "video",
+   "resource_id": "6798333705401143816",
+   "name": "向下滑动",
+   "type": "in",
+   "third_resource_id": "6798333705401143816",
+   "source_platform": 1
+  },
+  "video|in|向右甩入": {
+   "panel": "video",
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6739338727866241539/228f76b86355e74087a9a80647236b88",
+   "category_name": "收藏",
+   "id": "6739338727866241539",
+   "duration": 500000,
+   "category_id": "in_fav",
+   "request_id": "20261129144012043BCEFAA58F34C260C1",
+   "material_type": "video",
+   "resource_id": "6739338727866241539",
+   "name": "向右甩入",
+   "type": "in",
+   "third_resource_id": "6739338727866241539",
+   "source_platform": 1
+  },
+  "sticker|in|拉伸登场": {
+   "source_platform": 1,
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7706568675368930596/530f9d6b724ae23d4bf50adb0fce353f",
+   "category_name": "入场",
+   "id": "7706568675368930596",
+   "duration": 500000,
+   "category_id": "ruchang",
+   "request_id": "202611291440138C9DF0C1E3104599E928",
+   "material_type": "sticker",
+   "resource_id": "7706568675368930596",
+   "name": "拉伸登场",
+   "type": "in",
+   "third_resource_id": "0"
+  },
+  "sticker|in|随机落下": {
+   "source_platform": 1,
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7231443875406025275/a3aa7aa5991ef3c6a3d83a2e1fc6b748",
+   "category_name": "收藏",
+   "id": "7231443875406025275",
+   "duration": 500000,
+   "category_id": "ruchang_fav",
+   "third_resource_id": "7231443875406025275",
+   "material_type": "sticker",
+   "resource_id": "7231443875406025275",
+   "name": "随机落下",
+   "type": "in"
+  },
+  "sticker|in|向右滑动": {
+   "source_platform": 1,
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6724920136056181256/fa1d0bc4290f058d0175ee4b4fb5501f",
+   "category_name": "收藏",
+   "id": "6724920136056181256",
+   "duration": 499999,
+   "category_id": "ruchang_fav",
+   "third_resource_id": "6724920136056181256",
+   "material_type": "sticker",
+   "resource_id": "6724920136056181256",
+   "name": "向右滑动",
+   "type": "in"
+  },
+  "sticker|in|生长 II": {
+   "source_platform": 1,
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7210312869282320933/562300bfab6b00c4853118b058f429a2",
+   "category_name": "收藏",
+   "id": "7210312869282320933",
+   "duration": 500000,
+   "category_id": "ruchang_fav",
+   "third_resource_id": "7210312869282320933",
+   "material_type": "sticker",
+   "resource_id": "7210312869282320933",
+   "name": "生长 II",
+   "type": "in"
+  },
+  "sticker|in|打字机 I": {
+   "source_platform": 1,
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6724920249654710791/7c7cfe92aa22a8e131c94d20f44e97df",
+   "category_name": "收藏",
+   "id": "6724920249654710791",
+   "duration": 500000,
+   "category_id": "ruchang_fav",
+   "third_resource_id": "6724920249654710791",
+   "material_type": "sticker",
+   "resource_id": "6724920249654710791",
+   "name": "打字机 I",
+   "type": "in"
+  },
+  "sticker|in|打字光标": {
+   "source_platform": 1,
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7237411357514011192/12196518b89652860631d196d19b6f45",
+   "category_name": "入场",
+   "id": "7237411357514011192",
+   "duration": 500000,
+   "category_id": "ruchang",
+   "request_id": "202611291440138C9DF0C1E3104599E928",
+   "material_type": "sticker",
+   "resource_id": "7237411357514011192",
+   "name": "打字光标",
+   "type": "in",
+   "third_resource_id": "7237411357514011192"
+  },
+  "sticker|in|亮字渐隐": {
+   "source_platform": 1,
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7685991495102532864/edb895328d524e1301c1d4a8977cea64",
+   "category_name": "入场",
+   "id": "7685991495102532864",
+   "duration": 500000,
+   "category_id": "ruchang",
+   "request_id": "202611291440138C9DF0C1E3104599E928",
+   "material_type": "sticker",
+   "resource_id": "7685991495102532864",
+   "name": "亮字渐隐",
+   "type": "in",
+   "third_resource_id": "0"
+  },
+  "sticker|in|向下露出": {
+   "source_platform": 1,
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7163514502128865823/a7b05a11c6bdc7010cc4dc7f1d276407",
+   "category_name": "收藏",
+   "id": "7163514502128865823",
+   "duration": 500000,
+   "category_id": "ruchang_fav",
+   "third_resource_id": "7163514502128865823",
+   "material_type": "sticker",
+   "resource_id": "7163514502128865823",
+   "name": "向下露出",
+   "type": "in"
+  },
+  "sticker|in|向上露出": {
+   "source_platform": 1,
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7163514358935327268/3786ff3fcc9795eead5fd5629ff7e4e9",
+   "category_name": "收藏",
+   "id": "7163514358935327268",
+   "duration": 500000,
+   "category_id": "ruchang_fav",
+   "third_resource_id": "7163514358935327268",
+   "material_type": "sticker",
+   "resource_id": "7163514358935327268",
+   "name": "向上露出",
+   "type": "in"
+  }
+ },
+ "audios": {
+  "决策提示音效": {
+   "source_platform": 1,
+   "path": "materials/audio/4e7dc852f228c7d34eecccb108db350c.mp3",
+   "effect_id": "7605847274211560723",
+   "id": "0894A8FD-C678-4cb0-89E8-9D1390C07F73",
+   "duration": 1550000,
+   "category_id": "-100",
+   "resource_id": "7605847274211560723",
+   "name": "决策提示音效",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/4e7dc852f228c7d34eecccb108db350c.mp3",
+   "exists": true
+  },
+  "打字声": {
+   "source_platform": 1,
+   "path": "materials/audio/b9d488609f6716f45f631bd6eb02a128.mp3",
+   "effect_id": "6896679365493542152",
+   "id": "977CB45C-DFD1-4f96-B80F-E6915E15472F",
+   "duration": 2050000,
+   "category_id": "-100",
+   "resource_id": "6896679365493542152",
+   "name": "打字声",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/b9d488609f6716f45f631bd6eb02a128.mp3",
+   "exists": true
+  },
+  "写字，纸笔摩挲声": {
+   "source_platform": 1,
+   "path": "materials/audio/915fe9c95242a717dd80f9d908d0f812.mp3",
+   "effect_id": "6896679360191892744",
+   "id": "087D65C7-026D-4b30-AD3B-A774A1BDB2D4",
+   "duration": 1383333,
+   "category_id": "-100",
+   "resource_id": "6896679360191892744",
+   "name": "写字，纸笔摩挲声",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/915fe9c95242a717dd80f9d908d0f812.mp3",
+   "exists": true
+  },
+  "UI界面点击滑动可爱嘟嘟音效素材": {
+   "source_platform": 1,
+   "path": "materials/audio/0fcc448a82c79bf60e1ed67228d051f1.mp3",
+   "effect_id": "6940135753968110862",
+   "id": "48D08B8A-92E2-49ac-916B-13DBDC5B29ED",
+   "duration": 350000,
+   "category_id": "-100",
+   "resource_id": "6940135753968110862",
+   "name": "UI界面点击滑动可爱嘟嘟音效素材",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/0fcc448a82c79bf60e1ed67228d051f1.mp3",
+   "exists": true
+  },
+  "咚": {
+   "source_platform": 1,
+   "path": "materials/audio/4c4801715dbe9272b61a6d0fa1f4d6f6.mp3",
+   "effect_id": "6966239456932154654",
+   "id": "DC1975BA-DEFB-4bef-826F-3A141AE73730",
+   "duration": 1133333,
+   "category_id": "-100",
+   "resource_id": "6966239456932154654",
+   "name": "咚",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/4c4801715dbe9272b61a6d0fa1f4d6f6.mp3",
+   "exists": true
+  },
+  "鼠标单击": {
+   "source_platform": 1,
+   "path": "materials/audio/6981c8b55192649f0bd92a92bf89533a.mp3",
+   "effect_id": "6896679376260189453",
+   "id": "6F4A5389-A40D-4832-8555-B8A4974E7E1E",
+   "duration": 350000,
+   "category_id": "-100",
+   "resource_id": "6896679376260189453",
+   "name": "鼠标单击",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/6981c8b55192649f0bd92a92bf89533a.mp3",
+   "exists": true
+  },
+  "UI界面按钮点击音效": {
+   "source_platform": 1,
+   "path": "materials/audio/738cda927a9c3344299e0583155728b5.mp3",
+   "effect_id": "6996969787083476231",
+   "id": "77751DBB-E4BA-4345-881C-D2E1BD087D55",
+   "duration": 350000,
+   "category_id": "-100",
+   "resource_id": "6996969787083476231",
+   "name": "UI界面按钮点击音效",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/738cda927a9c3344299e0583155728b5.mp3",
+   "exists": true
+  },
+  "UI界面按钮音效": {
+   "source_platform": 1,
+   "path": "materials/audio/f3540417ace6c5322c3a15e6c60e894c.mp3",
+   "effect_id": "6930129627805388039",
+   "id": "6EADBC62-D1BB-447f-827E-623D1CA324BF",
+   "duration": 183333,
+   "category_id": "-100",
+   "resource_id": "6930129627805388039",
+   "name": "UI界面按钮音效",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/f3540417ace6c5322c3a15e6c60e894c.mp3",
+   "exists": true
+  },
+  "科技点击系统音": {
+   "source_platform": 1,
+   "path": "materials/audio/5426b87eef6acdcdd9e4b59f455661a0.mp3",
+   "effect_id": "7012521641154546958",
+   "id": "8E3CFBAD-EB63-4b61-A796-5C7ACC2F7ABD",
+   "duration": 1166666,
+   "category_id": "-100",
+   "resource_id": "7012521641154546958",
+   "name": "科技点击系统音",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/5426b87eef6acdcdd9e4b59f455661a0.mp3",
+   "exists": true
+  },
+  "按键音 点击": {
+   "source_platform": 1,
+   "path": "materials/audio/04d61f820c966e0d1cd666c3b87d65a2.mp3",
+   "effect_id": "7092284818641227021",
+   "id": "1052F10F-D772-4a0e-8944-B920E675F165",
+   "duration": 6050000,
+   "category_id": "-100",
+   "resource_id": "7092284818641227021",
+   "name": "按键音 点击",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/04d61f820c966e0d1cd666c3b87d65a2.mp3",
+   "exists": true
+  },
+  "按空格键": {
+   "source_platform": 1,
+   "path": "materials/audio/6f6194af15a263e66a03bd78c8655c3b.mp3",
+   "effect_id": "7030055489027263774",
+   "id": "CF706480-66DC-4b35-A21F-B3AD445F8AD9",
+   "duration": 366666,
+   "category_id": "-100",
+   "resource_id": "7030055489027263774",
+   "name": "按空格键",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/6f6194af15a263e66a03bd78c8655c3b.mp3",
+   "exists": true
+  },
+  "鼠标点击声": {
+   "source_platform": 1,
+   "path": "materials/audio/c2424120face51e222ebab4de37fdd88.mp3",
+   "effect_id": "7012972546198916366",
+   "id": "E21A968E-756A-4bbf-97ED-AB1876AB0CBE",
+   "duration": 300000,
+   "category_id": "-100",
+   "resource_id": "7012972546198916366",
+   "name": "鼠标点击声",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/c2424120face51e222ebab4de37fdd88.mp3",
+   "exists": true
+  },
+  "综艺点击声": {
+   "source_platform": 1,
+   "path": "materials/audio/2d519cd5dd17c370b33d6f2faf338d5f.mp3",
+   "effect_id": "7066399985226517797",
+   "id": "6F05E97D-3545-46b8-B18B-6A348785B743",
+   "duration": 133333,
+   "category_id": "-100",
+   "resource_id": "7066399985226517797",
+   "name": "综艺点击声",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/2d519cd5dd17c370b33d6f2faf338d5f.mp3",
+   "exists": true
+  },
+  "开门声": {
+   "source_platform": 1,
+   "path": "materials/audio/53925d1c1e828fbb4fec8c6b75efa7f6.mp3",
+   "effect_id": "6896682303939038472",
+   "id": "FA88FB40-7BB5-41c9-B728-1CCB02620F8A",
+   "duration": 766666,
+   "category_id": "-100",
+   "resource_id": "6896682303939038472",
+   "name": "开门声",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/53925d1c1e828fbb4fec8c6b75efa7f6.mp3",
+   "exists": true
+  },
+  "MC-经验": {
+   "source_platform": 1,
+   "path": "materials/audio/8a70adb45c9da502aeda504b72737f5e.mp3",
+   "effect_id": "7264518609249111357",
+   "id": "1644FAD7-20B1-4e5c-BD4B-EA24CE30CAC5",
+   "duration": 1550000,
+   "category_id": "-100",
+   "resource_id": "7264518609249111357",
+   "name": "MC-经验",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/8a70adb45c9da502aeda504b72737f5e.mp3",
+   "exists": true
+  },
+  "滴，提示音": {
+   "source_platform": 1,
+   "path": "materials/audio/0f20dc8e92167f5567ed6033214d07f6.mp3",
+   "effect_id": "6896679333541285133",
+   "id": "FD11E43F-B1D8-474d-AC2C-74E847A6F4D4",
+   "duration": 1000000,
+   "category_id": "0",
+   "resource_id": "6896679333541285133",
+   "name": "滴，提示音",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "heycan_search_sound",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/0f20dc8e92167f5567ed6033214d07f6.mp3",
+   "exists": true
+  },
+  "科幻人工智能点击按钮音效": {
+   "source_platform": 1,
+   "path": "materials/audio/bad5fbe6d4753c96b7ec5869eb14fc9b.mp3",
+   "effect_id": "7031017754786319623",
+   "id": "B72580E8-988A-4e70-BFEB-274872089092",
+   "duration": 266666,
+   "category_id": "-100",
+   "resource_id": "7031017754786319623",
+   "name": "科幻人工智能点击按钮音效",
+   "type": "sound",
+   "tts_benefit_info": {
+    "benefit_type": "none"
+   },
+   "similiar_music_info": {},
+   "app_id": 1775,
+   "category_name": "收藏",
+   "abs_path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/music/bad5fbe6d4753c96b7ec5869eb14fc9b.mp3",
+   "exists": true
+  }
+ },
+ "masks": {
+  "矩形": {
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/82432980/02b8999168d121538a98ea59127483ef",
+   "category_name": "基础",
+   "id": "4C6F947A-2B9C-4ca8-BE3E-D24E6F17B3DE",
+   "constant_material_id": "D688CE93-1BE8-4e7b-9812-E807E39C3BCD",
+   "category_id": "jichu",
+   "config": {
+    "width": 0.36595041322314,
+    "height": 0.653482880755608,
+    "roundCorner": 0.24,
+    "centerY": 0.202540205853744,
+    "centerX": -0.323641980412193
+   },
+   "name": "矩形",
+   "category": "video",
+   "type": "mask",
+   "text_config": {
+    "align_type": 15
+   },
+   "resource_type": "rectangle",
+   "resource_id": "7356934318301647410"
+  }
+ },
+ "transitions": {
+  "推近": {
+   "source_platform": 1,
+   "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/6724226861666144779/4d5a316f2eae582e7d0604b47feb8c32",
+   "category_name": "yunjing123",
+   "id": "82DE1251-48FE-430c-BB68-A814DFC665CE",
+   "duration": 633333,
+   "category_id": "39863",
+   "request_id": "202611291503493CD9A29D74BAD7C758B7",
+   "resource_id": "6724226861666144779",
+   "name": "推近",
+   "type": "transition",
+   "third_resource_id": "6724226861666144779",
+   "effect_id": "6724226861666144779"
+  }
+ },
+ "video_effects": {
+  "放大镜": {
+   "mat": {
+    "apply_target_type": 2,
+    "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7399492805992729908/5f89a973e9cea025690bdb37a293a959",
+    "category_name": "画面特效",
+    "id": "4E0B560D-CD65-4d15-AF27-B45580E56E73",
+    "category_id": "1111",
+    "request_id": "20261129161336172018002179265AAD0",
+    "resource_id": "7399492805992729908",
+    "name": "放大镜",
+    "type": "video_effect",
+    "value": 1,
+    "source_platform": 1,
+    "adjust_params": [
+     {
+      "default_value": 1,
+      "name": "effects_adjust_intensity",
+      "value": 0.54
+     },
+     {
+      "default_value": 0.5,
+      "name": "effects_adjust_vertical_shift",
+      "value": 0.28
+     },
+     {
+      "default_value": 0.5,
+      "name": "effects_adjust_horizontal_shift",
+      "value": 0.47
+     },
+     {
+      "default_value": 0.5,
+      "name": "effects_adjust_size",
+      "value": 0.21
+     },
+     {
+      "default_value": 1,
+      "name": "effects_adjust_color",
+      "value": 1
+     }
+    ],
+    "effect_id": "7399492805992729908"
+   },
+   "seg": {
+    "track_render_index": 2,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "A4AF6666-8A81-438b-A99B-F0C63DF4AB1E",
+    "enable_adjust_mask": false,
+    "enable_adjust": false,
+    "material_id": "4E0B560D-CD65-4d15-AF27-B45580E56E73",
+    "render_index": 11000,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "target_timerange": {
+     "start": 32616666,
+     "duration": 3000000
+    },
+    "enable_lut": false,
+    "common_keyframes": [
+     {
+      "id": "7FD20E1F-6C73-4282-8913-6DFE86A10070",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "right_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         1
+        ],
+        "id": "C177230B-CB1B-4e7d-8864-872A582B88EF"
+       }
+      ],
+      "material_id": "",
+      "property_type": "effects_adjust_color"
+     },
+     {
+      "id": "DFBAE25F-492F-46ee-84ED-443DCCDB8338",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "right_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0.21
+        ],
+        "id": "470EA070-3B7D-4907-877F-3DA2D7D09557"
+       }
+      ],
+      "material_id": "",
+      "property_type": "effects_adjust_size"
+     },
+     {
+      "id": "5CE9567D-7410-4b44-84C1-E8879B0C9732",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "right_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0
+        ],
+        "id": "D83D189C-2F07-4084-ACB1-9E36AF701F94"
+       },
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0.54
+        ],
+        "id": "29239041-5E38-4bcd-A0A1-FB1E6D7DD28A",
+        "time_offset": 3000000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "effects_adjust_intensity"
+     },
+     {
+      "id": "4CF0EE71-00BA-4028-8A58-A480FAC19D43",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "right_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0.28
+        ],
+        "id": "0737EE06-E5E8-4550-A712-62BCF939BA7E"
+       }
+      ],
+      "material_id": "",
+      "property_type": "effects_adjust_vertical_shift"
+     },
+     {
+      "id": "4B3993A9-667F-4d24-BFF1-1134C0AA8DD5",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "right_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0.47
+        ],
+        "id": "00B490A9-EE9C-483f-A7D4-6754CDC0B047"
+       }
+      ],
+      "material_id": "",
+      "property_type": "effects_adjust_horizontal_shift"
+     }
+    ]
+   }
+  }
+ },
+ "video_segs": {
+  "C1538.MP4@0.00": {
+   "mat": {
+    "video_mask_stroke": {
+     "path": "",
+     "type": "",
+     "resource_id": ""
+    },
+    "beauty_face_auto_preset": {},
+    "type": "video",
+    "video_mask_shadow": {
+     "resource_id": "",
+     "path": ""
+    },
+    "id": "9116CF7F-BDC2-461a-8213-9D769FBA9668",
+    "duration": 16320000,
+    "video_algorithm": {
+     "story_video_modify_video_config": {},
+     "path": ""
+    },
+    "width": 2160,
+    "crop": {},
+    "material_id": "",
+    "matting": {
+     "path": ""
+    },
+    "stable": {
+     "time_range": {}
+    },
+    "height": 3840,
+    "path": "materials/video/C1538.MP4",
+    "check_flag": 62978047,
+    "is_copyright": true
+   },
+   "seg": {
+    "track_render_index": 1,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "4379F150-32A2-4a7e-B659-A44D0E62E3E7",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "1B276AEA-A658-4dd8-BB62-2D8FEF8000EB",
+     "5711255E-9E32-4f52-AAF7-1D127612C1B9",
+     "82DE1251-48FE-430c-BB68-A814DFC665CE",
+     "D3D454D9-A2EA-4221-93C7-D85320689722",
+     "CEBC9E2C-E080-42bc-8745-CF80FC2CE1D0",
+     "A137A50E-249B-4e40-BE37-F216851B5B9C",
+     "AA533DB7-7B7B-4053-8033-F061DF6AAE07",
+     "1B1043C8-C6FE-4b1b-B453-DB495A74282D",
+     "E5E91D5B-DAA0-4c35-A6FF-D925F66EB160"
+    ],
+    "target_timerange": {
+     "duration": 1266666
+    },
+    "common_keyframes": [
+     {
+      "id": "821FEEE1-2482-41af-B126-5F3AFE7A5DD0",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0
+        ],
+        "id": "781FBC6E-721A-4810-B9F1-03D37DB6A395",
+        "time_offset": 7683334,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypePositionX"
+     },
+     {
+      "id": "03B326DE-11F5-4c87-AA43-0E70A0DFAE0E",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0
+        ],
+        "id": "639E0FE3-C6DA-43d6-9CD5-BB50D9BC77F7",
+        "time_offset": 7683334,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypePositionY"
+     },
+     {
+      "id": "ABF58A43-5B1E-4fd8-BC4C-0FFBB364A0FF",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         1.6
+        ],
+        "id": "61D0EC2B-5B0E-4363-8637-3F2E07A23E00",
+        "time_offset": 7400001,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       },
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         1
+        ],
+        "id": "7BDD4216-B3DA-42b1-BB8A-958F1098917D",
+        "time_offset": 7683334,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       },
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         1.599999999999999
+        ],
+        "id": "6BB78B5D-BDDE-4619-8050-305DB2472A98",
+        "time_offset": 8400001,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeScaleX"
+     },
+     {
+      "id": "4DBB60FE-38BC-4be1-952B-B404515EB15B",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0
+        ],
+        "id": "BF7FCC5D-5864-4080-9973-93D16F3FF74D",
+        "time_offset": 7683334,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeRotation"
+     }
+    ],
+    "material_id": "9116CF7F-BDC2-461a-8213-9D769FBA9668",
+    "source": "segmentsourcenormal",
+    "enable_hsl": false,
+    "render_index": 1,
+    "hdr_settings": {
+     "mode": 1
+    },
+    "clip": {
+     "scale": {
+      "y": 1.6,
+      "x": 1.6
+     },
+     "transform": {
+      "y": 0,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "source_timerange": {
+     "start": 7400000,
+     "duration": 1266667
+    }
+   },
+   "anims": [
+    "video|in|向左转入"
+   ]
+  },
+  "13440418637227586.mp4@1.27": {
+   "mat": {
+    "path": "materials/video/13440418637227586.mp4",
+    "category_name": "local",
+    "duration": 69966000,
+    "crop": {},
+    "video_mask_shadow": {
+     "resource_id": "",
+     "path": ""
+    },
+    "local_material_id": "c293ab87-20b4-4e4e-8a5f-62f7b4c658cc",
+    "check_flag": 62978047,
+    "video_mask_stroke": {
+     "path": "",
+     "type": "",
+     "resource_id": ""
+    },
+    "material_name": "13440418637227586.mp4",
+    "id": "A97989F7-E2F9-4226-89FF-601AFBA3CDCF",
+    "width": 1080,
+    "video_algorithm": {
+     "story_video_modify_video_config": {},
+     "path": ""
+    },
+    "material_id": "",
+    "matting": {
+     "path": ""
+    },
+    "beauty_face_auto_preset": {},
+    "height": 1920,
+    "type": "video",
+    "stable": {
+     "time_range": {}
+    },
+    "is_copyright": true
+   },
+   "seg": {
+    "track_render_index": 1,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "5B42B0F0-49A6-4be3-A1EF-695C3BF7B0AC",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "C048E2E3-C956-4cde-A91B-E65C0F8AC3BB",
+     "EA590957-8981-4f69-859B-AC0CF3B9C564",
+     "598CCACF-2C45-460a-8887-3C3EC42D4244",
+     "0E811DC1-3593-4324-BAE2-2F44DCE07F45",
+     "051F1D9E-6CD0-4f10-8FBE-78D7AC0A499A",
+     "55A2E9C8-6BC9-436d-BBEB-EAAF33A2BC27",
+     "CBFDD50F-DD60-47ce-8DD8-1E5673D652BB",
+     "E062435D-455E-4bed-8660-13411290B7F8",
+     "AE4E947A-335F-4bda-8754-5F4B9DEB0D01"
+    ],
+    "target_timerange": {
+     "start": 1266666,
+     "duration": 1833334
+    },
+    "material_id": "A97989F7-E2F9-4226-89FF-601AFBA3CDCF",
+    "render_index": 1,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "hdr_settings": {
+     "mode": 1
+    },
+    "clip": {
+     "transform": {
+      "y": 0,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "source_timerange": {
+     "duration": 1833333
+    }
+   },
+   "anims": []
+  },
+  "13440418637227586.mp4@7.12": {
+   "mat": {
+    "path": "materials/video/13440418637227586.mp4",
+    "category_name": "local",
+    "duration": 69966000,
+    "crop": {},
+    "video_mask_shadow": {
+     "resource_id": "",
+     "path": ""
+    },
+    "local_material_id": "c293ab87-20b4-4e4e-8a5f-62f7b4c658cc",
+    "check_flag": 62978047,
+    "video_mask_stroke": {
+     "path": "",
+     "type": "",
+     "resource_id": ""
+    },
+    "material_name": "13440418637227586.mp4",
+    "id": "0C0F2175-8144-44aa-8899-92C2F67DDC3D",
+    "width": 1080,
+    "video_algorithm": {
+     "story_video_modify_video_config": {},
+     "path": ""
+    },
+    "material_id": "",
+    "matting": {
+     "path": ""
+    },
+    "beauty_face_auto_preset": {},
+    "height": 1920,
+    "type": "video",
+    "stable": {
+     "time_range": {}
+    },
+    "is_copyright": true
+   },
+   "seg": {
+    "last_nonzero_volume": 0.001000000047497,
+    "volume": 0.001000000047497,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "FC03AD29-F196-44e2-A181-04432EA05E69",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "C0FF56D3-25DB-49fd-8B73-3565036140F0",
+     "6B90FF48-6756-4562-BEDB-E0BD1C0249B1",
+     "0658FE77-8684-410d-B74C-BEBDE701D5FE",
+     "6D1AD33F-ACF2-4f2f-99BA-76E1C0458A92",
+     "2484F54E-55FF-47e6-9CBA-6BE7E4AA26A6",
+     "8EEB6B6C-18D8-46a0-A038-1D1CFC44109E",
+     "31166B4B-7C6C-4e98-81DD-753BAF0E64D8",
+     "B4068FA3-A46D-4902-AF73-BEBFD58C9247",
+     "C5999925-360D-4dca-A75B-F73D16740906"
+    ],
+    "track_render_index": 1,
+    "target_timerange": {
+     "start": 7116666,
+     "duration": 2050000
+    },
+    "material_id": "0C0F2175-8144-44aa-8899-92C2F67DDC3D",
+    "render_index": 1,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "hdr_settings": {
+     "mode": 1
+    },
+    "clip": {
+     "transform": {
+      "y": 0,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "source_timerange": {
+     "start": 4433333,
+     "duration": 2050000
+    }
+   },
+   "anims": []
+  },
+  "02_张口时下颌运动.mp4@9.17": {
+   "mat": {
+    "path": "materials/video/02_张口时下颌运动.mp4",
+    "category_name": "local",
+    "duration": 2000000,
+    "crop": {},
+    "video_mask_shadow": {
+     "resource_id": "",
+     "path": ""
+    },
+    "local_material_id": "3022482b-4892-45b0-b7aa-a8186e6cb895",
+    "check_flag": 62978047,
+    "video_mask_stroke": {
+     "path": "",
+     "type": "",
+     "resource_id": ""
+    },
+    "material_name": "02_张口时下颌运动.mp4",
+    "id": "106FF0D4-109B-45a5-BD01-DAC523E7456F",
+    "video_algorithm": {
+     "story_video_modify_video_config": {},
+     "path": ""
+    },
+    "width": 1080,
+    "beauty_face_auto_preset": {},
+    "material_id": "",
+    "matting": {
+     "path": ""
+    },
+    "type": "video",
+    "height": 1920,
+    "stable": {
+     "time_range": {}
+    },
+    "has_audio": false,
+    "unique_id": "25ccbe2b89e6ca846af0f06094503a4d"
+   },
+   "seg": {
+    "track_render_index": 1,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "53596D08-F4AD-420f-ACFE-46BEDF9B9CD9",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "627E2708-85CE-4dcd-A511-FF0775ECB531",
+     "E11F3458-56E0-4dfb-92AC-4875C2AD93E2",
+     "BCAFD611-9123-46e8-AFB1-DCC68E64C77A",
+     "C4AB9252-B4F9-439b-9D1D-85A327F396B8",
+     "39D80E5D-EC87-494e-A2ED-214B041A20BA",
+     "E42AFA5E-47D6-429a-B95D-3F63EC7A9E7A"
+    ],
+    "target_timerange": {
+     "start": 9166666,
+     "duration": 2000000
+    },
+    "common_keyframes": [
+     {
+      "id": "815765E7-38F4-46a0-A6B4-BF9CD7A35110",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "right_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0
+        ],
+        "id": "042C21F0-0529-4791-AB86-6E8EA9704002"
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypePositionX"
+     },
+     {
+      "id": "A4323B7C-FFE6-4faf-B1B4-CB1F47E99763",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "right_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0
+        ],
+        "id": "C504ED55-1D8E-40d6-95BA-FD49F0143441"
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypePositionY"
+     },
+     {
+      "id": "A78DDED1-1588-4216-B352-6BEB089D04D0",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "right_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         1
+        ],
+        "id": "7B3CF25B-5B0A-4cde-8238-618BFD652B00"
+       },
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         1.14
+        ],
+        "id": "3BE3F466-4888-4717-A304-1C20304D17C9",
+        "time_offset": 2000000,
+        "right_control": {
+         "y": 0,
+         "x": 0
+        }
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeScaleX"
+     },
+     {
+      "id": "C6B8EA7B-9343-4c1d-8C86-9B82E00A3294",
+      "keyframe_list": [
+       {
+        "left_control": {
+         "y": 0,
+         "x": 0
+        },
+        "right_control": {
+         "y": 0,
+         "x": 0
+        },
+        "values": [
+         0
+        ],
+        "id": "7B088F21-8AB6-4ea6-8518-9A5C1D1A1ADD"
+       }
+      ],
+      "material_id": "",
+      "property_type": "KFTypeRotation"
+     }
+    ],
+    "material_id": "106FF0D4-109B-45a5-BD01-DAC523E7456F",
+    "source": "segmentsourcenormal",
+    "enable_hsl": false,
+    "render_index": 1,
+    "hdr_settings": {
+     "mode": 1
+    },
+    "clip": {
+     "scale": {
+      "y": 1.14,
+      "x": 1.14
+     },
+     "transform": {
+      "y": 0,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "source_timerange": {
+     "duration": 2000000
+    }
+   },
+   "anims": []
+  },
+  "58秒_时间轴参考_无字幕.mp4@14.28": {
+   "mat": {
+    "path": "materials/video/58秒_时间轴参考_无字幕.mp4",
+    "category_name": "local",
+    "duration": 58000000,
+    "crop": {},
+    "video_mask_shadow": {
+     "resource_id": "",
+     "path": ""
+    },
+    "local_material_id": "28351a0f-ed0b-48c0-bc15-3e5381193bb8",
+    "check_flag": 62978047,
+    "video_mask_stroke": {
+     "path": "",
+     "type": "",
+     "resource_id": ""
+    },
+    "material_name": "58秒_时间轴参考_无字幕.mp4",
+    "id": "97ED0835-6CDC-4b0e-A2D9-BC5CED3F702D",
+    "video_algorithm": {
+     "story_video_modify_video_config": {},
+     "path": ""
+    },
+    "width": 1080,
+    "beauty_face_auto_preset": {},
+    "material_id": "",
+    "matting": {
+     "path": ""
+    },
+    "type": "video",
+    "height": 1920,
+    "stable": {
+     "time_range": {}
+    },
+    "has_audio": false,
+    "unique_id": "d7916c20f10ff3346cd8291a0cb69a58"
+   },
+   "seg": {
+    "track_render_index": 1,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "12701228-8472-4b9a-B4DE-0431B40C2D59",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "8213BAA2-7AEE-42a5-A616-3AC3A1BC29A3",
+     "861277A1-2293-4565-A9D9-62B9C03CD663",
+     "D9313DA8-7986-430c-B119-4C55F3E62799",
+     "EE8595AE-654E-4868-92CE-58C084560091",
+     "51028144-1986-4f76-AA8F-84585A346E09",
+     "846B702D-E5B3-4146-BADC-5C85E90F3155"
+    ],
+    "visible": false,
+    "target_timerange": {
+     "start": 14283333,
+     "duration": 2716667
+    },
+    "material_id": "97ED0835-6CDC-4b0e-A2D9-BC5CED3F702D",
+    "render_index": 1,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "hdr_settings": {
+     "mode": 1
+    },
+    "clip": {
+     "transform": {
+      "y": 0,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "source_timerange": {
+     "start": 14800000,
+     "duration": 2716666
+    }
+   },
+   "anims": []
+  },
+  "DJI_20261012102719_0340_D.MP4@18.60": {
+   "mat": {
+    "video_mask_stroke": {
+     "path": "",
+     "type": "",
+     "resource_id": ""
+    },
+    "beauty_face_auto_preset": {},
+    "type": "video",
+    "video_mask_shadow": {
+     "resource_id": "",
+     "path": ""
+    },
+    "id": "47224D44-B7E1-4e4f-B53C-09A1B9CAF794",
+    "duration": 8480000,
+    "video_algorithm": {
+     "story_video_modify_video_config": {},
+     "path": ""
+    },
+    "width": 1728,
+    "crop": {},
+    "material_id": "",
+    "matting": {
+     "path": ""
+    },
+    "stable": {
+     "time_range": {}
+    },
+    "height": 3072,
+    "path": "materials/video/DJI_20261012102719_0340_D.MP4",
+    "check_flag": 62978047,
+    "is_copyright": true
+   },
+   "seg": {
+    "track_render_index": 1,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "3F22257F-92BD-48cc-AED9-8BEA48FCAB32",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "62E418B7-62ED-41ef-8392-2795BF35BEBD",
+     "9AD621EE-E0DF-430e-949E-86E1E549A3D1",
+     "6A163998-9B2F-4f37-ACA7-65606E788EB1",
+     "B1B69536-6F82-4df6-823F-C7EF9D0B2C75",
+     "72CA1703-A812-4e46-92A3-505A37358FAD",
+     "1CD9712C-D3EC-47e3-949C-AD01FFA85B5D",
+     "DDE41388-07BF-4bac-ACFD-A2BD91133A87",
+     "33D8800E-2896-40af-9102-989D4EF5F055"
+    ],
+    "target_timerange": {
+     "start": 18600000,
+     "duration": 1566666
+    },
+    "source": "segmentsourcenormal",
+    "material_id": "47224D44-B7E1-4e4f-B53C-09A1B9CAF794",
+    "render_index": 1,
+    "enable_hsl": false,
+    "speed": 0.886956598865791,
+    "hdr_settings": {
+     "mode": 1
+    },
+    "clip": {
+     "transform": {
+      "y": 0,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "source_timerange": {
+     "duration": 1389564
+    }
+   },
+   "anims": [
+    "video|in|光缝开幕"
+   ]
+  },
+  "DJI_20261012102052_0329_D.MP4@20.17": {
+   "mat": {
+    "video_mask_stroke": {
+     "path": "",
+     "type": "",
+     "resource_id": ""
+    },
+    "beauty_face_auto_preset": {},
+    "type": "video",
+    "video_mask_shadow": {
+     "resource_id": "",
+     "path": ""
+    },
+    "id": "CA1623E2-CC2E-4a7a-A9C0-783ABF2F65FB",
+    "duration": 7040000,
+    "video_algorithm": {
+     "story_video_modify_video_config": {},
+     "path": ""
+    },
+    "width": 1728,
+    "crop": {},
+    "material_id": "",
+    "matting": {
+     "path": ""
+    },
+    "stable": {
+     "time_range": {}
+    },
+    "height": 3072,
+    "path": "materials/video/DJI_20261012102052_0329_D.MP4",
+    "check_flag": 62978047,
+    "is_copyright": true
+   },
+   "seg": {
+    "track_render_index": 1,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "8E54EA05-8EF6-4578-979C-0332A772985F",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "5D643AAE-5526-4145-BC9C-49777A115A3D",
+     "BE8A7631-7033-44c4-8502-1EF88CF56259",
+     "72587E3B-CC36-4ce4-8981-FF2A5F1D9856",
+     "A7590975-93E9-48b0-B107-41D460EAC169",
+     "F1D445FE-2214-4787-ADFB-EF46DA0E1221",
+     "D8AED06A-5C3E-4a7e-ABA4-6D29DD858B1D",
+     "50AC77DC-A2A4-4d8e-A0A1-44596B8A18E6",
+     "7292DB5B-7C41-4e58-AB3A-92633D8FABA1"
+    ],
+    "target_timerange": {
+     "start": 20166666,
+     "duration": 2266667
+    },
+    "source": "segmentsourcenormal",
+    "material_id": "CA1623E2-CC2E-4a7a-A9C0-783ABF2F65FB",
+    "render_index": 1,
+    "enable_hsl": false,
+    "speed": 0.886956598865791,
+    "hdr_settings": {
+     "mode": 1
+    },
+    "clip": {
+     "transform": {
+      "y": 0,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "source_timerange": {
+     "duration": 2010435
+    }
+   },
+   "anims": []
+  },
+  "DJI_20261012102941_0348_D.MP4@22.43": {
+   "mat": {
+    "video_mask_stroke": {
+     "path": "",
+     "type": "",
+     "resource_id": ""
+    },
+    "beauty_face_auto_preset": {},
+    "type": "video",
+    "video_mask_shadow": {
+     "resource_id": "",
+     "path": ""
+    },
+    "id": "2D061530-E7E5-4edd-947B-627F8188C32A",
+    "duration": 5160000,
+    "video_algorithm": {
+     "story_video_modify_video_config": {},
+     "path": ""
+    },
+    "width": 1728,
+    "crop": {},
+    "material_id": "",
+    "matting": {
+     "path": ""
+    },
+    "stable": {
+     "time_range": {}
+    },
+    "height": 3072,
+    "path": "materials/video/DJI_20261012102941_0348_D.MP4",
+    "check_flag": 62978047,
+    "is_copyright": true
+   },
+   "seg": {
+    "last_nonzero_volume": 0.001000000047497,
+    "volume": 0.001000000047497,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "FA0B5DDF-2BAE-4310-A5E6-4BA31B6987D6",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "FB3E6E14-E5FE-45d0-88CC-B9955C2F15A8",
+     "DBD4399D-69CD-4382-B726-A28937060396",
+     "BE079358-2A46-44ac-881B-CBE1A45B847B",
+     "8DC61AD9-A18F-45b0-B510-3CBD1760B387",
+     "349C5F6C-433F-4f8a-9321-9F58197FFC82",
+     "445B6161-2D11-4ec2-8E67-9D500232D3D1",
+     "36EF66C0-E91C-4811-B620-178AA5087DDD"
+    ],
+    "track_render_index": 1,
+    "target_timerange": {
+     "start": 22433333,
+     "duration": 2100000
+    },
+    "material_id": "2D061530-E7E5-4edd-947B-627F8188C32A",
+    "render_index": 1,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "hdr_settings": {
+     "mode": 1
+    },
+    "clip": {
+     "transform": {
+      "y": 0,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "source_timerange": {
+     "start": 2050000,
+     "duration": 2100000
+    }
+   },
+   "anims": []
+  },
+  "DJI_20261012102830_0345_D.MP4@24.53": {
+   "mat": {
+    "video_mask_stroke": {
+     "path": "",
+     "type": "",
+     "resource_id": ""
+    },
+    "beauty_face_auto_preset": {},
+    "type": "video",
+    "video_mask_shadow": {
+     "resource_id": "",
+     "path": ""
+    },
+    "id": "74697307-05B8-4396-9B58-519001008DD9",
+    "duration": 12580000,
+    "video_algorithm": {
+     "story_video_modify_video_config": {},
+     "path": ""
+    },
+    "width": 1728,
+    "crop": {},
+    "material_id": "",
+    "matting": {
+     "path": ""
+    },
+    "stable": {
+     "time_range": {}
+    },
+    "height": 3072,
+    "path": "materials/video/DJI_20261012102830_0345_D.MP4",
+    "check_flag": 62978047,
+    "is_copyright": true
+   },
+   "seg": {
+    "track_render_index": 1,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "0E8E9BAC-8BE4-4aea-B346-7988E76CC735",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "180F292D-46ED-4245-BCF0-53BD18380B86",
+     "EF980A9C-9A86-4b94-9607-346CD8B64BC8",
+     "DCD09EFE-25C1-4d36-9048-1832F9EAC5B7",
+     "D037225A-5458-473d-885B-BDE81F40A4FF",
+     "2C33B7A1-2898-4db9-B65A-B5BC357D8C90",
+     "9CF566CE-2089-4b40-9EA7-2739C93D8BD3",
+     "C77DEF4B-7ACA-43ee-94EA-F5D14BED9336",
+     "CDC1814F-686E-4d13-9C2F-44DB9053172C"
+    ],
+    "target_timerange": {
+     "start": 24533333,
+     "duration": 1500000
+    },
+    "material_id": "74697307-05B8-4396-9B58-519001008DD9",
+    "render_index": 1,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "hdr_settings": {
+     "mode": 1
+    },
+    "clip": {
+     "transform": {
+      "y": 0,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "source_timerange": {
+     "duration": 1500000
+    }
+   },
+   "anims": []
+  },
+  "上颌lefort l型截骨.mp4@26.03": {
+   "mat": {
+    "video_mask_stroke": {
+     "path": "",
+     "type": "",
+     "resource_id": ""
+    },
+    "material_name": "上颌lefort l型截骨.mp4",
+    "type": "video",
+    "video_mask_shadow": {
+     "path": "C:/Users/Administrator/AppData/Local/JianyingPro/User Data/Cache/effect/7563934338723712295/c172eacf2b2e819390d8657f8657ed8d",
+     "blur": 0.15,
+     "resource_id": "7563934338723712295",
+     "color": "#000000",
+     "angle": -45,
+     "alpha": 0.9,
+     "distance": 0.05
+    },
+    "id": "74AA68B1-5D57-4bc0-8800-3DBC8951D828",
+    "duration": 13333333,
+    "video_algorithm": {
+     "story_video_modify_video_config": {},
+     "path": ""
+    },
+    "width": 2560,
+    "crop": {},
+    "material_id": "",
+    "matting": {
+     "path": ""
+    },
+    "stable": {
+     "time_range": {}
+    },
+    "height": 1440,
+    "path": "materials/video/上颌lefort l型截骨.mp4",
+    "check_flag": 62978047,
+    "beauty_face_auto_preset": {}
+   },
+   "seg": {
+    "track_render_index": 1,
+    "target_timerange": {
+     "start": 26033333,
+     "duration": 2600000
+    },
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "7266028E-543B-42a8-9A81-4286D6CA138E",
+    "enable_adjust_mask": false,
+    "enable_mask_shadow": true,
+    "render_index": 1,
+    "extra_material_refs": [
+     "FE1F1C1A-0B8F-4e61-8CA8-F748A6AB7D8A",
+     "2FD18F98-BB24-4394-93D3-61D65CF08CE0",
+     "4C6F947A-2B9C-4ca8-BE3E-D24E6F17B3DE",
+     "B6FB2DBC-207F-45d0-8602-5FED3BA4D70B",
+     "D9E4280E-3841-4066-A262-6E5CA34A7614",
+     "A25581DB-2D28-47d5-B5AA-4DBB3377277E",
+     "EC704457-7F3B-41d3-94DF-3D6CCEC598D1",
+     "C1DA408F-5345-4b61-86BB-DA5BDA7C1A32"
+    ],
+    "material_id": "74AA68B1-5D57-4bc0-8800-3DBC8951D828",
+    "source": "segmentsourcenormal",
+    "enable_hsl": false,
+    "speed": 4.395603649317881,
+    "hdr_settings": {
+     "mode": 1
+    },
+    "clip": {
+     "scale": {
+      "y": 1.863869969040248,
+      "x": 1.863869969040248
+     },
+     "transform": {
+      "y": -0.604089219330855,
+      "x": 0.663223140495868
+     },
+     "flip": {}
+    },
+    "source_timerange": {
+     "duration": 11428569
+    }
+   },
+   "anims": []
+  },
+  "13440418954244390.mp4@28.63": {
+   "mat": {
+    "path": "materials/video/13440418954244390.mp4",
+    "category_name": "local",
+    "duration": 26833000,
+    "crop": {},
+    "video_mask_shadow": {
+     "resource_id": "",
+     "path": ""
+    },
+    "local_material_id": "d9bcefc3-7238-46b9-93b0-d80335d1adcb",
+    "check_flag": 62978047,
+    "video_mask_stroke": {
+     "path": "",
+     "type": "",
+     "resource_id": ""
+    },
+    "material_name": "13440418954244390.mp4",
+    "id": "8101FCD0-1C21-4eaa-8DA9-4C73E8A09A5D",
+    "width": 1080,
+    "video_algorithm": {
+     "story_video_modify_video_config": {},
+     "path": ""
+    },
+    "material_id": "",
+    "matting": {
+     "path": ""
+    },
+    "beauty_face_auto_preset": {},
+    "height": 1920,
+    "type": "video",
+    "stable": {
+     "time_range": {}
+    },
+    "is_copyright": true
+   },
+   "seg": {
+    "last_nonzero_volume": 0.001000000047497,
+    "source": "segmentsourcenormal",
+    "render_timerange": {},
+    "render_index": 1,
+    "enable_hsl": false,
+    "speed": 0.893081886792453,
+    "clip": {
+     "scale": {
+      "y": 1.894767801857585,
+      "x": 1.894767801857585
+     },
+     "transform": {
+      "y": -0.256737918215613,
+      "x": 0.173553719008265
+     },
+     "flip": {}
+    },
+    "track_render_index": 1,
+    "responsive_layout": {},
+    "id": "0945EE64-7655-4d22-BA25-2F5224E1CD19",
+    "extra_material_refs": [
+     "CA0145EE-6E4A-45d7-BA97-E14212B4DF96",
+     "1F2BD614-B354-4c69-A1A8-3AB938D7B542",
+     "E52E509C-C9B2-4cb9-8031-EB2B7E03A65F",
+     "0FED314C-6429-4ce4-A8B9-44000B3E4332",
+     "85CA0169-296E-42a1-BE0C-F138CF2A6DFD",
+     "1980A058-FF7F-4914-8089-B54031F6EFE2",
+     "76649892-B097-4c63-A107-099EFCCD2699",
+     "AD8E387B-0CA4-4b5c-A735-E5F4A594BF97"
+    ],
+    "material_id": "8101FCD0-1C21-4eaa-8DA9-4C73E8A09A5D",
+    "volume": 0.001000000047497,
+    "enable_adjust_mask": false,
+    "hdr_settings": {
+     "mode": 1
+    },
+    "target_timerange": {
+     "start": 28633333,
+     "duration": 2650000
+    },
+    "source_timerange": {
+     "duration": 2366666
+    }
+   },
+   "anims": [
+    "video|in|金环旋移"
+   ]
+  },
+  "04_关节受力示意.mp4@31.28": {
+   "mat": {
+    "path": "materials/video/04_关节受力示意.mp4",
+    "category_name": "local",
+    "duration": 3266666,
+    "crop": {},
+    "video_mask_shadow": {
+     "resource_id": "",
+     "path": ""
+    },
+    "local_material_id": "3d9c6e53-8e27-4798-a014-7774c58c1e29",
+    "check_flag": 62978047,
+    "video_mask_stroke": {
+     "path": "",
+     "type": "",
+     "resource_id": ""
+    },
+    "material_name": "04_关节受力示意.mp4",
+    "id": "6061452C-EB41-4895-994D-ABAFFF523A0F",
+    "video_algorithm": {
+     "story_video_modify_video_config": {},
+     "path": ""
+    },
+    "width": 704,
+    "beauty_face_auto_preset": {},
+    "material_id": "",
+    "matting": {
+     "path": ""
+    },
+    "type": "video",
+    "height": 478,
+    "stable": {
+     "time_range": {}
+    },
+    "has_audio": false,
+    "unique_id": "0c979ecb3599852f4ecad02a3ae5f997"
+   },
+   "seg": {
+    "track_render_index": 1,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "6D69DC15-E4F3-49f9-9677-9DDF35790ABB",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "D2852B62-2541-412b-8A8D-6D522CFACB05",
+     "7FEFBF67-672D-4e34-BAF4-2C4A5D752CCE",
+     "62EB4FC5-4826-49af-9187-421EA4B8755E",
+     "B648B4FA-F63C-4894-B196-CB870A4AF32F",
+     "65BA7B15-2E22-4f07-AA88-0213518B2201",
+     "22A5C5F2-EDFF-4518-9B0B-927785553B2E"
+    ],
+    "target_timerange": {
+     "start": 31283333,
+     "duration": 4333333
+    },
+    "source": "segmentsourcenormal",
+    "material_id": "6061452C-EB41-4895-994D-ABAFFF523A0F",
+    "render_index": 1,
+    "enable_hsl": false,
+    "speed": 0.753846288757408,
+    "hdr_settings": {
+     "mode": 1
+    },
+    "clip": {
+     "scale": {
+      "y": 0.8,
+      "x": 0.8
+     },
+     "transform": {
+      "y": -0.464684014869889,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "source_timerange": {
+     "duration": 3266666
+    }
+   },
+   "anims": []
+  },
+  "13440418637227586.mp4@39.10": {
+   "mat": {
+    "path": "materials/video/13440418637227586.mp4",
+    "category_name": "local",
+    "duration": 69966000,
+    "crop": {},
+    "video_mask_shadow": {
+     "resource_id": "",
+     "path": ""
+    },
+    "local_material_id": "c293ab87-20b4-4e4e-8a5f-62f7b4c658cc",
+    "check_flag": 62978047,
+    "video_mask_stroke": {
+     "path": "",
+     "type": "",
+     "resource_id": ""
+    },
+    "material_name": "13440418637227586.mp4",
+    "id": "DD586F73-F079-425e-848E-11E0DFAFF8E6",
+    "width": 1080,
+    "video_algorithm": {
+     "story_video_modify_video_config": {},
+     "path": ""
+    },
+    "material_id": "",
+    "matting": {
+     "path": ""
+    },
+    "beauty_face_auto_preset": {},
+    "height": 1920,
+    "type": "video",
+    "stable": {
+     "time_range": {}
+    },
+    "is_copyright": true
+   },
+   "seg": {
+    "last_nonzero_volume": 0.001000000047497,
+    "volume": 0.001000000047497,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "BEC451E3-072E-4375-A417-F08EEB1A1E20",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "C3F37216-F8D5-4a83-9261-18AF2D74F616",
+     "680CF766-3B6C-4f73-B4C9-1C8C4A6B6849",
+     "0F2D0A1D-AF44-4ccc-948A-311FCC4F491E",
+     "E6250F79-E0A8-4c4f-A23F-DD4C6F32326B",
+     "117C4926-C763-4d4f-AA8C-14E104D7EEF4",
+     "62B9D323-9D3C-472f-B504-A0C91B3F78C6",
+     "77F91725-C9A2-4dbb-9432-30A65B14FBDF",
+     "43F4E50A-1E5F-494e-9BCF-EB3635A5A89F",
+     "D7A4D314-EE4C-4710-9ED1-80C922628693"
+    ],
+    "track_render_index": 1,
+    "target_timerange": {
+     "start": 39100000,
+     "duration": 2666666
+    },
+    "material_id": "DD586F73-F079-425e-848E-11E0DFAFF8E6",
+    "render_index": 1,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "hdr_settings": {
+     "mode": 1
+    },
+    "clip": {
+     "scale": {
+      "y": 1.308978328173376,
+      "x": 1.308978328173376
+     },
+     "transform": {
+      "y": -0.098745353159851,
+      "x": 0.111570247933884
+     },
+     "flip": {}
+    },
+    "source_timerange": {
+     "start": 33300000,
+     "duration": 2666665
+    }
+   },
+   "anims": [
+    "video|in|向下滑动"
+   ]
+  },
+  "58秒_时间轴参考_无字幕.mp4@45.02": {
+   "mat": {
+    "path": "materials/video/58秒_时间轴参考_无字幕.mp4",
+    "category_name": "local",
+    "duration": 58000000,
+    "crop": {},
+    "video_mask_shadow": {
+     "resource_id": "",
+     "path": ""
+    },
+    "local_material_id": "28351a0f-ed0b-48c0-bc15-3e5381193bb8",
+    "check_flag": 62978047,
+    "video_mask_stroke": {
+     "path": "",
+     "type": "",
+     "resource_id": ""
+    },
+    "material_name": "58秒_时间轴参考_无字幕.mp4",
+    "id": "EFE9656B-EC60-4c96-BFE0-31E7500801E8",
+    "video_algorithm": {
+     "story_video_modify_video_config": {},
+     "path": ""
+    },
+    "width": 1080,
+    "beauty_face_auto_preset": {},
+    "material_id": "",
+    "matting": {
+     "path": ""
+    },
+    "type": "video",
+    "height": 1920,
+    "stable": {
+     "time_range": {}
+    },
+    "has_audio": false,
+    "unique_id": "d7916c20f10ff3346cd8291a0cb69a58"
+   },
+   "seg": {
+    "track_render_index": 1,
+    "responsive_layout": {},
+    "render_timerange": {},
+    "id": "F972E93D-F44F-47f1-A3E7-0E14B1F77D80",
+    "enable_adjust_mask": false,
+    "extra_material_refs": [
+     "8116A81C-62AD-491d-9609-CF6E5C83609A",
+     "23078760-B58C-4dff-9438-CD0E8543693C",
+     "8546F5FC-651C-4a6a-B4A4-78E519740C8B",
+     "9A6AC212-A82D-4208-8447-A6FB63C1C4E8",
+     "96FCDF12-3F58-4a86-B784-7C4D1D782698",
+     "A8A04594-9B31-4229-8521-2ECE45CE652F",
+     "6B6F793C-0C51-4f27-BC2F-8A5C9CE04965"
+    ],
+    "target_timerange": {
+     "start": 45016666,
+     "duration": 4333334
+    },
+    "material_id": "EFE9656B-EC60-4c96-BFE0-31E7500801E8",
+    "render_index": 1,
+    "enable_hsl": false,
+    "source": "segmentsourcenormal",
+    "hdr_settings": {
+     "mode": 1
+    },
+    "clip": {
+     "transform": {
+      "y": 0,
+      "x": 0
+     },
+     "flip": {}
+    },
+    "source_timerange": {
+     "start": 48600000,
+     "duration": 4333333
+    }
+   },
+   "anims": [
+    "video|in|向右甩入"
+   ]
+  }
+ }
+}

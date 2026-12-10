@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+
+# 素材和成片不进仓库
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+
+# 具体病例的剪辑脚本不进仓库
+make_*.py
+ref_*_full.json
